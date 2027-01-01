@@ -1,0 +1,96 @@
+{
+  "analysis_version": "harmonised_breakpoints_v1",
+  "arms": {
+    "harmonised": {
+      "correlations": {
+        "lineage_shift": {
+          "arm_n": 73,
+          "arm_rho": -0.149993
+        },
+        "unseen_mechanism_fraction": {
+          "arm_n": 73,
+          "arm_rho": 0.602493
+        }
+      },
+      "gap_shift": {
+        "max_abs": 0.118917,
+        "median": -0.000676,
+        "n": 73,
+        "p05": -0.082496,
+        "p95": 0.009137
+      },
+      "label_effect": {
+        "max_abs": 0.314788,
+        "median": 0.0,
+        "n": 72,
+        "p05": -0.089726,
+        "p95": 0.008309
+      },
+      "pairs": 73,
+      "pairs_in_published_run": 73,
+      "refit_effect": {
+        "max_abs": 0.308691,
+        "median": 0.000154,
+        "n": 72,
+        "p05": -0.02403,
+        "p95": 0.053893
+      },
+      "scope_effect": {
+        "max_abs": 0.045809,
+        "median": -1.1e-05,
+        "n": 72,
+        "p05": -0.016923,
+        "p95": 0.005842
+      }
+    },
+    "intermediate_resistant": {
+      "correlations": {
+        "lineage_shift": {
+          "arm_n": 77,
+          "arm_rho": -0.105186
+        },
+        "unseen_mechanism_fraction": {
+          "arm_n": 77,
+          "arm_rho": 0.623929
+        }
+      },
+      "gap_shift": {
+        "max_abs": 0.101244,
+        "median": -0.000236,
+        "n": 73,
+        "p05": -0.072698,
+        "p95": 0.029959
+      },
+      "label_effect": {
+        "max_abs": 0.283012,
+        "median": -1.4e-05,
+        "n": 69,
+        "p05": -0.098817,
+        "p95": 0.011936
+      },
+      "pairs": 77,
+      "pairs_in_published_run": 73,
+      "refit_effect": {
+        "max_abs": 0.27948,
+        "median": 0.00102,
+        "n": 69,
+        "p05": -0.024257,
+        "p95": 0.047611
+      },
+      "scope_effect": {
+        "max_abs": 0.032043,
+        "median": 0.0,
+        "n": 69,
+        "p05": -0.002127,
+        "p95": 0.004845
+      }
+    }
+  },
+  "builder_version": "1.0.0",
+  "config_sha256": "dfc3d9df4edd803e34ab224db2f1c3406b730db1d80e52311909c89c82455f52",
+  "published_correlations": {
+    "lineage_shift": -0.181352,
+    "unseen_mechanism_fraction": 0.656653
+  },
+  "written_at": "2026-12-31T19:59:53Z"
+}

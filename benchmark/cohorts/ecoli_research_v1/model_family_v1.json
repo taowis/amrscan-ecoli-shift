@@ -1,0 +1,112 @@
+{
+  "analysis_version": "model_family_v1",
+  "cohort_id": "ecoli_research_v1",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0018-ecoli-second-model-family.md",
+  "description": "L2-penalised logistic regression and LightGBM gradient-boosted trees on the frozen common-cohort tasks, with the published L1 family refitted as the reproduction gate; generalisation gaps compared, not peak performance.",
+  "families": {
+    "l1": {
+      "C_grid": [
+        0.03,
+        0.1,
+        0.3
+      ],
+      "class_weight": "balanced",
+      "family": "logistic regression",
+      "inner_folds": 3,
+      "inner_unit": "split_unit",
+      "intercept_scaling": 1,
+      "library": "scikit-learn 1.7.2",
+      "max_iter": 1000,
+      "penalty": "l1",
+      "selection_metric": "mean inner AUROC; ties go to the smaller C",
+      "solver": "liblinear",
+      "threshold": 0.5,
+      "threshold_policy": "fixed at 0.5 for every task; not tuned",
+      "tol": 0.0001
+    },
+    "l2": {
+      "C_grid": [
+        0.03,
+        0.1,
+        0.3
+      ],
+      "class_weight": "balanced",
+      "family": "logistic regression",
+      "inner_folds": 3,
+      "inner_unit": "split_unit",
+      "intercept_scaling": 1,
+      "library": "scikit-learn 1.7.2",
+      "max_iter": 1000,
+      "penalty": "l2",
+      "selection_metric": "mean inner AUROC; ties go to the smaller C",
+      "solver": "liblinear",
+      "threshold": 0.5,
+      "threshold_policy": "fixed at 0.5 for every task; not tuned",
+      "tol": 0.0001
+    },
+    "lightgbm": {
+      "class_weight": "balanced",
+      "determinism": "num_threads 1, deterministic true, force_row_wise true; parallelism across tasks",
+      "family": "gradient boosted trees",
+      "grid": [
+        7,
+        31,
+        127
+      ],
+      "grid_parameter": "num_leaves",
+      "inner_folds": 3,
+      "inner_unit": "split_unit",
+      "learning_rate": 0.1,
+      "library": "lightgbm 4.7.0",
+      "min_child_samples": 20,
+      "n_estimators": 300,
+      "selection_metric": "mean inner AUROC; ties go to the smaller C",
+      "threshold": 0.5,
+      "threshold_policy": "fixed at 0.5 for every task; not tuned"
+    }
+  },
+  "features": {
+    "hash_seed": 42,
+    "ksize": 31,
+    "note": "the published matrix and the published per-task filter, both unchanged; LightGBM reads float32, so one task's submatrices are cast on the way in",
+    "scaled": 200
+  },
+  "published_correlations": {
+    "lineage_shift": -0.181352,
+    "unseen_mechanism_fraction": 0.656653
+  },
+  "scope": {
+    "cohort": "common",
+    "note": "the frozen splits of generalisation_v1, reused unchanged; only the model block differs between families",
+    "strategies": [
+      "random",
+      "random_cluster",
+      "lineage",
+      "project",
+      "country",
+      "geography",
+      "temporal"
+    ]
+  },
+  "selection": {
+    "inner_seed": "the published inner_cv seed",
+    "note": "no family is given a wider grid or a different selection rule",
+    "rule": "each family selects one hyperparameter from a grid of three by the published three-fold grouped inner cross-validation on training isolates alone, highest mean inner AUROC, ties to the more constrained setting"
+  },
+  "upstream": {
+    "baseline_endpoints_sha256": "edda4cf78df5c320b1829fef557e6e5ab9090590aa0af7b1e11ea46905dca244",
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "explain_generalisation_drop_sha256": "7db429106c2b7b37beffc3c9c63b6a5af53935faa6a8fe4421c3c4a7977c2237",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fit_pilot_sha256": "5600384b099831f4f8316626579f02c28cece60361f598f3f14220343d8856fe",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c",
+    "genome_manifest": "benchmark/cohorts/ecoli_research_v1/genome_manifest.tsv",
+    "genome_manifest_sha256": "e85a45fc1add9f0c6004dd897cd4488baad0eed8d7c1f91c9025b34beaa0f2d6",
+    "genome_verification_sha256": "82a12f2abd7f5953318d2d3020fee9189fb6f6bf7dc89c4a7ddd0b0876deb7a5",
+    "predictions_sha256": "63b1a2c0039f661a9a31002e6c84355c14a4c02c4f31e00b124dc566895c0ce0"
+  }
+}

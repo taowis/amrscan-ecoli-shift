@@ -1,0 +1,24 @@
+#!/bin/bash
+# Fit one model family against the published matrix. Resumable: a fit with a
+# valid checkpoint is reused. Submit from the repository root with the family
+# named. MEM_GB turns on packing at the bytes per training isolate the stage 07
+# fit pilot measured for this matrix.
+#   qsub -P qn73 -l storage=scratch/qn73 -v FAMILY=l2,WORKERS=28,MEM_GB=256 \
+#       scripts/gadi/model_family/run.pbs
+#PBS -P qn73
+#PBS -l storage=scratch/qn73
+#PBS -q normalbw
+#PBS -l ncpus=28,mem=256GB,walltime=12:00:00,wd
+#PBS -N mf-run
+#PBS -j oe
+set -euo pipefail
+: "${FAMILY:?set FAMILY to l1, l2 or lightgbm}"
+# LightGBM is reproducible bit for bit only at a fixed thread count; one thread
+# per fit, with the parallelism across tasks.
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+D=datasets/ecoli_research_v1
+.venv-model-family/bin/python bin/model_family.py run \
+  --benchmark $D/generalisation_v1 --decomposition $D/error_decomposition_v1 \
+  --representation $D/representation_sensitivity_v1 --outdir $D/model_family_v1 \
+  --population $D/population_20261015 --baseline $D/genotype_baseline_20261024 \
+  --family "$FAMILY" --workers "${WORKERS:-1}" ${MEM_GB:+--memory-gb "$MEM_GB"}

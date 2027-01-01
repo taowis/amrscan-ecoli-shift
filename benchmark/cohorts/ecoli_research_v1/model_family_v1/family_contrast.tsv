@@ -1,0 +1,13 @@
+contrast	scope	n	median_difference	ci_lower	ci_upper	pairs_wider_gap	pairs_narrower_gap	wilcoxon_p
+l2_minus_l1	all	84	0.02633	0.017141	0.032546	74	10	3.61e-13
+l2_minus_l1	country	16	0.043648	0.026316	0.081555	15	1	0.000153
+l2_minus_l1	geography	15	0.034461	0.007024	0.047269	15	0	6.1e-05
+l2_minus_l1	lineage	24	0.015471	0.003299	0.026345	19	5	0.00043
+l2_minus_l1	project	16	0.02964	0.015017	0.054223	14	2	0.000214
+l2_minus_l1	temporal	13	0.021116	0.007903	0.046875	11	2	0.00244
+lightgbm_minus_l1	all	84	-0.00115	-0.003486	0.00057	36	47	0.561
+lightgbm_minus_l1	country	16	0.000289	-0.006144	0.025	8	8	0.464
+lightgbm_minus_l1	geography	15	0.000505	-0.005362	0.008465	9	6	0.524
+lightgbm_minus_l1	lineage	24	-0.00123	-0.006264	0.001289	9	15	0.152
+lightgbm_minus_l1	project	16	-0.001134	-0.007441	0.00569	7	9	0.98
+lightgbm_minus_l1	temporal	13	-0.001957	-0.005352	0	3	9	0.47

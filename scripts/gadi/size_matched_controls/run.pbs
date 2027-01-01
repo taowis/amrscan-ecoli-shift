@@ -1,0 +1,21 @@
+#!/bin/bash
+# Fit the size-matched control training sets for one variant (size_only or
+# size_and_balance). Resumable: a fit with a valid checkpoint is reused. Submit
+# from the repository root. MEM_GB (the job's memory) turns on packing: a fit
+# starts only while the running fits' estimated memory fits 75% of it.
+#   qsub -P qn73 -l storage=scratch/qn73 -v VARIANT=size_only,WORKERS=28,MEM_GB=256 \
+#       scripts/gadi/size_matched_controls/run.pbs
+#PBS -P qn73
+#PBS -l storage=scratch/qn73
+#PBS -q normalbw
+#PBS -l ncpus=28,mem=256GB,walltime=24:00:00,wd
+#PBS -N smc-run
+#PBS -j oe
+set -euo pipefail
+: "${VARIANT:?pass VARIANT with -v}"
+D=datasets/ecoli_research_v1
+.venv-gadi/bin/python bin/size_matched_controls.py run \
+  --benchmark $D/generalisation_v1 --decomposition $D/error_decomposition_v1 \
+  --representation $D/representation_sensitivity_v1 --outdir $D/size_matched_controls_v2 \
+  --population $D/population_20261015 --baseline $D/genotype_baseline_20261024 \
+  --variant "$VARIANT" --workers "${WORKERS:-1}" ${MEM_GB:+--memory-gb "$MEM_GB"}

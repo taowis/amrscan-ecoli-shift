@@ -1,0 +1,69 @@
+{
+  "analysis_version": "gap_correlation_structure_v1",
+  "bootstrap": {
+    "level": 0.95,
+    "primary_unit": "antimicrobial",
+    "replicates": 1000,
+    "secondary_unit": "pair",
+    "seed": 20261028
+  },
+  "cohort": "common",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0014-ecoli-gap-correlation-structure.md",
+  "description": "Spearman correlation of the generalisation gap with the decomposition's shift measures, within and across holdout designs.",
+  "designs": [
+    "lineage",
+    "country",
+    "project",
+    "geography",
+    "temporal"
+  ],
+  "minimum_pairs": 5,
+  "permutation": {
+    "replicates": 1000,
+    "seed": 20261028,
+    "shuffled": "delta_AUROC"
+  },
+  "predictors": [
+    "lineage_shift",
+    "lineage_unseen_fraction",
+    "mechanism_shift",
+    "mutation_shift",
+    "phenotype_prevalence_shift",
+    "unseen_mechanism_fraction",
+    "mutation_not_captured_fraction",
+    "representation_failure_fraction"
+  ],
+  "published": {
+    "lineage_shift": -0.181352,
+    "unseen_mechanism_fraction": 0.656653
+  },
+  "response": "delta_AUROC",
+  "shrinking_training_designs": [
+    "country",
+    "geography",
+    "temporal"
+  ],
+  "subsets": [
+    "all",
+    "lineage_removed",
+    "shrinking_training",
+    "design_lineage",
+    "design_country",
+    "design_project",
+    "design_geography",
+    "design_temporal"
+  ],
+  "upstream": {
+    "benchmark_manifest": "datasets/ecoli_research_v1/generalisation_v1/benchmark_manifest.json",
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "error_decomposition_manifest": "datasets/ecoli_research_v1/error_decomposition_v1/error_decomposition_manifest.json",
+    "error_decomposition_manifest_sha256": "7b2ab4c5376439a5ed5c45b209f63e66de9010265bd0b7900a4aa8c806a2afa3",
+    "explain_generalisation_drop": "datasets/ecoli_research_v1/error_decomposition_v1/explain_generalisation_drop.tsv",
+    "explain_generalisation_drop_sha256": "7db429106c2b7b37beffc3c9c63b6a5af53935faa6a8fe4421c3c4a7977c2237",
+    "fold_metrics": "datasets/ecoli_research_v1/generalisation_v1/fold_metrics.tsv",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_drop": "datasets/ecoli_research_v1/generalisation_v1/generalisation_drop.tsv",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "analysis_version": "coefficient_audit_v1",
+  "audited_fits": 169,
+  "builder_version": "1.0.1",
+  "config_sha256": "e7d25d22e9461a5c89bed4302ca0195945ce6d52f496b2e45cf522c6e74905a1",
+  "counts": {
+    "success": 169
+  },
+  "finished_at": "2026-12-20T12:42:31Z"
+}

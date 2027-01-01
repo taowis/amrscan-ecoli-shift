@@ -1,0 +1,42 @@
+{
+  "analysis_version": "gap_correlation_structure_v1",
+  "antimicrobials": 24,
+  "builder_version": "1.0.0",
+  "config_sha256": "724c1822460c9f4b9d303fdd4d699630653dffee7f7152d7781891ccab783847",
+  "pair_scope_sha256": "b28bf2b1f9626f4229c31fe09a1bdb557630c1351675dc830ed10be56c145424",
+  "pairs": 84,
+  "pairs_by_design": {
+    "country": 16,
+    "geography": 15,
+    "lineage": 24,
+    "project": 16,
+    "temporal": 13
+  },
+  "pairs_per_drug": {
+    "amikacin": 1,
+    "amoxicillin-clavulanic acid": 5,
+    "ampicillin": 5,
+    "aztreonam": 1,
+    "cefazolin": 4,
+    "cefepime": 5,
+    "cefoxitin": 5,
+    "ceftazidime": 5,
+    "ceftiofur": 1,
+    "ceftriaxone": 5,
+    "chloramphenicol": 5,
+    "ciprofloxacin": 5,
+    "ertapenem": 1,
+    "gentamicin": 5,
+    "kanamycin": 1,
+    "levofloxacin": 4,
+    "meropenem": 1,
+    "nalidixic acid": 5,
+    "piperacillin-tazobactam": 1,
+    "streptomycin": 4,
+    "sulfisoxazole": 4,
+    "tetracycline": 5,
+    "tobramycin": 1,
+    "trimethoprim-sulfamethoxazole": 5
+  },
+  "written_at": "2026-12-20T09:50:08Z"
+}

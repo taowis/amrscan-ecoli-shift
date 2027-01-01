@@ -1,0 +1,293 @@
+task_id	cohort	antimicrobial	split_strategy	fold_or_holdout_id	n_train	train_R	train_S	n_test	test_R	comparator_n_train_min	comparator_n_train_max	size_deficit	status	size_only	size_and_balance	balance_shortfall_R	balance_shortfall_S
+common__amikacin__lineage__fold1	common	amikacin	lineage	fold1	2531	37	2494	684	10	2570	2575	39	deficient	yes	yes	0	0
+common__amikacin__lineage__fold2	common	amikacin	lineage	fold2	2532	38	2494	683	9	2570	2575	38	deficient	yes	no	1	0
+common__amikacin__lineage__fold3	common	amikacin	lineage	fold3	2532	38	2494	683	9	2570	2575	38	deficient	yes	no	1	0
+common__amikacin__lineage__fold4	common	amikacin	lineage	fold4	2532	38	2494	683	9	2570	2575	38	deficient	yes	no	1	0
+common__amikacin__lineage__fold5	common	amikacin	lineage	fold5	2733	37	2696	482	10	2570	2575	-163	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__country__Canada	common	amoxicillin-clavulanic acid	country	Canada	5117	436	4681	1239	434	5084	5085	-33	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__country__Pakistan	common	amoxicillin-clavulanic acid	country	Pakistan	6302	851	5451	54	19	5084	5085	-1218	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__country__Thailand	common	amoxicillin-clavulanic acid	country	Thailand	6331	859	5472	25	11	5084	5085	-1247	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__country__USA	common	amoxicillin-clavulanic acid	country	USA	1391	510	881	4965	360	5084	5085	3693	deficient	yes	yes	0	0
+common__amoxicillin-clavulanic_acid__geography__USA_to_other	common	amoxicillin-clavulanic acid	geography	USA_to_other	4965	360	4605	1391	510	5084	5085	119	deficient	yes	no	0	217
+common__amoxicillin-clavulanic_acid__lineage__fold1	common	amoxicillin-clavulanic acid	lineage	fold1	5084	696	4388	1272	174	5084	5085	0	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__lineage__fold2	common	amoxicillin-clavulanic acid	lineage	fold2	5085	696	4389	1271	174	5084	5085	-1	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__lineage__fold3	common	amoxicillin-clavulanic acid	lineage	fold3	5085	696	4389	1271	174	5084	5085	-1	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__lineage__fold4	common	amoxicillin-clavulanic acid	lineage	fold4	5085	696	4389	1271	174	5084	5085	-1	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__lineage__fold5	common	amoxicillin-clavulanic acid	lineage	fold5	5085	696	4389	1271	174	5084	5085	-1	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__project__PRJNA1322038	common	amoxicillin-clavulanic acid	project	PRJNA1322038	6222	805	5417	134	65	5084	5085	-1138	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__project__PRJNA266657	common	amoxicillin-clavulanic acid	project	PRJNA266657	6280	844	5436	76	26	5084	5085	-1196	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__project__PRJNA278886	common	amoxicillin-clavulanic acid	project	PRJNA278886	5946	766	5180	410	104	5084	5085	-862	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__project__PRJNA292663	common	amoxicillin-clavulanic acid	project	PRJNA292663	3856	786	3070	2500	84	5084	5085	1228	deficient	yes	no	90	0
+common__amoxicillin-clavulanic_acid__project__PRJNA662792	common	amoxicillin-clavulanic acid	project	PRJNA662792	6204	837	5367	152	33	5084	5085	-1120	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__project__PRJNA809394	common	amoxicillin-clavulanic acid	project	PRJNA809394	4473	769	3704	1883	101	5084	5085	611	deficient	yes	no	73	0
+common__amoxicillin-clavulanic_acid__project__PRJNA966974	common	amoxicillin-clavulanic acid	project	PRJNA966974	5272	469	4803	1084	401	5084	5085	-188	no_size_deficit	no	no	0	0
+common__amoxicillin-clavulanic_acid__temporal__before_2021_to_2021_on	common	amoxicillin-clavulanic acid	temporal	before_2021_to_2021_on	5943	757	5186	413	113	5084	5085	-859	no_size_deficit	no	no	0	0
+common__ampicillin__country__Canada	common	ampicillin	country	Canada	6299	2891	3408	1267	681	6052	6053	-247	no_size_deficit	no	no	0	0
+common__ampicillin__country__Pakistan	common	ampicillin	country	Pakistan	7512	3531	3981	54	41	6052	6053	-1460	no_size_deficit	no	no	0	0
+common__ampicillin__country__USA	common	ampicillin	country	USA	1768	1164	604	5798	2408	6052	6053	4284	deficient	yes	yes	0	0
+common__ampicillin__geography__USA_to_other	common	ampicillin	geography	USA_to_other	5798	2408	3390	1768	1164	6052	6053	254	deficient	yes	no	0	195
+common__ampicillin__lineage__fold1	common	ampicillin	lineage	fold1	6053	2858	3195	1513	714	6052	6053	-1	no_size_deficit	no	no	0	0
+common__ampicillin__lineage__fold2	common	ampicillin	lineage	fold2	6052	2857	3195	1514	715	6052	6053	0	no_size_deficit	no	no	0	0
+common__ampicillin__lineage__fold3	common	ampicillin	lineage	fold3	6053	2858	3195	1513	714	6052	6053	-1	no_size_deficit	no	no	0	0
+common__ampicillin__lineage__fold4	common	ampicillin	lineage	fold4	6053	2857	3196	1513	715	6052	6053	-1	no_size_deficit	no	no	0	0
+common__ampicillin__lineage__fold5	common	ampicillin	lineage	fold5	6053	2858	3195	1513	714	6052	6053	-1	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA1271593	common	ampicillin	project	PRJNA1271593	7258	3374	3884	308	198	6052	6053	-1206	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA1322038	common	ampicillin	project	PRJNA1322038	7432	3455	3977	134	117	6052	6053	-1380	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA266657	common	ampicillin	project	PRJNA266657	7490	3517	3973	76	55	6052	6053	-1438	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA278886	common	ampicillin	project	PRJNA278886	7067	3095	3972	499	477	6052	6053	-1015	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA292663	common	ampicillin	project	PRJNA292663	4924	2938	1986	2642	634	6052	6053	1128	deficient	yes	no	81	0
+common__ampicillin__project__PRJNA662792	common	ampicillin	project	PRJNA662792	7408	3462	3946	158	110	6052	6053	-1356	no_size_deficit	no	no	0	0
+common__ampicillin__project__PRJNA809394	common	ampicillin	project	PRJNA809394	5495	2681	2814	2071	891	6052	6053	557	deficient	yes	yes	0	0
+common__ampicillin__project__PRJNA966974	common	ampicillin	project	PRJNA966974	6463	3006	3457	1103	566	6052	6053	-411	no_size_deficit	no	no	0	0
+common__ampicillin__temporal__before_2021_to_2021_on	common	ampicillin	temporal	before_2021_to_2021_on	6461	2615	3846	1105	957	6052	6053	-409	no_size_deficit	no	no	0	0
+common__aztreonam__lineage__fold1	common	aztreonam	lineage	fold1	1903	151	1752	359	108	1809	1810	-94	no_size_deficit	no	no	0	0
+common__aztreonam__lineage__fold2	common	aztreonam	lineage	fold2	1795	230	1565	467	29	1809	1810	14	deficient	yes	no	23	0
+common__aztreonam__lineage__fold3	common	aztreonam	lineage	fold3	1772	207	1565	490	52	1809	1810	37	deficient	yes	yes	0	0
+common__aztreonam__lineage__fold4	common	aztreonam	lineage	fold4	1785	220	1565	477	39	1809	1810	24	deficient	yes	no	13	0
+common__aztreonam__lineage__fold5	common	aztreonam	lineage	fold5	1793	228	1565	469	31	1809	1810	16	deficient	yes	no	21	0
+common__cefazolin__country__Canada	common	cefazolin	country	Canada	2360	773	1587	160	97	2016	2016	-344	no_size_deficit	no	no	0	0
+common__cefazolin__country__USA	common	cefazolin	country	USA	161	98	63	2359	772	2016	2016	1855	deficient	yes	yes	0	0
+common__cefazolin__geography__USA_to_other	common	cefazolin	geography	USA_to_other	2359	772	1587	161	98	2016	2016	-343	no_size_deficit	no	no	0	0
+common__cefazolin__lineage__fold1	common	cefazolin	lineage	fold1	2111	557	1554	409	313	2016	2016	-95	no_size_deficit	no	no	0	0
+common__cefazolin__lineage__fold2	common	cefazolin	lineage	fold2	2038	777	1261	482	93	2016	2016	-22	no_size_deficit	no	no	0	0
+common__cefazolin__lineage__fold3	common	cefazolin	lineage	fold3	1998	737	1261	522	133	2016	2016	18	deficient	yes	no	41	0
+common__cefazolin__lineage__fold4	common	cefazolin	lineage	fold4	1967	705	1262	553	165	2016	2016	49	deficient	yes	no	9	0
+common__cefazolin__lineage__fold5	common	cefazolin	lineage	fold5	1966	704	1262	554	166	2016	2016	50	deficient	yes	no	8	0
+common__cefazolin__project__PRJNA278886	common	cefazolin	project	PRJNA278886	2183	548	1635	337	322	2016	2016	-167	no_size_deficit	no	no	0	0
+common__cefazolin__project__PRJNA662792	common	cefazolin	project	PRJNA662792	2362	773	1589	158	97	2016	2016	-346	no_size_deficit	no	no	0	0
+common__cefazolin__project__PRJNA809394	common	cefazolin	project	PRJNA809394	607	524	83	1913	346	2016	2016	1409	deficient	yes	yes	0	0
+common__cefepime__country__Netherlands	common	cefepime	country	Netherlands	3194	373	2821	338	283	2825	2826	-369	no_size_deficit	no	no	0	0
+common__cefepime__country__Pakistan	common	cefepime	country	Pakistan	3483	628	2855	49	28	2825	2826	-658	no_size_deficit	no	no	0	0
+common__cefepime__country__USA	common	cefepime	country	USA	619	397	222	2913	259	2825	2826	2206	deficient	yes	yes	0	0
+common__cefepime__geography__USA_to_other	common	cefepime	geography	USA_to_other	2913	259	2654	619	397	2825	2826	-88	no_size_deficit	no	no	0	0
+common__cefepime__lineage__fold1	common	cefepime	lineage	fold1	2917	506	2411	615	150	2825	2826	-92	no_size_deficit	no	no	0	0
+common__cefepime__lineage__fold2	common	cefepime	lineage	fold2	2817	544	2273	715	112	2825	2826	8	deficient	yes	no	20	0
+common__cefepime__lineage__fold3	common	cefepime	lineage	fold3	2793	519	2274	739	137	2825	2826	32	deficient	yes	yes	0	0
+common__cefepime__lineage__fold4	common	cefepime	lineage	fold4	2794	521	2273	738	135	2825	2826	31	deficient	yes	yes	0	0
+common__cefepime__lineage__fold5	common	cefepime	lineage	fold5	2807	534	2273	725	122	2825	2826	18	deficient	yes	no	10	0
+common__cefepime__project__PRJNA1271593	common	cefepime	project	PRJNA1271593	3232	591	2641	300	65	2825	2826	-407	no_size_deficit	no	no	0	0
+common__cefepime__project__PRJNA1322038	common	cefepime	project	PRJNA1322038	3409	569	2840	123	87	2825	2826	-584	no_size_deficit	no	no	0	0
+common__cefepime__project__PRJNA278886	common	cefepime	project	PRJNA278886	3061	566	2495	471	90	2825	2826	-236	no_size_deficit	no	no	0	0
+common__cefepime__project__PRJNA510429	common	cefepime	project	PRJNA510429	3446	637	2809	86	19	2825	2826	-621	no_size_deficit	no	no	0	0
+common__cefepime__project__PRJNA809394	common	cefepime	project	PRJNA809394	1493	574	919	2039	82	2825	2826	1332	deficient	yes	no	50	0
+common__cefepime__project__PRJNA885502	common	cefepime	project	PRJNA885502	3194	373	2821	338	283	2825	2826	-369	no_size_deficit	no	no	0	0
+common__cefepime__temporal__before_2021_to_2021_on	common	cefepime	temporal	before_2021_to_2021_on	2455	189	2266	1077	467	2825	2826	370	deficient	yes	yes	0	0
+common__cefoxitin__country__Canada	common	cefoxitin	country	Canada	3772	440	3332	1255	435	4021	4022	249	deficient	yes	no	0	11
+common__cefoxitin__country__Netherlands	common	cefoxitin	country	Netherlands	4587	713	3874	440	162	4021	4022	-566	no_size_deficit	no	no	0	0
+common__cefoxitin__country__USA	common	cefoxitin	country	USA	1821	632	1189	3206	243	4021	4022	2200	deficient	yes	yes	0	0
+common__cefoxitin__country__Zambia	common	cefoxitin	country	Zambia	4997	860	4137	30	15	4021	4022	-976	no_size_deficit	no	no	0	0
+common__cefoxitin__geography__USA_to_other	common	cefoxitin	geography	USA_to_other	3206	243	2963	1821	632	4021	4022	815	deficient	yes	yes	0	0
+common__cefoxitin__lineage__fold1	common	cefoxitin	lineage	fold1	4021	700	3321	1006	175	4021	4022	0	no_size_deficit	no	no	0	0
+common__cefoxitin__lineage__fold2	common	cefoxitin	lineage	fold2	4022	700	3322	1005	175	4021	4022	-1	no_size_deficit	no	no	0	0
+common__cefoxitin__lineage__fold3	common	cefoxitin	lineage	fold3	4022	700	3322	1005	175	4021	4022	-1	no_size_deficit	no	no	0	0
+common__cefoxitin__lineage__fold4	common	cefoxitin	lineage	fold4	4021	700	3321	1006	175	4021	4022	0	no_size_deficit	no	no	0	0
+common__cefoxitin__lineage__fold5	common	cefoxitin	lineage	fold5	4022	700	3322	1005	175	4021	4022	-1	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA1322038	common	cefoxitin	project	PRJNA1322038	4906	842	4064	121	33	4021	4022	-885	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA266657	common	cefoxitin	project	PRJNA266657	4951	851	4100	76	24	4021	4022	-930	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA278886	common	cefoxitin	project	PRJNA278886	4614	773	3841	413	102	4021	4022	-593	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA292663	common	cefoxitin	project	PRJNA292663	2415	804	1611	2612	71	4021	4022	1606	deficient	yes	no	104	0
+common__cefoxitin__project__PRJNA662792	common	cefoxitin	project	PRJNA662792	4871	843	4028	156	32	4021	4022	-850	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA885502	common	cefoxitin	project	PRJNA885502	4689	815	3874	338	60	4021	4022	-668	no_size_deficit	no	no	0	0
+common__cefoxitin__project__PRJNA966974	common	cefoxitin	project	PRJNA966974	3932	472	3460	1095	403	4021	4022	89	deficient	yes	no	0	139
+common__cefoxitin__temporal__before_2021_to_2021_on	common	cefoxitin	temporal	before_2021_to_2021_on	4276	719	3557	751	156	4021	4022	-255	no_size_deficit	no	no	0	0
+common__ceftazidime__country__Canada	common	ceftazidime	country	Canada	3085	795	2290	160	98	2595	2597	-490	no_size_deficit	no	no	0	0
+common__ceftazidime__country__Netherlands	common	ceftazidime	country	Netherlands	2825	498	2327	420	395	2595	2597	-230	no_size_deficit	no	no	0	0
+common__ceftazidime__country__Pakistan	common	ceftazidime	country	Pakistan	3192	863	2329	53	30	2595	2597	-597	no_size_deficit	no	no	0	0
+common__ceftazidime__country__USA	common	ceftazidime	country	USA	733	596	137	2512	297	2595	2597	1862	deficient	yes	yes	0	0
+common__ceftazidime__geography__USA_to_other	common	ceftazidime	geography	USA_to_other	2512	297	2215	733	596	2595	2597	83	deficient	yes	no	0	334
+common__ceftazidime__lineage__fold1	common	ceftazidime	lineage	fold1	2595	714	1881	650	179	2595	2597	0	no_size_deficit	no	no	0	0
+common__ceftazidime__lineage__fold2	common	ceftazidime	lineage	fold2	2596	714	1882	649	179	2595	2597	-1	no_size_deficit	no	no	0	0
+common__ceftazidime__lineage__fold3	common	ceftazidime	lineage	fold3	2596	715	1881	649	178	2595	2597	-1	no_size_deficit	no	no	0	0
+common__ceftazidime__lineage__fold4	common	ceftazidime	lineage	fold4	2596	715	1881	649	178	2595	2597	-1	no_size_deficit	no	no	0	0
+common__ceftazidime__lineage__fold5	common	ceftazidime	lineage	fold5	2597	714	1883	648	179	2595	2597	-2	no_size_deficit	no	no	0	0
+common__ceftazidime__project__PRJNA1322038	common	ceftazidime	project	PRJNA1322038	3117	804	2313	128	89	2595	2597	-522	no_size_deficit	no	no	0	0
+common__ceftazidime__project__PRJNA278886	common	ceftazidime	project	PRJNA278886	2801	681	2120	444	212	2595	2597	-206	no_size_deficit	no	no	0	0
+common__ceftazidime__project__PRJNA592140	common	ceftazidime	project	PRJNA592140	3163	831	2332	82	62	2595	2597	-568	no_size_deficit	no	no	0	0
+common__ceftazidime__project__PRJNA662792	common	ceftazidime	project	PRJNA662792	3087	795	2292	158	98	2595	2597	-492	no_size_deficit	no	no	0	0
+common__ceftazidime__project__PRJNA809394	common	ceftazidime	project	PRJNA809394	1195	813	382	2050	80	2595	2597	1400	deficient	yes	no	99	0
+common__ceftazidime__temporal__before_2021_to_2021_on	common	ceftazidime	temporal	before_2021_to_2021_on	2462	341	2121	783	552	2595	2597	133	deficient	yes	no	0	240
+common__ceftiofur__lineage__fold1	common	ceftiofur	lineage	fold1	1040	412	628	260	103	1040	1040	0	no_size_deficit	no	no	0	0
+common__ceftiofur__lineage__fold2	common	ceftiofur	lineage	fold2	1040	412	628	260	103	1040	1040	0	no_size_deficit	no	no	0	0
+common__ceftiofur__lineage__fold3	common	ceftiofur	lineage	fold3	1040	412	628	260	103	1040	1040	0	no_size_deficit	no	no	0	0
+common__ceftiofur__lineage__fold4	common	ceftiofur	lineage	fold4	1040	412	628	260	103	1040	1040	0	no_size_deficit	no	no	0	0
+common__ceftiofur__lineage__fold5	common	ceftiofur	lineage	fold5	1040	412	628	260	103	1040	1040	0	no_size_deficit	no	no	0	0
+common__ceftriaxone__country__Canada	common	ceftriaxone	country	Canada	5654	967	4687	1263	508	5533	5534	-121	no_size_deficit	no	no	0	0
+common__ceftriaxone__country__Pakistan	common	ceftriaxone	country	Pakistan	6863	1441	5422	54	34	5533	5534	-1330	no_size_deficit	no	no	0	0
+common__ceftriaxone__country__USA	common	ceftriaxone	country	USA	1427	645	782	5490	830	5533	5534	4106	deficient	yes	yes	0	0
+common__ceftriaxone__geography__USA_to_other	common	ceftriaxone	geography	USA_to_other	5490	830	4660	1427	645	5533	5534	43	deficient	yes	no	0	307
+common__ceftriaxone__lineage__fold1	common	ceftriaxone	lineage	fold1	6054	1142	4912	863	333	5533	5534	-521	no_size_deficit	no	no	0	0
+common__ceftriaxone__lineage__fold2	common	ceftriaxone	lineage	fold2	5408	1194	4214	1509	281	5533	5534	125	deficient	yes	no	14	0
+common__ceftriaxone__lineage__fold3	common	ceftriaxone	lineage	fold3	5409	1195	4214	1508	280	5533	5534	124	deficient	yes	no	15	0
+common__ceftriaxone__lineage__fold4	common	ceftriaxone	lineage	fold4	5396	1182	4214	1521	293	5533	5534	137	deficient	yes	no	2	0
+common__ceftriaxone__lineage__fold5	common	ceftriaxone	lineage	fold5	5401	1187	4214	1516	288	5533	5534	132	deficient	yes	no	7	0
+common__ceftriaxone__project__PRJNA1322038	common	ceftriaxone	project	PRJNA1322038	6783	1366	5417	134	109	5533	5534	-1250	no_size_deficit	no	no	0	0
+common__ceftriaxone__project__PRJNA266657	common	ceftriaxone	project	PRJNA266657	6841	1451	5390	76	24	5533	5534	-1308	no_size_deficit	no	no	0	0
+common__ceftriaxone__project__PRJNA278886	common	ceftriaxone	project	PRJNA278886	6424	1023	5401	493	452	5533	5534	-891	no_size_deficit	no	no	0	0
+common__ceftriaxone__project__PRJNA292663	common	ceftriaxone	project	PRJNA292663	4274	1410	2864	2643	65	5533	5534	1259	deficient	yes	no	230	0
+common__ceftriaxone__project__PRJNA662792	common	ceftriaxone	project	PRJNA662792	6759	1375	5384	158	100	5533	5534	-1226	no_size_deficit	no	no	0	0
+common__ceftriaxone__project__PRJNA809394	common	ceftriaxone	project	PRJNA809394	4843	1333	3510	2074	142	5533	5534	690	deficient	yes	no	153	0
+common__ceftriaxone__project__PRJNA966974	common	ceftriaxone	project	PRJNA966974	5818	1071	4747	1099	404	5533	5534	-285	no_size_deficit	no	no	0	0
+common__ceftriaxone__temporal__before_2021_to_2021_on	common	ceftriaxone	temporal	before_2021_to_2021_on	6479	1091	5388	438	384	5533	5534	-946	no_size_deficit	no	no	0	0
+common__chloramphenicol__country__Canada	common	chloramphenicol	country	Canada	3137	266	2871	1249	87	3505	3513	368	deficient	yes	yes	0	0
+common__chloramphenicol__country__Netherlands	common	chloramphenicol	country	Netherlands	4048	261	3787	338	92	3505	3513	-543	no_size_deficit	no	no	0	0
+common__chloramphenicol__country__USA	common	chloramphenicol	country	USA	1612	192	1420	2774	161	3505	3513	1893	deficient	yes	yes	0	0
+common__chloramphenicol__geography__USA_to_other	common	chloramphenicol	geography	USA_to_other	2774	161	2613	1612	192	3505	3513	731	deficient	yes	yes	0	0
+common__chloramphenicol__lineage__fold1	common	chloramphenicol	lineage	fold1	3505	283	3222	881	70	3505	3513	0	no_size_deficit	no	no	0	0
+common__chloramphenicol__lineage__fold2	common	chloramphenicol	lineage	fold2	3511	282	3229	875	71	3505	3513	-6	no_size_deficit	no	no	0	0
+common__chloramphenicol__lineage__fold3	common	chloramphenicol	lineage	fold3	3511	282	3229	875	71	3505	3513	-6	no_size_deficit	no	no	0	0
+common__chloramphenicol__lineage__fold4	common	chloramphenicol	lineage	fold4	3505	283	3222	881	70	3505	3513	0	no_size_deficit	no	no	0	0
+common__chloramphenicol__lineage__fold5	common	chloramphenicol	lineage	fold5	3512	282	3230	874	71	3505	3513	-7	no_size_deficit	no	no	0	0
+common__chloramphenicol__project__PRJNA266657	common	chloramphenicol	project	PRJNA266657	4310	298	4012	76	55	3505	3513	-805	no_size_deficit	no	no	0	0
+common__chloramphenicol__project__PRJNA292663	common	chloramphenicol	project	PRJNA292663	1785	289	1496	2601	64	3505	3513	1720	deficient	yes	no	7	0
+common__chloramphenicol__project__PRJNA662792	common	chloramphenicol	project	PRJNA662792	4232	325	3907	154	28	3505	3513	-727	no_size_deficit	no	no	0	0
+common__chloramphenicol__project__PRJNA885502	common	chloramphenicol	project	PRJNA885502	4048	261	3787	338	92	3505	3513	-543	no_size_deficit	no	no	0	0
+common__chloramphenicol__project__PRJNA966974	common	chloramphenicol	project	PRJNA966974	3295	294	3001	1091	59	3505	3513	210	deficient	yes	no	12	0
+common__chloramphenicol__temporal__before_2021_to_2021_on	common	chloramphenicol	temporal	before_2021_to_2021_on	4033	257	3776	353	96	3505	3513	-528	no_size_deficit	no	no	0	0
+common__ciprofloxacin__country__Germany	common	ciprofloxacin	country	Germany	7439	1263	6176	90	12	6023	6024	-1416	no_size_deficit	no	no	0	0
+common__ciprofloxacin__country__Netherlands	common	ciprofloxacin	country	Netherlands	7191	1111	6080	338	164	6023	6024	-1168	no_size_deficit	no	no	0	0
+common__ciprofloxacin__country__USA	common	ciprofloxacin	country	USA	1784	329	1455	5745	946	6023	6024	4239	deficient	yes	yes	0	0
+common__ciprofloxacin__geography__USA_to_other	common	ciprofloxacin	geography	USA_to_other	5745	946	4799	1784	329	6023	6024	278	deficient	yes	yes	0	0
+common__ciprofloxacin__lineage__fold1	common	ciprofloxacin	lineage	fold1	6845	815	6030	684	460	6023	6024	-822	no_size_deficit	no	no	0	0
+common__ciprofloxacin__lineage__fold2	common	ciprofloxacin	lineage	fold2	5819	1072	4747	1710	203	6023	6024	204	deficient	yes	no	52	0
+common__ciprofloxacin__lineage__fold3	common	ciprofloxacin	lineage	fold3	5769	1022	4747	1760	253	6023	6024	254	deficient	yes	no	2	0
+common__ciprofloxacin__lineage__fold4	common	ciprofloxacin	lineage	fold4	5821	1075	4746	1708	200	6023	6024	202	deficient	yes	no	55	0
+common__ciprofloxacin__lineage__fold5	common	ciprofloxacin	lineage	fold5	5862	1116	4746	1667	159	6023	6024	161	deficient	yes	no	96	0
+common__ciprofloxacin__project__PRJNA1271593	common	ciprofloxacin	project	PRJNA1271593	7223	1146	6077	306	129	6023	6024	-1200	no_size_deficit	no	no	0	0
+common__ciprofloxacin__project__PRJNA1322038	common	ciprofloxacin	project	PRJNA1322038	7414	1171	6243	115	104	6023	6024	-1391	no_size_deficit	no	no	0	0
+common__ciprofloxacin__project__PRJNA278886	common	ciprofloxacin	project	PRJNA278886	7059	938	6121	470	337	6023	6024	-1036	no_size_deficit	no	no	0	0
+common__ciprofloxacin__project__PRJNA292663	common	ciprofloxacin	project	PRJNA292663	4900	1228	3672	2629	47	6023	6024	1123	deficient	yes	no	208	0
+common__ciprofloxacin__project__PRJNA380388	common	ciprofloxacin	project	PRJNA380388	7439	1263	6176	90	12	6023	6024	-1416	no_size_deficit	no	no	0	0
+common__ciprofloxacin__project__PRJNA510429	common	ciprofloxacin	project	PRJNA510429	7437	1210	6227	92	65	6023	6024	-1414	no_size_deficit	no	no	0	0
+common__ciprofloxacin__project__PRJNA809394	common	ciprofloxacin	project	PRJNA809394	5463	928	4535	2066	347	6023	6024	560	deficient	yes	yes	0	0
+common__ciprofloxacin__project__PRJNA885502	common	ciprofloxacin	project	PRJNA885502	7191	1111	6080	338	164	6023	6024	-1168	no_size_deficit	no	no	0	0
+common__ciprofloxacin__temporal__before_2021_to_2021_on	common	ciprofloxacin	temporal	before_2021_to_2021_on	6465	672	5793	1064	603	6023	6024	-442	no_size_deficit	no	no	0	0
+common__ertapenem__lineage__fold1	common	ertapenem	lineage	fold1	2772	52	2720	693	13	2772	2772	0	no_size_deficit	no	no	0	0
+common__ertapenem__lineage__fold2	common	ertapenem	lineage	fold2	2772	52	2720	693	13	2772	2772	0	no_size_deficit	no	no	0	0
+common__ertapenem__lineage__fold3	common	ertapenem	lineage	fold3	2772	52	2720	693	13	2772	2772	0	no_size_deficit	no	no	0	0
+common__ertapenem__lineage__fold4	common	ertapenem	lineage	fold4	2772	52	2720	693	13	2772	2772	0	no_size_deficit	no	no	0	0
+common__ertapenem__lineage__fold5	common	ertapenem	lineage	fold5	2772	52	2720	693	13	2772	2772	0	no_size_deficit	no	no	0	0
+common__gentamicin__country__Canada	common	gentamicin	country	Canada	5964	820	5144	1252	356	5772	5773	-192	no_size_deficit	no	no	0	0
+common__gentamicin__country__Netherlands	common	gentamicin	country	Netherlands	6878	1128	5750	338	48	5772	5773	-1106	no_size_deficit	no	no	0	0
+common__gentamicin__country__Pakistan	common	gentamicin	country	Pakistan	7162	1165	5997	54	11	5772	5773	-1390	no_size_deficit	no	no	0	0
+common__gentamicin__country__USA	common	gentamicin	country	USA	1793	508	1285	5423	668	5772	5773	3979	deficient	yes	yes	0	0
+common__gentamicin__country__Zambia	common	gentamicin	country	Zambia	7180	1154	6026	36	22	5772	5773	-1408	no_size_deficit	no	no	0	0
+common__gentamicin__geography__USA_to_other	common	gentamicin	geography	USA_to_other	5423	668	4755	1793	508	5772	5773	349	deficient	yes	yes	0	0
+common__gentamicin__lineage__fold1	common	gentamicin	lineage	fold1	5772	940	4832	1444	236	5772	5773	0	no_size_deficit	no	no	0	0
+common__gentamicin__lineage__fold2	common	gentamicin	lineage	fold2	5773	941	4832	1443	235	5772	5773	-1	no_size_deficit	no	no	0	0
+common__gentamicin__lineage__fold3	common	gentamicin	lineage	fold3	5773	941	4832	1443	235	5772	5773	-1	no_size_deficit	no	no	0	0
+common__gentamicin__lineage__fold4	common	gentamicin	lineage	fold4	5773	941	4832	1443	235	5772	5773	-1	no_size_deficit	no	no	0	0
+common__gentamicin__lineage__fold5	common	gentamicin	lineage	fold5	5773	941	4832	1443	235	5772	5773	-1	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA1322038	common	gentamicin	project	PRJNA1322038	7082	1114	5968	134	62	5772	5773	-1310	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA278886	common	gentamicin	project	PRJNA278886	6716	1050	5666	500	126	5772	5773	-944	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA292663	common	gentamicin	project	PRJNA292663	4646	857	3789	2570	319	5772	5773	1126	deficient	yes	yes	0	0
+common__gentamicin__project__PRJNA510429	common	gentamicin	project	PRJNA510429	7125	1148	5977	91	28	5772	5773	-1353	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA662792	common	gentamicin	project	PRJNA662792	7059	1160	5899	157	16	5772	5773	-1287	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA809394	common	gentamicin	project	PRJNA809394	5141	1025	4116	2075	151	5772	5773	631	deficient	yes	no	85	0
+common__gentamicin__project__PRJNA885502	common	gentamicin	project	PRJNA885502	6878	1128	5750	338	48	5772	5773	-1106	no_size_deficit	no	no	0	0
+common__gentamicin__project__PRJNA966974	common	gentamicin	project	PRJNA966974	6127	837	5290	1089	339	5772	5773	-355	no_size_deficit	no	no	0	0
+common__gentamicin__temporal__before_2021_to_2021_on	common	gentamicin	temporal	before_2021_to_2021_on	6403	1014	5389	813	162	5772	5773	-631	no_size_deficit	no	no	0	0
+common__kanamycin__lineage__fold1	common	kanamycin	lineage	fold1	946	128	818	237	33	946	947	0	no_size_deficit	no	no	0	0
+common__kanamycin__lineage__fold2	common	kanamycin	lineage	fold2	946	129	817	237	32	946	947	0	no_size_deficit	no	no	0	0
+common__kanamycin__lineage__fold3	common	kanamycin	lineage	fold3	946	129	817	237	32	946	947	0	no_size_deficit	no	no	0	0
+common__kanamycin__lineage__fold4	common	kanamycin	lineage	fold4	947	129	818	236	32	946	947	-1	no_size_deficit	no	no	0	0
+common__kanamycin__lineage__fold5	common	kanamycin	lineage	fold5	947	129	818	236	32	946	947	-1	no_size_deficit	no	no	0	0
+common__levofloxacin__country__Germany	common	levofloxacin	country	Germany	2855	830	2025	86	10	2352	2353	-503	no_size_deficit	no	no	0	0
+common__levofloxacin__lineage__fold1	common	levofloxacin	lineage	fold1	2375	439	1936	566	401	2352	2353	-23	no_size_deficit	no	no	0	0
+common__levofloxacin__lineage__fold2	common	levofloxacin	lineage	fold2	2400	783	1617	541	57	2352	2353	-48	no_size_deficit	no	no	0	0
+common__levofloxacin__lineage__fold3	common	levofloxacin	lineage	fold3	2351	734	1617	590	106	2352	2353	1	deficient	yes	no	62	0
+common__levofloxacin__lineage__fold4	common	levofloxacin	lineage	fold4	2272	655	1617	669	185	2352	2353	80	deficient	yes	yes	0	0
+common__levofloxacin__lineage__fold5	common	levofloxacin	lineage	fold5	2366	749	1617	575	91	2352	2353	-14	no_size_deficit	no	no	0	0
+common__levofloxacin__project__PRJNA1271593	common	levofloxacin	project	PRJNA1271593	2664	716	1948	277	124	2352	2353	-312	no_size_deficit	no	no	0	0
+common__levofloxacin__project__PRJNA278886	common	levofloxacin	project	PRJNA278886	2507	523	1984	434	317	2352	2353	-155	no_size_deficit	no	no	0	0
+common__levofloxacin__project__PRJNA380388	common	levofloxacin	project	PRJNA380388	2855	830	2025	86	10	2352	2353	-503	no_size_deficit	no	no	0	0
+common__levofloxacin__project__PRJNA510429	common	levofloxacin	project	PRJNA510429	2893	807	2086	48	33	2352	2353	-541	no_size_deficit	no	no	0	0
+common__levofloxacin__project__PRJNA809394	common	levofloxacin	project	PRJNA809394	866	501	365	2075	339	2352	2353	1486	deficient	yes	yes	0	0
+common__levofloxacin__temporal__before_2021_to_2021_on	common	levofloxacin	temporal	before_2021_to_2021_on	2395	525	1870	546	315	2352	2353	-43	no_size_deficit	no	no	0	0
+common__meropenem__lineage__fold1	common	meropenem	lineage	fold1	5165	44	5121	974	13	4910	4913	-255	no_size_deficit	no	no	0	0
+common__meropenem__lineage__fold2	common	meropenem	lineage	fold2	4742	47	4695	1397	10	4910	4913	168	deficient	yes	no	2	0
+common__meropenem__lineage__fold3	common	meropenem	lineage	fold3	4742	47	4695	1397	10	4910	4913	168	deficient	yes	no	2	0
+common__meropenem__lineage__fold4	common	meropenem	lineage	fold4	5166	44	5122	973	13	4910	4913	-256	no_size_deficit	no	no	0	0
+common__meropenem__lineage__fold5	common	meropenem	lineage	fold5	4741	46	4695	1398	11	4910	4913	169	deficient	yes	no	1	0
+common__nalidixic_acid__country__Canada	common	nalidixic acid	country	Canada	3257	209	3048	1265	80	3615	3621	358	deficient	yes	yes	0	0
+common__nalidixic_acid__country__Germany	common	nalidixic acid	country	Germany	4433	257	4176	89	32	3615	3621	-818	no_size_deficit	no	no	0	0
+common__nalidixic_acid__country__Netherlands	common	nalidixic acid	country	Netherlands	4184	191	3993	338	98	3615	3621	-569	no_size_deficit	no	no	0	0
+common__nalidixic_acid__country__USA	common	nalidixic acid	country	USA	1705	222	1483	2817	67	3615	3621	1910	deficient	yes	yes	0	0
+common__nalidixic_acid__geography__USA_to_other	common	nalidixic acid	geography	USA_to_other	2817	67	2750	1705	222	3615	3621	798	deficient	yes	yes	0	0
+common__nalidixic_acid__lineage__fold1	common	nalidixic acid	lineage	fold1	3618	231	3387	904	58	3615	3621	-3	no_size_deficit	no	no	0	0
+common__nalidixic_acid__lineage__fold2	common	nalidixic acid	lineage	fold2	3618	231	3387	904	58	3615	3621	-3	no_size_deficit	no	no	0	0
+common__nalidixic_acid__lineage__fold3	common	nalidixic acid	lineage	fold3	3616	232	3384	906	57	3615	3621	-1	no_size_deficit	no	no	0	0
+common__nalidixic_acid__lineage__fold4	common	nalidixic acid	lineage	fold4	3618	231	3387	904	58	3615	3621	-3	no_size_deficit	no	no	0	0
+common__nalidixic_acid__lineage__fold5	common	nalidixic acid	lineage	fold5	3618	231	3387	904	58	3615	3621	-3	no_size_deficit	no	no	0	0
+common__nalidixic_acid__project__PRJNA266657	common	nalidixic acid	project	PRJNA266657	4446	268	4178	76	21	3615	3621	-831	no_size_deficit	no	no	0	0
+common__nalidixic_acid__project__PRJNA292663	common	nalidixic acid	project	PRJNA292663	1876	252	1624	2646	37	3615	3621	1739	deficient	yes	no	21	0
+common__nalidixic_acid__project__PRJNA380388	common	nalidixic acid	project	PRJNA380388	4433	257	4176	89	32	3615	3621	-818	no_size_deficit	no	no	0	0
+common__nalidixic_acid__project__PRJNA885502	common	nalidixic acid	project	PRJNA885502	4184	191	3993	338	98	3615	3621	-569	no_size_deficit	no	no	0	0
+common__nalidixic_acid__project__PRJNA966974	common	nalidixic acid	project	PRJNA966974	3419	211	3208	1103	78	3615	3621	196	deficient	yes	yes	0	0
+common__nalidixic_acid__temporal__before_2021_to_2021_on	common	nalidixic acid	temporal	before_2021_to_2021_on	4179	190	3989	343	99	3615	3621	-564	no_size_deficit	no	no	0	0
+common__piperacillin-tazobactam__lineage__fold1	common	piperacillin-tazobactam	lineage	fold1	2240	86	2154	577	21	2253	2256	13	deficient	yes	no	1	0
+common__piperacillin-tazobactam__lineage__fold2	common	piperacillin-tazobactam	lineage	fold2	2285	85	2200	532	22	2253	2256	-32	no_size_deficit	no	no	0	0
+common__piperacillin-tazobactam__lineage__fold3	common	piperacillin-tazobactam	lineage	fold3	2263	85	2178	554	22	2253	2256	-10	no_size_deficit	no	no	0	0
+common__piperacillin-tazobactam__lineage__fold4	common	piperacillin-tazobactam	lineage	fold4	2240	86	2154	577	21	2253	2256	13	deficient	yes	no	1	0
+common__piperacillin-tazobactam__lineage__fold5	common	piperacillin-tazobactam	lineage	fold5	2240	86	2154	577	21	2253	2256	13	deficient	yes	no	1	0
+common__streptomycin__country__Canada	common	streptomycin	country	Canada	2835	825	2010	1261	649	3276	3277	441	deficient	yes	yes	0	0
+common__streptomycin__country__USA	common	streptomycin	country	USA	1265	652	613	2831	822	3276	3277	2011	deficient	yes	yes	0	0
+common__streptomycin__geography__USA_to_other	common	streptomycin	geography	USA_to_other	2831	822	2009	1265	652	3276	3277	445	deficient	yes	yes	0	0
+common__streptomycin__lineage__fold1	common	streptomycin	lineage	fold1	3276	1179	2097	820	295	3276	3277	0	no_size_deficit	no	no	0	0
+common__streptomycin__lineage__fold2	common	streptomycin	lineage	fold2	3277	1179	2098	819	295	3276	3277	-1	no_size_deficit	no	no	0	0
+common__streptomycin__lineage__fold3	common	streptomycin	lineage	fold3	3277	1179	2098	819	295	3276	3277	-1	no_size_deficit	no	no	0	0
+common__streptomycin__lineage__fold4	common	streptomycin	lineage	fold4	3277	1179	2098	819	295	3276	3277	-1	no_size_deficit	no	no	0	0
+common__streptomycin__lineage__fold5	common	streptomycin	lineage	fold5	3277	1180	2097	819	294	3276	3277	-1	no_size_deficit	no	no	0	0
+common__streptomycin__project__PRJNA266657	common	streptomycin	project	PRJNA266657	4020	1422	2598	76	52	3276	3277	-744	no_size_deficit	no	no	0	0
+common__streptomycin__project__PRJNA292663	common	streptomycin	project	PRJNA292663	1450	753	697	2646	721	3276	3277	1826	deficient	yes	yes	0	0
+common__streptomycin__project__PRJNA662792	common	streptomycin	project	PRJNA662792	3938	1397	2541	158	77	3276	3277	-662	no_size_deficit	no	no	0	0
+common__streptomycin__project__PRJNA966974	common	streptomycin	project	PRJNA966974	2993	902	2091	1103	572	3276	3277	283	deficient	yes	yes	0	0
+common__sulfisoxazole__country__Canada	common	sulfisoxazole	country	Canada	2774	681	2093	1261	764	3228	3228	454	deficient	yes	no	0	21
+common__sulfisoxazole__country__USA	common	sulfisoxazole	country	USA	1261	764	497	2774	681	3228	3228	1967	deficient	yes	yes	0	0
+common__sulfisoxazole__geography__USA_to_other	common	sulfisoxazole	geography	USA_to_other	2774	681	2093	1261	764	3228	3228	454	deficient	yes	no	0	21
+common__sulfisoxazole__lineage__fold1	common	sulfisoxazole	lineage	fold1	3228	1156	2072	807	289	3228	3228	0	no_size_deficit	no	no	0	0
+common__sulfisoxazole__lineage__fold2	common	sulfisoxazole	lineage	fold2	3228	1156	2072	807	289	3228	3228	0	no_size_deficit	no	no	0	0
+common__sulfisoxazole__lineage__fold3	common	sulfisoxazole	lineage	fold3	3228	1156	2072	807	289	3228	3228	0	no_size_deficit	no	no	0	0
+common__sulfisoxazole__lineage__fold4	common	sulfisoxazole	lineage	fold4	3228	1156	2072	807	289	3228	3228	0	no_size_deficit	no	no	0	0
+common__sulfisoxazole__lineage__fold5	common	sulfisoxazole	lineage	fold5	3228	1156	2072	807	289	3228	3228	0	no_size_deficit	no	no	0	0
+common__sulfisoxazole__project__PRJNA292663	common	sulfisoxazole	project	PRJNA292663	1389	839	550	2646	606	3228	3228	1839	deficient	yes	yes	0	0
+common__sulfisoxazole__project__PRJNA662792	common	sulfisoxazole	project	PRJNA662792	3877	1316	2561	158	129	3228	3228	-649	no_size_deficit	no	no	0	0
+common__sulfisoxazole__project__PRJNA966974	common	sulfisoxazole	project	PRJNA966974	2932	810	2122	1103	635	3228	3228	296	deficient	yes	no	0	50
+common__tetracycline__country__Canada	common	tetracycline	country	Canada	5674	2301	3373	1266	608	5552	5552	-122	no_size_deficit	no	no	0	0
+common__tetracycline__country__Netherlands	common	tetracycline	country	Netherlands	6602	2709	3893	338	200	5552	5552	-1050	no_size_deficit	no	no	0	0
+common__tetracycline__country__USA	common	tetracycline	country	USA	1620	820	800	5320	2089	5552	5552	3932	deficient	yes	yes	0	0
+common__tetracycline__geography__USA_to_other	common	tetracycline	geography	USA_to_other	5320	2089	3231	1620	820	5552	5552	232	deficient	yes	no	0	7
+common__tetracycline__lineage__fold1	common	tetracycline	lineage	fold1	5552	2327	3225	1388	582	5552	5552	0	no_size_deficit	no	no	0	0
+common__tetracycline__lineage__fold2	common	tetracycline	lineage	fold2	5552	2327	3225	1388	582	5552	5552	0	no_size_deficit	no	no	0	0
+common__tetracycline__lineage__fold3	common	tetracycline	lineage	fold3	5552	2327	3225	1388	582	5552	5552	0	no_size_deficit	no	no	0	0
+common__tetracycline__lineage__fold4	common	tetracycline	lineage	fold4	5552	2327	3225	1388	582	5552	5552	0	no_size_deficit	no	no	0	0
+common__tetracycline__lineage__fold5	common	tetracycline	lineage	fold5	5552	2328	3224	1388	581	5552	5552	0	no_size_deficit	no	no	0	0
+common__tetracycline__project__PRJNA278886	common	tetracycline	project	PRJNA278886	6476	2638	3838	464	271	5552	5552	-924	no_size_deficit	no	no	0	0
+common__tetracycline__project__PRJNA292663	common	tetracycline	project	PRJNA292663	4332	1701	2631	2608	1208	5552	5552	1220	deficient	yes	yes	0	0
+common__tetracycline__project__PRJNA662792	common	tetracycline	project	PRJNA662792	6782	2809	3973	158	100	5552	5552	-1230	no_size_deficit	no	no	0	0
+common__tetracycline__project__PRJNA809394	common	tetracycline	project	PRJNA809394	4866	2419	2447	2074	490	5552	5552	686	deficient	yes	no	92	0
+common__tetracycline__project__PRJNA885502	common	tetracycline	project	PRJNA885502	6602	2709	3893	338	200	5552	5552	-1050	no_size_deficit	no	no	0	0
+common__tetracycline__project__PRJNA966974	common	tetracycline	project	PRJNA966974	5838	2404	3434	1102	505	5552	5552	-286	no_size_deficit	no	no	0	0
+common__tetracycline__temporal__before_2021_to_2021_on	common	tetracycline	temporal	before_2021_to_2021_on	6264	2519	3745	676	390	5552	5552	-712	no_size_deficit	no	no	0	0
+common__tobramycin__lineage__fold1	common	tobramycin	lineage	fold1	2333	124	2209	517	137	2279	2282	-54	no_size_deficit	no	no	0	0
+common__tobramycin__lineage__fold2	common	tobramycin	lineage	fold2	2290	254	2036	560	7	2279	2282	-11	no_size_deficit	no	no	0	0
+common__tobramycin__lineage__fold3	common	tobramycin	lineage	fold3	2266	229	2037	584	32	2279	2282	13	deficient	yes	no	21	0
+common__tobramycin__lineage__fold4	common	tobramycin	lineage	fold4	2247	210	2037	603	51	2279	2282	32	deficient	yes	no	2	0
+common__tobramycin__lineage__fold5	common	tobramycin	lineage	fold5	2264	227	2037	586	34	2279	2282	15	deficient	yes	no	19	0
+common__trimethoprim-sulfamethoxazole__country__Canada	common	trimethoprim-sulfamethoxazole	country	Canada	5879	1080	4799	1267	286	5716	5717	-163	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__country__Pakistan	common	trimethoprim-sulfamethoxazole	country	Pakistan	7092	1331	5761	54	35	5716	5717	-1376	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__country__USA	common	trimethoprim-sulfamethoxazole	country	USA	1430	408	1022	5716	958	5716	5717	4286	deficient	yes	yes	0	0
+common__trimethoprim-sulfamethoxazole__geography__USA_to_other	common	trimethoprim-sulfamethoxazole	geography	USA_to_other	5716	958	4758	1430	408	5716	5717	0	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__lineage__fold1	common	trimethoprim-sulfamethoxazole	lineage	fold1	6379	1051	5328	767	315	5716	5717	-663	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__lineage__fold2	common	trimethoprim-sulfamethoxazole	lineage	fold2	5548	1100	4448	1598	266	5716	5717	168	deficient	yes	no	8	0
+common__trimethoprim-sulfamethoxazole__lineage__fold3	common	trimethoprim-sulfamethoxazole	lineage	fold3	5555	1107	4448	1591	259	5716	5717	161	deficient	yes	no	15	0
+common__trimethoprim-sulfamethoxazole__lineage__fold4	common	trimethoprim-sulfamethoxazole	lineage	fold4	5556	1108	4448	1590	258	5716	5717	160	deficient	yes	no	16	0
+common__trimethoprim-sulfamethoxazole__lineage__fold5	common	trimethoprim-sulfamethoxazole	lineage	fold5	5546	1098	4448	1600	268	5716	5717	170	deficient	yes	no	6	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA1271593	common	trimethoprim-sulfamethoxazole	project	PRJNA1271593	6831	1263	5568	315	103	5716	5717	-1115	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA1322038	common	trimethoprim-sulfamethoxazole	project	PRJNA1322038	7013	1265	5748	133	101	5716	5717	-1297	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA266657	common	trimethoprim-sulfamethoxazole	project	PRJNA266657	7070	1353	5717	76	13	5716	5717	-1354	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA278886	common	trimethoprim-sulfamethoxazole	project	PRJNA278886	6644	1086	5558	502	280	5716	5717	-928	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA292663	common	trimethoprim-sulfamethoxazole	project	PRJNA292663	4500	1287	3213	2646	79	5716	5717	1216	deficient	yes	no	195	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA662792	common	trimethoprim-sulfamethoxazole	project	PRJNA662792	6988	1260	5728	158	106	5716	5717	-1272	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA809394	common	trimethoprim-sulfamethoxazole	project	PRJNA809394	5071	934	4137	2075	432	5716	5717	645	deficient	yes	yes	0	0
+common__trimethoprim-sulfamethoxazole__project__PRJNA966974	common	trimethoprim-sulfamethoxazole	project	PRJNA966974	6043	1189	4854	1103	177	5716	5717	-327	no_size_deficit	no	no	0	0
+common__trimethoprim-sulfamethoxazole__temporal__before_2021_to_2021_on	common	trimethoprim-sulfamethoxazole	temporal	before_2021_to_2021_on	6372	999	5373	774	367	5716	5717	-656	no_size_deficit	no	no	0	0

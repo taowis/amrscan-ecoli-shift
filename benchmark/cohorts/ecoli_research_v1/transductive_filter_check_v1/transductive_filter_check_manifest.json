@@ -1,0 +1,41 @@
+{
+  "analysis_version": "transductive_filter_check_v1",
+  "antimicrobials": 24,
+  "builder_version": "1.0.1",
+  "config_sha256": "6f9ba37204cdefa0ee362099c08a1f851ae51d028ddfe7ac74cd93f7b39201d7",
+  "n_train_max": 7512,
+  "n_train_min": 161,
+  "published_matrix": {
+    "kept_features": 419872,
+    "nnz": 252981846,
+    "observed_features": 921736,
+    "patterns": 271797
+  },
+  "task_scope_sha256": "6802a252daee6e513a1b142f20d7d08e22b1e10e9d5a0daeb044196d6ea32acb",
+  "tasks": 532,
+  "tasks_by_strategy": {
+    "country": 49,
+    "geography": 15,
+    "lineage": 120,
+    "project": 95,
+    "random": 120,
+    "random_cluster": 120,
+    "temporal": 13
+  },
+  "upstream": {
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fit_pilot": "datasets/ecoli_research_v1/representation_sensitivity_v1/pilot/fit_pilot_scaled_200.json",
+    "fit_pilot_sha256": "5600384b099831f4f8316626579f02c28cece60361f598f3f14220343d8856fe",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c",
+    "genome_manifest": "benchmark/cohorts/ecoli_research_v1/genome_manifest.tsv",
+    "genome_manifest_rows": 10521,
+    "genome_manifest_sha256": "e85a45fc1add9f0c6004dd897cd4488baad0eed8d7c1f91c9025b34beaa0f2d6",
+    "genome_verification_sha256": "82a12f2abd7f5953318d2d3020fee9189fb6f6bf7dc89c4a7ddd0b0876deb7a5",
+    "predictions_sha256": "63b1a2c0039f661a9a31002e6c84355c14a4c02c4f31e00b124dc566895c0ce0"
+  },
+  "written_at": "2026-12-20T18:18:22Z"
+}

@@ -1,0 +1,5 @@
+arm	variable	published_rho	published_n	arm_rho	arm_n	shared_rho	shared_n
+excluded	unseen_mechanism_fraction	0.656653	84	0.604974	84	0.604974	84
+excluded	lineage_shift	-0.181352	84	-0.208324	84	-0.208324	84
+original_labels	unseen_mechanism_fraction	0.656653	84	0.582828	85	0.614798	84
+original_labels	lineage_shift	-0.181352	84	-0.254535	85	-0.244529	84

@@ -1,0 +1,5 @@
+arm	variable	published_rho	published_n	arm_rho	arm_n	shared_rho	shared_n
+harmonised	unseen_mechanism_fraction	0.618263	73	0.602493	73	0.602493	73
+harmonised	lineage_shift	-0.203815	73	-0.149993	73	-0.149993	73
+intermediate_resistant	unseen_mechanism_fraction	0.618263	73	0.623929	77	0.669567	73
+intermediate_resistant	lineage_shift	-0.203815	73	-0.105186	77	-0.173179	73

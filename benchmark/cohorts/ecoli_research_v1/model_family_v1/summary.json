@@ -1,0 +1,45 @@
+{
+  "analysis_version": "model_family_v1",
+  "builder_version": "1.0.0",
+  "config_sha256": "96c4a2590e10717557224817e41a74d791d81e30f9f938f7350eafc76f9b34a6",
+  "contrast_all_pairs": {
+    "l2_minus_l1": {
+      "ci_lower": 0.017141,
+      "ci_upper": 0.032546,
+      "median_difference": 0.02633,
+      "wilcoxon_p": "3.61e-13"
+    },
+    "lightgbm_minus_l1": {
+      "ci_lower": -0.003486,
+      "ci_upper": 0.00057,
+      "median_difference": -0.00115,
+      "wilcoxon_p": "0.561"
+    }
+  },
+  "correlations": {
+    "l1/lineage_shift": -0.181352,
+    "l1/unseen_mechanism_fraction": 0.656653,
+    "l2/lineage_shift": -0.21782,
+    "l2/unseen_mechanism_fraction": 0.607043,
+    "lightgbm/lineage_shift": -0.237634,
+    "lightgbm/unseen_mechanism_fraction": 0.57755
+  },
+  "finished_at": "2026-12-26T20:02:07Z",
+  "largest_gap_family_counts": {
+    "l1": 9,
+    "l2": 70,
+    "lightgbm": 5
+  },
+  "median_gap": {
+    "l1": 0.012848,
+    "l2": 0.041052,
+    "lightgbm": 0.011427
+  },
+  "missing_predictions": {
+    "l1": 0,
+    "l2": 0,
+    "lightgbm": 0
+  },
+  "pairs": 84,
+  "tasks": 532
+}

@@ -1,0 +1,4 @@
+# Manuscript build (manuscript/microbial_genomics), on top of generalisation-benchmark.txt
+# Python 3.12 in .venv; pandoc 3.x; Microsoft Word (macOS) only for the PDF conversion
+matplotlib==3.11.2
+openpyxl==3.1.5

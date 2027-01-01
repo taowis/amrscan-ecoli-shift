@@ -1,0 +1,41 @@
+antimicrobial	split_strategy	drug_class	folds	mean_nonzero	mean_share_determinant_tracking_positive	mean_share_lineage_tracking_positive	mean_share_both_positive	mean_share_neither_positive	mean_positional_drug_share
+amikacin	random	acquired_gene	5	73.2	0.4901	0.0333	0	0.4766	0.0298
+amoxicillin-clavulanic acid	country	acquired_gene	4	246.5	0.5355	0.0198	0	0.4448	0.0485
+amoxicillin-clavulanic acid	random	acquired_gene	5	394	0.3835	0.0253	0.0001	0.5911	0.0258
+ampicillin	country	acquired_gene	3	719.3	0.4853	0.0028	0	0.512	0.02
+ampicillin	random	acquired_gene	5	801.6	0.4889	0.0038	0	0.5072	0.022
+aztreonam	random	acquired_gene	5	88.6	0.6392	0.0061	0	0.3547	0.0683
+cefazolin	country	acquired_gene	2	251	0.6192	0.0346	0.0119	0.3344	0.0075
+cefazolin	random	acquired_gene	5	413.2	0.2686	0.0484	0.01	0.6731	0.0212
+cefepime	country	acquired_gene	3	114.3	0.5654	0.0201	0	0.4145	0.0445
+cefepime	random	acquired_gene	5	316.6	0.3354	0.0533	0	0.6113	0.0209
+cefoxitin	country	acquired_gene	4	341.8	0.3423	0.0163	0	0.6414	0.0189
+cefoxitin	random	acquired_gene	5	256.4	0.3945	0.0147	0	0.5908	0.0292
+ceftazidime	country	acquired_gene	4	245.5	0.4094	0.0138	0	0.5768	0.0286
+ceftazidime	random	acquired_gene	5	157.4	0.4658	0.0123	0	0.5219	0.0394
+ceftiofur	random	acquired_gene	5	160.4	0.683	0.0068	0	0.3101	0.0301
+ceftriaxone	country	acquired_gene	3	298.7	0.6383	0.0061	0	0.3557	0.0263
+ceftriaxone	random	acquired_gene	5	243.4	0.7061	0.0034	0	0.2905	0.0369
+chloramphenicol	country	acquired_gene	3	76	0.8843	0.009	0	0.1067	0.1501
+chloramphenicol	random	acquired_gene	5	81.6	0.9017	0	0	0.0983	0.1572
+ciprofloxacin	country	fluoroquinolone	3	407	0.2018	0.012	0.0278	0.7585	0.0056
+ciprofloxacin	random	fluoroquinolone	5	699.8	0.1837	0.0136	0.0311	0.7717	0.0054
+ertapenem	random	acquired_gene	5	117.8	0.0728	0.0968	0	0.8304	0.0192
+gentamicin	country	acquired_gene	5	223.8	0.7659	0.0096	0	0.2245	0.0671
+gentamicin	random	acquired_gene	5	187.8	0.7981	0.0066	0	0.1953	0.0765
+kanamycin	random	acquired_gene	5	70	0.7123	0	0	0.2877	0.0985
+levofloxacin	country	fluoroquinolone	1	150	0.4549	0.0543	0.0679	0.4229	0
+levofloxacin	random	fluoroquinolone	5	109.6	0.4518	0.0378	0.076	0.4343	0.0022
+meropenem	random	acquired_gene	5	85.4	0.4899	0.0254	0	0.4847	0.0206
+nalidixic acid	country	fluoroquinolone	4	326.2	0	0.0115	0	0.9885	0
+nalidixic acid	random	fluoroquinolone	5	316.4	0	0.0028	0	0.9972	0
+piperacillin-tazobactam	random	acquired_gene	5	100.6	0.1037	0.1143	0	0.7819	0.0439
+streptomycin	country	acquired_gene	2	81	0.9341	0	0	0.0659	0.1563
+streptomycin	random	acquired_gene	5	194	0.8724	0	0	0.1276	0.0839
+sulfisoxazole	country	acquired_gene	2	155	0.8276	0.0002	0	0.1721	0.0468
+sulfisoxazole	random	acquired_gene	5	337.8	0.7538	0.0019	0	0.2442	0.0333
+tetracycline	country	acquired_gene	3	303.7	0.7781	0.002	0	0.2199	0.0932
+tetracycline	random	acquired_gene	5	514	0.6803	0.0011	0	0.3186	0.0304
+tobramycin	random	acquired_gene	5	99.4	0.7439	0.0195	0	0.2366	0.1023
+trimethoprim-sulfamethoxazole	country	acquired_gene	3	254	0.7099	0.0052	0	0.2849	0.0489
+trimethoprim-sulfamethoxazole	random	acquired_gene	5	335.4	0.6947	0.0059	0	0.2994	0.0466

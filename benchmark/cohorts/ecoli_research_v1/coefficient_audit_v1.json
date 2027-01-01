@@ -1,0 +1,40 @@
+{
+  "analysis_version": "coefficient_audit_v1",
+  "attribution": {
+    "minimum_st_isolates": 20,
+    "phi_cut": 0.5,
+    "phi_scope": "the fit's training isolates only",
+    "positional_source": "determinant_capture.tsv.gz columns field"
+  },
+  "audited_strategies": [
+    "random",
+    "country"
+  ],
+  "cohort": "common",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0015-ecoli-coefficient-audit.md",
+  "description": "Share of the fitted L1 weight on columns that track resistance determinants against columns that track lineage.",
+  "fluoroquinolones": [
+    "ciprofloxacin",
+    "levofloxacin",
+    "nalidixic acid"
+  ],
+  "refit_must_match": [
+    "C",
+    "features_used",
+    "vocabulary_sha256",
+    "nonzero_coefficients"
+  ],
+  "top_features_per_fit": 20,
+  "upstream": {
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "determinant_capture_sha256": "617d6c8772607f2584af3fb1633bf9607496a64383170849f0433ef6b3f4ce48",
+    "endpoints_sha256": "edda4cf78df5c320b1829fef557e6e5ab9090590aa0af7b1e11ea46905dca244",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "mechanism_catalogue": "benchmark/mappings/ecoli_amr_mechanisms_v1.tsv",
+    "mechanism_catalogue_sha256": "c41ae6fd10e4d09716d040e0cdd0b212cda60d497892b44c19d84764da03eb34"
+  }
+}

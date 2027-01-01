@@ -1,0 +1,17 @@
+{
+  "analysis_version": "coefficient_audit_v1",
+  "antimicrobials": 24,
+  "audited_fits": 169,
+  "builder_version": "1.0.1",
+  "by_strategy": {
+    "country": 49,
+    "random": 120
+  },
+  "config_sha256": "e7d25d22e9461a5c89bed4302ca0195945ce6d52f496b2e45cf522c6e74905a1",
+  "determinants_with_columns": 214,
+  "kept_kmers": 419872,
+  "matrix_columns": 271797,
+  "positionally_attributable_columns": 251,
+  "scope_sha256": "954752a16178acafbf5c33402e8c4dd8038f56ca4e8b5c027d1d796b5dcdab16",
+  "written_at": "2026-12-20T12:45:59Z"
+}

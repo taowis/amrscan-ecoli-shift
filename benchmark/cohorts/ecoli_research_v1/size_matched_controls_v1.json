@@ -1,0 +1,97 @@
+{
+  "analysis_version": "size_matched_controls_v1",
+  "bootstrap": {
+    "level": 0.95,
+    "replicates": 1000,
+    "seed": 20261220,
+    "unit": "split_unit"
+  },
+  "config_version": "1.0.0",
+  "correlations": {
+    "against": [
+      "unseen_mechanism_fraction",
+      "lineage_shift"
+    ],
+    "pairs": 84,
+    "recomputed_on": "residual_gap in place of delta_AUROC",
+    "reported_next_to": "the published values on delta_AUROC",
+    "source": "error_decomposition_v1 explain_generalisation_drop.tsv"
+  },
+  "decision_record": "docs/decisions/0012-ecoli-size-matched-controls.md",
+  "description": "Size-matched random training controls for every common-cohort holdout task of generalisation_v1: a random training set with the same size and the same training class balance, scored on the holdout's own test isolates, so that the loss from a smaller training set can be separated from the loss from a shifted population.",
+  "draws": {
+    "base_seed": 20261220,
+    "count": 20,
+    "seed_derivation": "SHA-256 of the base seed with the cohort, antimicrobial, strategy, holdout id and draw index, first eight bytes as an unsigned integer, used as the numpy PCG64 seed; the drawn isolates are taken from a permutation of the pool sorted by isolate identifier, so a draw depends on neither the run order nor the machine"
+  },
+  "features": {
+    "per_task_filter": "recomputed on each drawn training set, because the filter is part of the model and is defined on training isolates only",
+    "representation": "R0",
+    "scaled": 200,
+    "source": "the generalisation_v1 feature matrix, read as it is and not rebuilt"
+  },
+  "matching": {
+    "fixed": [
+      "test isolate list",
+      "test phenotypes",
+      "antimicrobial",
+      "cohort"
+    ],
+    "insufficient_pool": "recorded as not_applicable with the shortfall; a task is never matched approximately",
+    "matched": [
+      "n_train",
+      "train_R"
+    ],
+    "other_constraints": "none: the draw may cross lineages, countries, projects and years, which is what makes it the random-split comparison",
+    "pool": "the drug's eligible common-cohort isolates minus that task's test isolates, as generalisation_benchmark.cohort_members defines eligibility",
+    "replacement": "without replacement"
+  },
+  "model": "the generalisation_v1 model, C grid, inner cross-validation, balanced class weights, seeds and fixed 0.5 threshold, unchanged",
+  "reported": {
+    "matched_control_AUROC": "median and 5th to 95th percentile over the draws",
+    "matched_gap": "the random-split AUROC on the same test isolates minus the matched-control AUROC",
+    "pooling": "per drug and strategy, predictions pooled over folds or holdouts as in decision 0008",
+    "residual_gap": "the published holdout gap minus the matched gap",
+    "size_share": "the matched gap divided by the holdout gap, reported only where the holdout gap's published interval lies above zero"
+  },
+  "scope": {
+    "cohort": "common",
+    "note": "every holdout task generalisation_v1 completed in the common cohort; the random and random_cluster strategies are the comparator and are not redrawn; the maximal cohort is out of scope",
+    "strategies": [
+      "lineage",
+      "country",
+      "project",
+      "geography",
+      "temporal"
+    ]
+  },
+  "statuses": [
+    "completed",
+    "not_applicable",
+    "failed",
+    "resource_failed"
+  ],
+  "stop_rule": "no draw is repeated or replaced after its metrics are read, no task is dropped, and the number of draws, the matching rule and the reported quantities are not revised once the first fit has run; a draw that fails on resources is recorded as resource_failed and rerun unchanged",
+  "support": {
+    "min_R": 10,
+    "min_S": 10
+  },
+  "upstream": {
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "error_decomposition_config": "benchmark/cohorts/ecoli_research_v1/error_decomposition_v1.json",
+    "error_decomposition_config_sha256": "e97bd57d05b7920766ab09b470ba18f5b956155d5d910b022da41e2cc18daf75",
+    "explain_generalisation_drop_sha256": "7db429106c2b7b37beffc3c9c63b6a5af53935faa6a8fe4421c3c4a7977c2237",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fit_pilot": "datasets/ecoli_research_v1/representation_sensitivity_v1/pilot/fit_pilot_scaled_200.json",
+    "fit_pilot_sha256": "5600384b099831f4f8316626579f02c28cece60361f598f3f14220343d8856fe",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c",
+    "genome_manifest": "benchmark/cohorts/ecoli_research_v1/genome_manifest.tsv",
+    "genome_manifest_rows": 10521,
+    "genome_manifest_sha256": "e85a45fc1add9f0c6004dd897cd4488baad0eed8d7c1f91c9025b34beaa0f2d6",
+    "predictions_sha256": "63b1a2c0039f661a9a31002e6c84355c14a4c02c4f31e00b124dc566895c0ce0",
+    "representation_config": "benchmark/cohorts/ecoli_research_v1/representation_sensitivity_v1.json",
+    "representation_config_sha256": "f20203e35a3ef978d9eb9620e52f96058da9c5c09a67dc9b8a61ba7e65781566"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "analysis_version": "coefficient_audit_v1",
+  "builder_version": "1.0.1",
+  "config_sha256": "e7d25d22e9461a5c89bed4302ca0195945ce6d52f496b2e45cf522c6e74905a1",
+  "contrast": {
+    "acquired_gene/country": {
+      "drugs": 13,
+      "median_share_determinant_tracking_positive": 0.6383,
+      "median_share_lineage_tracking_positive": 0.009
+    },
+    "acquired_gene/random": {
+      "drugs": 21,
+      "median_share_determinant_tracking_positive": 0.6392,
+      "median_share_lineage_tracking_positive": 0.0068
+    },
+    "fluoroquinolone/country": {
+      "drugs": 3,
+      "median_share_determinant_tracking_positive": 0.2018,
+      "median_share_lineage_tracking_positive": 0.012
+    },
+    "fluoroquinolone/random": {
+      "drugs": 3,
+      "median_share_determinant_tracking_positive": 0.1837,
+      "median_share_lineage_tracking_positive": 0.0136
+    }
+  },
+  "fits": 169,
+  "positional_drug_columns_used": 1253,
+  "written_at": "2026-12-20T12:42:48Z"
+}

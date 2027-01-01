@@ -1,0 +1,49 @@
+antimicrobial	published_tier	arm_tier	published_endpoints	arm_endpoints	published_R	arm_R	published_tasks	arm_tasks	change	arm
+amikacin	secondary	secondary	3349	1142	59	83	15	15	same	harmonised
+amoxicillin-clavulanic acid	primary	primary	6570	6403	925	875	28	27	same	harmonised
+ampicillin	primary	primary	7787	7672	3720	3649	28	28	same	harmonised
+aztreonam	secondary	secondary	2322	2303	308	291	15	15	same	harmonised
+cefazolin	primary	secondary	2617	2470	962	894	21	15	primary to secondary	harmonised
+cefepime	primary	primary	3647	3451	721	556	26	26	same	harmonised
+cefoxitin	primary	primary	5234	4540	986	980	28	28	same	harmonised
+ceftazidime	primary	primary	3389	3181	979	580	26	27	same	harmonised
+ceftiofur	secondary	excluded	1327	0	520	0	15	0	secondary to excluded	harmonised
+ceftriaxone	primary	primary	7024	6999	1542	1525	27	27	same	harmonised
+chloramphenicol	primary	primary	4459	4400	369	349	25	25	same	harmonised
+ciprofloxacin	primary	primary	7707	5773	1378	1301	28	25	same	harmonised
+ertapenem	secondary	secondary	3542	3527	90	67	15	15	same	harmonised
+gentamicin	primary	primary	7385	7188	1226	1204	30	30	same	harmonised
+kanamycin	secondary	secondary	1233	1203	178	162	15	15	same	harmonised
+levofloxacin	primary	secondary	3029	1111	902	849	22	15	primary to secondary	harmonised
+meropenem	secondary	secondary	6238	6215	78	72	15	15	same	harmonised
+nalidixic acid	primary	primary	4605	4458	332	235	26	24	same	harmonised
+piperacillin-tazobactam	secondary	secondary	2886	2832	134	132	15	15	same	harmonised
+streptomycin	primary	excluded	4131	0	1487	0	22	0	primary to excluded	harmonised
+sulfisoxazole	primary	primary	4069	4065	1458	1453	21	21	same	harmonised
+tetracycline	primary	primary	7088	7024	3012	2961	26	26	same	harmonised
+tobramycin	secondary	secondary	2923	2893	291	285	15	15	same	harmonised
+trimethoprim-sulfamethoxazole	primary	primary	7304	7221	1450	1422	28	28	same	harmonised
+amikacin	secondary	secondary	3349	1200	59	141	15	15	same	intermediate_resistant
+amoxicillin-clavulanic acid	primary	primary	6570	6436	925	908	28	28	same	intermediate_resistant
+ampicillin	primary	primary	7787	7672	3720	3649	28	28	same	intermediate_resistant
+aztreonam	secondary	secondary	2322	2303	308	291	15	15	same	intermediate_resistant
+cefazolin	primary	secondary	2617	2470	962	894	21	15	primary to secondary	intermediate_resistant
+cefepime	primary	primary	3647	3601	721	706	26	26	same	intermediate_resistant
+cefoxitin	primary	primary	5234	5192	986	1632	28	30	same	intermediate_resistant
+ceftazidime	primary	primary	3389	3340	979	739	26	27	same	intermediate_resistant
+ceftiofur	secondary	excluded	1327	0	520	0	15	0	secondary to excluded	intermediate_resistant
+ceftriaxone	primary	primary	7024	7000	1542	1526	27	27	same	intermediate_resistant
+chloramphenicol	primary	primary	4459	4419	369	368	25	25	same	intermediate_resistant
+ciprofloxacin	primary	primary	7707	5845	1378	1373	28	26	same	intermediate_resistant
+ertapenem	secondary	secondary	3542	3528	90	68	15	15	same	intermediate_resistant
+gentamicin	primary	primary	7385	7226	1226	1242	30	30	same	intermediate_resistant
+kanamycin	secondary	secondary	1233	1204	178	163	15	15	same	intermediate_resistant
+levofloxacin	primary	secondary	3029	1131	902	869	22	15	primary to secondary	intermediate_resistant
+meropenem	secondary	secondary	6238	6221	78	78	15	15	same	intermediate_resistant
+nalidixic acid	primary	primary	4605	4458	332	235	26	24	same	intermediate_resistant
+piperacillin-tazobactam	secondary	secondary	2886	2878	134	178	15	15	same	intermediate_resistant
+streptomycin	primary	excluded	4131	0	1487	0	22	0	primary to excluded	intermediate_resistant
+sulfisoxazole	primary	primary	4069	4065	1458	1453	21	21	same	intermediate_resistant
+tetracycline	primary	primary	7088	7024	3012	2961	26	26	same	intermediate_resistant
+tobramycin	secondary	primary	2923	2909	291	301	15	24	secondary to primary	intermediate_resistant
+trimethoprim-sulfamethoxazole	primary	primary	7304	7221	1450	1422	28	28	same	intermediate_resistant

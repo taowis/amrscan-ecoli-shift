@@ -1,0 +1,50 @@
+antimicrobial	published_tier	arm_tier	published_endpoints	arm_endpoints	published_R	arm_R	published_tasks	arm_tasks	change	arm
+amikacin	secondary	secondary	3349	3215	59	57	15	15	same	excluded
+amoxicillin-clavulanic acid	primary	primary	6570	6433	925	859	28	25	same	excluded
+ampicillin	primary	primary	7787	7650	3720	3602	28	26	same	excluded
+aztreonam	secondary	secondary	2322	2274	308	267	15	15	same	excluded
+cefazolin	primary	primary	2617	2617	962	962	21	21	same	excluded
+cefepime	primary	primary	3647	3522	721	633	26	24	same	excluded
+cefoxitin	primary	primary	5234	5110	986	953	28	26	same	excluded
+ceftazidime	primary	primary	3389	3258	979	888	26	24	same	excluded
+ceftiofur	secondary	secondary	1327	1192	520	411	15	15	same	excluded
+ceftriaxone	primary	primary	7024	6887	1542	1432	27	25	same	excluded
+chloramphenicol	primary	primary	4459	4459	369	369	25	25	same	excluded
+ciprofloxacin	primary	primary	7707	7589	1378	1273	28	27	same	excluded
+ertapenem	secondary	secondary	3542	3406	90	73	15	15	same	excluded
+gentamicin	primary	primary	7385	7248	1226	1163	30	27	same	excluded
+kanamycin	secondary	secondary	1233	1233	178	178	15	15	same	excluded
+levofloxacin	primary	primary	3029	3029	902	902	22	22	same	excluded
+meropenem	secondary	secondary	6238	6107	78	68	15	15	same	excluded
+nalidixic acid	primary	primary	4605	4605	332	332	26	26	same	excluded
+piperacillin-tazobactam	secondary	secondary	2886	2752	134	100	15	15	same	excluded
+streptomycin	primary	primary	4131	4131	1487	1487	22	22	same	excluded
+sulfisoxazole	primary	primary	4069	4069	1458	1458	21	21	same	excluded
+tetracycline	primary	primary	7088	7087	3012	3011	26	26	same	excluded
+tobramycin	secondary	secondary	2923	2871	291	258	15	15	same	excluded
+trimethoprim-sulfamethoxazole	primary	primary	7304	7168	1450	1348	28	26	same	excluded
+amikacin	secondary	secondary	3349	3349	59	189	15	15	same	original_labels
+amoxicillin-clavulanic acid	primary	primary	6570	6570	925	930	28	28	same	original_labels
+ampicillin	primary	primary	7787	7787	3720	3621	28	28	same	original_labels
+aztreonam	secondary	secondary	2322	2322	308	274	15	15	same	original_labels
+cefazolin	primary	primary	2617	2617	962	962	21	21	same	original_labels
+cefepime	primary	primary	3647	3647	721	670	26	26	same	original_labels
+cefoxitin	primary	primary	5234	5234	986	1044	28	28	same	original_labels
+ceftazidime	primary	primary	3389	3389	979	928	26	26	same	original_labels
+ceftiofur	secondary	secondary	1327	1327	520	437	15	15	same	original_labels
+ceftriaxone	primary	primary	7024	7024	1542	1459	27	28	same	original_labels
+chloramphenicol	primary	primary	4459	4459	369	369	25	25	same	original_labels
+ciprofloxacin	primary	primary	7707	7707	1378	1286	28	28	same	original_labels
+ertapenem	secondary	secondary	3542	3542	90	192	15	15	same	original_labels
+gentamicin	primary	primary	7385	7385	1226	1237	30	30	same	original_labels
+imipenem	excluded	secondary	0	3278	0	163	0	15	excluded to secondary	original_labels
+kanamycin	secondary	secondary	1233	1233	178	178	15	15	same	original_labels
+levofloxacin	primary	primary	3029	3029	902	902	22	22	same	original_labels
+meropenem	secondary	secondary	6238	6238	78	189	15	15	same	original_labels
+nalidixic acid	primary	primary	4605	4605	332	332	26	26	same	original_labels
+piperacillin-tazobactam	secondary	secondary	2886	2886	134	200	15	15	same	original_labels
+streptomycin	primary	primary	4131	4131	1487	1487	22	22	same	original_labels
+sulfisoxazole	primary	primary	4069	4069	1458	1458	21	21	same	original_labels
+tetracycline	primary	primary	7088	7088	3012	3011	26	26	same	original_labels
+tobramycin	secondary	secondary	2923	2923	291	277	15	15	same	original_labels
+trimethoprim-sulfamethoxazole	primary	primary	7304	7304	1450	1382	28	28	same	original_labels

@@ -1,0 +1,13 @@
+# Python 3.12 virtual environment for bin/model_family.py (second and third model family):
+#   python3.12 -m venv .venv-model-family && .venv-model-family/bin/pip install -r environment/model-family.txt
+#
+# The pins of environment/generalisation-benchmark.txt, unchanged, plus LightGBM.
+# A separate environment keeps the published benchmark environment untouched;
+# the stage refits the published family here and must reproduce its numbers to
+# six decimals before any comparison is made.
+numpy==2.3.3
+scipy==1.16.2
+scikit-learn==1.7.2
+sourmash==4.9.4
+coverage==7.10.6
+lightgbm==4.7.0

@@ -1,0 +1,67 @@
+{
+  "analysis_version": "allele_capture_v1",
+  "cohort_id": "ecoli_research_v1",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0019-ecoli-allele-capture.md",
+  "densities": [
+    200,
+    100,
+    50,
+    20
+  ],
+  "description": "Whether the FracMinHash feature spaces retain k-mers that separate one beta-lactamase allele from another, at four densities, with the caller's own allele resolution reported alongside.",
+  "families": [
+    "blaTEM",
+    "blaCTX-M",
+    "blaCMY",
+    "blaSHV"
+  ],
+  "features": {
+    "hash_seed": 42,
+    "ksize": 31,
+    "note": "the feature spaces built by representation_sensitivity_v1, used as they stand; a k-mer counts as sampled when its hash falls below the density's threshold and as kept when it also carries a column of that space",
+    "reference_density": 200
+  },
+  "rescue_drugs": [
+    "cefazolin",
+    "cefepime"
+  ],
+  "spectrum": {
+    "classes": [
+      "extended-spectrum",
+      "broad-spectrum",
+      "inhibitor-resistant",
+      "carbapenemase",
+      "cephalosporinase",
+      "unqualified"
+    ],
+    "families": [
+      "blaTEM",
+      "blaSHV",
+      "blaCMY"
+    ],
+    "note": "blaCTX-M is reported under the pairwise measure only: 265 of its 267 references are annotated extended-spectrum, so the database supplies no spectrum contrast inside the family",
+    "source": "the product name of each AMRFinderPlus reference CDS record"
+  },
+  "upstream": {
+    "amr_calls_sha256": "814d739b85dbb445350b59b5e53961765271e66640bf19514a5ca46ce296ba4d",
+    "determinant_capture_summary_sha256": "b0ea8443781fad5bf3ab4728ce3a4731925946190162fe74e2ae1aa4596a416e",
+    "error_decomposition_config": "benchmark/cohorts/ecoli_research_v1/error_decomposition_v1.json",
+    "error_decomposition_config_sha256": "e97bd57d05b7920766ab09b470ba18f5b956155d5d910b022da41e2cc18daf75",
+    "family_hierarchy_sha256": "00323cb11e1a5195c636b9d7d54d925e8274518300f3b6188ec87edc016b4487",
+    "feature_hashes_scaled_100_sha256": "208336d93a1df51ff411c87cea3b56cd9f239632b6339949da9f9d3a220d4699",
+    "feature_hashes_scaled_200_sha256": "ba783d6869ce5b4b07e823d81789e4935aae6729fbcbecf68dcc79717bb98148",
+    "feature_hashes_scaled_20_sha256": "83dd9a71d53c714b2154a7cb07538df1d2295b0858b0c8d790e69e2dba6806d0",
+    "feature_hashes_scaled_50_sha256": "fa7d431394d369082f901cb961876b2adbfac74f43355613a9c65bf07f9fdc08",
+    "feature_pattern_scaled_100_sha256": "519e5db14dd40ca30419f797af93dd92933e30b586451dde1409340118930255",
+    "feature_pattern_scaled_200_sha256": "e29150335dba04c4e784d9e8e7ac13ae7ab45deb4198386345d5e7662388af77",
+    "feature_pattern_scaled_20_sha256": "d22f48abbcadad21e60ef9e7a2cc619e7c8fc6161b47dd91b7deab1c5eb5425e",
+    "feature_pattern_scaled_50_sha256": "bd4d3dc92d2168a60f451f1e522cf73d514dc50ce8102f2c58d37f51c538bbf5",
+    "gap_rescue_sha256": "72261b9ddf42aa5ef4d83771db74f61d1e693d072d1def0c0fb4dbae8d31ce70",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "reference_cds_sha256": "bcc57417c5a170fb4a664de6898455990fcc296dbfe214b6874d761dad63962c",
+    "representation_config": "benchmark/cohorts/ecoli_research_v1/representation_sensitivity_v1.json",
+    "representation_config_sha256": "f20203e35a3ef978d9eb9620e52f96058da9c5c09a67dc9b8a61ba7e65781566"
+  }
+}

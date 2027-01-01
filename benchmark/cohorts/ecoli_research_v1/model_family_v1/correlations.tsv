@@ -1,0 +1,7 @@
+family	variable	rho	n	published_rho	published_n
+l1	unseen_mechanism_fraction	0.656653	84	0.656653	84
+l1	lineage_shift	-0.181352	84	-0.181352	84
+l2	unseen_mechanism_fraction	0.607043	84	0.656653	84
+l2	lineage_shift	-0.21782	84	-0.181352	84
+lightgbm	unseen_mechanism_fraction	0.57755	84	0.656653	84
+lightgbm	lineage_shift	-0.237634	84	-0.181352	84

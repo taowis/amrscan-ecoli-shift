@@ -1,0 +1,705 @@
+level	variant	cohort	antimicrobial	split_strategy	fold_or_holdout_id	N	N_R	n_train	train_R	comparator_n_train_min	size_deficit	draws	AUROC_random	AUROC_holdout	holdout_gap	holdout_gap_ci_lower	holdout_gap_ci_upper	matched_AUROC_median	matched_AUROC_p05	matched_AUROC_p95	matched_gap_median	matched_gap_p05	matched_gap_p95	residual_gap	size_share	status
+fold	size_only	common	amikacin	lineage	fold1	684	10	2531	37	2570	39	20	0.767062	0.852671	-0.085608	NA	NA	0.787834	0.7598	0.858672	-0.020772	-0.09161	0.007263	-0.064837	NA	complete
+fold	size_and_balance	common	amikacin	lineage	fold1	684	10	2531	37	2570	39	20	0.767062	0.852671	-0.085608	NA	NA	0.820252	0.744874	0.854102	-0.05319	-0.08704	0.022188	-0.032418	NA	complete
+fold	size_only	common	amikacin	lineage	fold2	683	9	2532	38	2570	38	20	0.860534	0.956067	-0.095532	NA	NA	0.851632	0.797247	0.942268	0.008902	-0.081734	0.063287	-0.104435	NA	complete
+fold	size_and_balance	common	amikacin	lineage	fold2	683	9	2532	38	2570	38	0	0.860534	0.956067	-0.095532	NA	NA	NA	NA	NA	NA	NA	NA	-0.095532	NA	balance_not_available
+fold	size_only	common	amikacin	lineage	fold3	683	9	2532	38	2570	38	20	0.940488	0.830284	0.110204	NA	NA	0.891527	0.867573	0.939944	0.048961	0.000544	0.072915	0.061243	NA	complete
+fold	size_and_balance	common	amikacin	lineage	fold3	683	9	2532	38	2570	38	0	0.940488	0.830284	0.110204	NA	NA	NA	NA	NA	NA	NA	NA	0.110204	NA	balance_not_available
+fold	size_only	common	amikacin	lineage	fold4	683	9	2532	38	2570	38	20	0.995219	0.834075	0.161144	NA	NA	0.995219	0.994057	0.996744	0	-0.001525	0.001162	0.161144	NA	complete
+fold	size_and_balance	common	amikacin	lineage	fold4	683	9	2532	38	2570	38	0	0.995219	0.834075	0.161144	NA	NA	NA	NA	NA	NA	NA	NA	0.161144	NA	balance_not_available
+fold	size_only	common	amikacin	lineage	fold5	482	10	2733	37	2570	-163	20	0.889831	0.90911	-0.01928	NA	NA	0.889831	0.889831	0.889831	0	0	0	-0.01928	NA	no_size_deficit
+fold	size_and_balance	common	amikacin	lineage	fold5	482	10	2733	37	2570	-163	20	0.889831	0.90911	-0.01928	NA	NA	0.889831	0.889831	0.889831	0	0	0	-0.01928	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	country	Canada	1239	434	5117	436	5084	-33	20	0.984234	0.982217	0.002018	NA	NA	0.984234	0.984234	0.984234	0	0	0	0.002018	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	country	Canada	1239	434	5117	436	5084	-33	20	0.984234	0.982217	0.002018	NA	NA	0.984234	0.984234	0.984234	0	0	0	0.002018	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	country	Pakistan	54	19	6302	851	5084	-1218	20	0.933835	0.857143	0.076692	NA	NA	0.933835	0.933835	0.933835	0	0	0	0.076692	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	country	Pakistan	54	19	6302	851	5084	-1218	20	0.933835	0.857143	0.076692	NA	NA	0.933835	0.933835	0.933835	0	0	0	0.076692	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	country	Thailand	25	11	6331	859	5084	-1247	20	0.694805	0.75974	-0.064935	NA	NA	0.694805	0.694805	0.694805	0	0	0	-0.064935	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	country	Thailand	25	11	6331	859	5084	-1247	20	0.694805	0.75974	-0.064935	NA	NA	0.694805	0.694805	0.694805	0	0	0	-0.064935	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	country	USA	4965	360	1391	510	5084	3693	20	0.951744	0.852504	0.09924	NA	NA	0.929027	0.912955	0.941011	0.022717	0.010733	0.038789	0.076522	NA	complete
+fold	size_and_balance	common	amoxicillin-clavulanic acid	country	USA	4965	360	1391	510	5084	3693	20	0.951744	0.852504	0.09924	NA	NA	0.948893	0.943376	0.95502	0.002851	-0.003276	0.008368	0.096389	NA	complete
+fold	size_only	common	amoxicillin-clavulanic acid	geography	USA_to_other	1391	510	4965	360	5084	119	20	0.978153	0.976457	0.001696	NA	NA	0.976552	0.974674	0.977833	0.001601	0.00032	0.003479	0.000095	NA	complete
+fold	size_and_balance	common	amoxicillin-clavulanic acid	geography	USA_to_other	1391	510	4965	360	5084	119	0	0.978153	0.976457	0.001696	NA	NA	NA	NA	NA	NA	NA	NA	0.001696	NA	balance_not_available
+fold	size_only	common	amoxicillin-clavulanic acid	lineage	fold1	1272	174	5084	696	5084	0	20	0.970395	0.937457	0.032939	NA	NA	0.970395	0.970395	0.970395	0	0	0	0.032939	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	lineage	fold1	1272	174	5084	696	5084	0	20	0.970395	0.937457	0.032939	NA	NA	0.970395	0.970395	0.970395	0	0	0	0.032939	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	lineage	fold2	1271	174	5085	696	5084	-1	20	0.957428	0.962845	-0.005417	NA	NA	0.957428	0.957428	0.957428	0	0	0	-0.005417	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	lineage	fold2	1271	174	5085	696	5084	-1	20	0.957428	0.962845	-0.005417	NA	NA	0.957428	0.957428	0.957428	0	0	0	-0.005417	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	lineage	fold3	1271	174	5085	696	5084	-1	20	0.987982	0.969962	0.018019	NA	NA	0.987982	0.987982	0.987982	0	0	0	0.018019	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	lineage	fold3	1271	174	5085	696	5084	-1	20	0.987982	0.969962	0.018019	NA	NA	0.987982	0.987982	0.987982	0	0	0	0.018019	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	lineage	fold4	1271	174	5085	696	5084	-1	20	0.962167	0.924095	0.038071	NA	NA	0.962167	0.962167	0.962167	0	0	0	0.038071	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	lineage	fold4	1271	174	5085	696	5084	-1	20	0.962167	0.924095	0.038071	NA	NA	0.962167	0.962167	0.962167	0	0	0	0.038071	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	lineage	fold5	1271	174	5085	696	5084	-1	20	0.966989	0.932281	0.034708	NA	NA	0.966989	0.966989	0.966989	0	0	0	0.034708	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	lineage	fold5	1271	174	5085	696	5084	-1	20	0.966989	0.932281	0.034708	NA	NA	0.966989	0.966989	0.966989	0	0	0	0.034708	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA1322038	134	65	6222	805	5084	-1138	20	0.900334	0.86165	0.038685	NA	NA	0.900334	0.900334	0.900334	0	0	0	0.038685	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA1322038	134	65	6222	805	5084	-1138	20	0.900334	0.86165	0.038685	NA	NA	0.900334	0.900334	0.900334	0	0	0	0.038685	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA266657	76	26	6280	844	5084	-1196	20	0.965385	0.985385	-0.02	NA	NA	0.965385	0.965385	0.965385	0	0	0	-0.02	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA266657	76	26	6280	844	5084	-1196	20	0.965385	0.985385	-0.02	NA	NA	0.965385	0.965385	0.965385	0	0	0	-0.02	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA278886	410	104	5946	766	5084	-862	20	0.913336	0.884867	0.028469	NA	NA	0.913336	0.913336	0.913336	0	0	0	0.028469	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA278886	410	104	5946	766	5084	-862	20	0.913336	0.884867	0.028469	NA	NA	0.913336	0.913336	0.913336	0	0	0	0.028469	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA292663	2500	84	3856	786	5084	1228	20	0.958594	0.946414	0.012181	NA	NA	0.95872	0.947939	0.96606	-0.000126	-0.007466	0.010656	0.012306	NA	complete
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA292663	2500	84	3856	786	5084	1228	0	0.958594	0.946414	0.012181	NA	NA	NA	NA	NA	NA	NA	NA	0.012181	NA	balance_not_available
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA662792	152	33	6204	837	5084	-1120	20	0.982939	0.971225	0.011714	NA	NA	0.982939	0.982939	0.982939	0	0	0	0.011714	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA662792	152	33	6204	837	5084	-1120	20	0.982939	0.971225	0.011714	NA	NA	0.982939	0.982939	0.982939	0	0	0	0.011714	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA809394	1883	101	4473	769	5084	611	20	0.912119	0.692386	0.219733	NA	NA	0.902685	0.894885	0.913871	0.009434	-0.001752	0.017234	0.210299	NA	complete
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA809394	1883	101	4473	769	5084	611	0	0.912119	0.692386	0.219733	NA	NA	NA	NA	NA	NA	NA	NA	0.219733	NA	balance_not_available
+fold	size_only	common	amoxicillin-clavulanic acid	project	PRJNA966974	1084	401	5272	469	5084	-188	20	0.983909	0.981824	0.002085	NA	NA	0.983909	0.983909	0.983909	0	0	0	0.002085	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	project	PRJNA966974	1084	401	5272	469	5084	-188	20	0.983909	0.981824	0.002085	NA	NA	0.983909	0.983909	0.983909	0	0	0	0.002085	NA	no_size_deficit
+fold	size_only	common	amoxicillin-clavulanic acid	temporal	before_2021_to_2021_on	413	113	5943	757	5084	-859	20	0.922566	0.88174	0.040826	NA	NA	0.922566	0.922566	0.922566	0	0	0	0.040826	NA	no_size_deficit
+fold	size_and_balance	common	amoxicillin-clavulanic acid	temporal	before_2021_to_2021_on	413	113	5943	757	5084	-859	20	0.922566	0.88174	0.040826	NA	NA	0.922566	0.922566	0.922566	0	0	0	0.040826	NA	no_size_deficit
+fold	size_only	common	ampicillin	country	Canada	1267	681	6299	2891	6052	-247	20	0.976681	0.968998	0.007683	NA	NA	0.976681	0.976681	0.976681	0	0	0	0.007683	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	country	Canada	1267	681	6299	2891	6052	-247	20	0.976681	0.968998	0.007683	NA	NA	0.976681	0.976681	0.976681	0	0	0	0.007683	NA	no_size_deficit
+fold	size_only	common	ampicillin	country	Pakistan	54	41	7512	3531	6052	-1460	20	0.998124	0.992495	0.005629	NA	NA	0.998124	0.998124	0.998124	0	0	0	0.005629	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	country	Pakistan	54	41	7512	3531	6052	-1460	20	0.998124	0.992495	0.005629	NA	NA	0.998124	0.998124	0.998124	0	0	0	0.005629	NA	no_size_deficit
+fold	size_only	common	ampicillin	country	USA	5798	2408	1768	1164	6052	4284	20	0.986952	0.938568	0.048384	NA	NA	0.983709	0.983137	0.984852	0.003244	0.0021	0.003816	0.04514	NA	complete
+fold	size_and_balance	common	ampicillin	country	USA	5798	2408	1768	1164	6052	4284	20	0.986952	0.938568	0.048384	NA	NA	0.983591	0.982648	0.98475	0.003361	0.002203	0.004304	0.045023	NA	complete
+fold	size_only	common	ampicillin	geography	USA_to_other	1768	1164	5798	2408	6052	254	20	0.981478	0.97084	0.010638	NA	NA	0.981018	0.980282	0.981968	0.00046	-0.00049	0.001196	0.010178	NA	complete
+fold	size_and_balance	common	ampicillin	geography	USA_to_other	1768	1164	5798	2408	6052	254	0	0.981478	0.97084	0.010638	NA	NA	NA	NA	NA	NA	NA	NA	0.010638	NA	balance_not_available
+fold	size_only	common	ampicillin	lineage	fold1	1513	714	6053	2858	6052	-1	20	0.993816	0.993269	0.000547	NA	NA	0.993816	0.993816	0.993816	0	0	0	0.000547	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	lineage	fold1	1513	714	6053	2858	6052	-1	20	0.993816	0.993269	0.000547	NA	NA	0.993816	0.993816	0.993816	0	0	0	0.000547	NA	no_size_deficit
+fold	size_only	common	ampicillin	lineage	fold2	1514	715	6052	2857	6052	0	20	0.982609	0.97854	0.004069	NA	NA	0.982609	0.982609	0.982609	0	0	0	0.004069	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	lineage	fold2	1514	715	6052	2857	6052	0	20	0.982609	0.97854	0.004069	NA	NA	0.982609	0.982609	0.982609	0	0	0	0.004069	NA	no_size_deficit
+fold	size_only	common	ampicillin	lineage	fold3	1513	714	6053	2858	6052	-1	20	0.979791	0.974295	0.005496	NA	NA	0.979791	0.979791	0.979791	0	0	0	0.005496	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	lineage	fold3	1513	714	6053	2858	6052	-1	20	0.979791	0.974295	0.005496	NA	NA	0.979791	0.979791	0.979791	0	0	0	0.005496	NA	no_size_deficit
+fold	size_only	common	ampicillin	lineage	fold4	1513	715	6053	2857	6052	-1	20	0.986395	0.982957	0.003439	NA	NA	0.986395	0.986395	0.986395	0	0	0	0.003439	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	lineage	fold4	1513	715	6053	2857	6052	-1	20	0.986395	0.982957	0.003439	NA	NA	0.986395	0.986395	0.986395	0	0	0	0.003439	NA	no_size_deficit
+fold	size_only	common	ampicillin	lineage	fold5	1513	714	6053	2858	6052	-1	20	0.987861	0.987425	0.000436	NA	NA	0.987861	0.987861	0.987861	0	0	0	0.000436	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	lineage	fold5	1513	714	6053	2858	6052	-1	20	0.987861	0.987425	0.000436	NA	NA	0.987861	0.987861	0.987861	0	0	0	0.000436	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA1271593	308	198	7258	3374	6052	-1206	20	0.99798	0.997291	0.000689	NA	NA	0.99798	0.99798	0.99798	0	0	0	0.000689	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA1271593	308	198	7258	3374	6052	-1206	20	0.99798	0.997291	0.000689	NA	NA	0.99798	0.99798	0.99798	0	0	0	0.000689	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA1322038	134	117	7432	3455	6052	-1380	20	0.978884	0.966315	0.012569	NA	NA	0.978884	0.978884	0.978884	0	0	0	0.012569	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA1322038	134	117	7432	3455	6052	-1380	20	0.978884	0.966315	0.012569	NA	NA	0.978884	0.978884	0.978884	0	0	0	0.012569	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA266657	76	55	7490	3517	6052	-1438	20	0.988745	0.986147	0.002597	NA	NA	0.988745	0.988745	0.988745	0	0	0	0.002597	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA266657	76	55	7490	3517	6052	-1438	20	0.988745	0.986147	0.002597	NA	NA	0.988745	0.988745	0.988745	0	0	0	0.002597	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA278886	499	477	7067	3095	6052	-1015	20	0.774919	0.778111	-0.003192	NA	NA	0.774919	0.774919	0.774919	0	0	0	-0.003192	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA278886	499	477	7067	3095	6052	-1015	20	0.774919	0.778111	-0.003192	NA	NA	0.774919	0.774919	0.774919	0	0	0	-0.003192	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA292663	2642	634	4924	2938	6052	1128	20	0.986764	0.927226	0.059538	NA	NA	0.986354	0.984928	0.98784	0.00041	-0.001076	0.001837	0.059127	NA	complete
+fold	size_and_balance	common	ampicillin	project	PRJNA292663	2642	634	4924	2938	6052	1128	0	0.986764	0.927226	0.059538	NA	NA	NA	NA	NA	NA	NA	NA	0.059538	NA	balance_not_available
+fold	size_only	common	ampicillin	project	PRJNA662792	158	110	7408	3462	6052	-1356	20	0.951326	0.950852	0.000473	NA	NA	0.951326	0.951326	0.951326	0	0	0	0.000473	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA662792	158	110	7408	3462	6052	-1356	20	0.951326	0.950852	0.000473	NA	NA	0.951326	0.951326	0.951326	0	0	0	0.000473	NA	no_size_deficit
+fold	size_only	common	ampicillin	project	PRJNA809394	2071	891	5495	2681	6052	557	20	0.982188	0.970398	0.01179	NA	NA	0.981314	0.979614	0.983194	0.000874	-0.001006	0.002574	0.010916	NA	complete
+fold	size_and_balance	common	ampicillin	project	PRJNA809394	2071	891	5495	2681	6052	557	20	0.982188	0.970398	0.01179	NA	NA	0.982004	0.97941	0.983566	0.000185	-0.001378	0.002778	0.011606	NA	complete
+fold	size_only	common	ampicillin	project	PRJNA966974	1103	566	6463	3006	6052	-411	20	0.978743	0.969502	0.00924	NA	NA	0.978743	0.978743	0.978743	0	0	0	0.00924	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	project	PRJNA966974	1103	566	6463	3006	6052	-411	20	0.978743	0.969502	0.00924	NA	NA	0.978743	0.978743	0.978743	0	0	0	0.00924	NA	no_size_deficit
+fold	size_only	common	ampicillin	temporal	before_2021_to_2021_on	1105	957	6461	2615	6052	-409	20	0.96198	0.944446	0.017534	NA	NA	0.96198	0.96198	0.96198	0	0	0	0.017534	NA	no_size_deficit
+fold	size_and_balance	common	ampicillin	temporal	before_2021_to_2021_on	1105	957	6461	2615	6052	-409	20	0.96198	0.944446	0.017534	NA	NA	0.96198	0.96198	0.96198	0	0	0	0.017534	NA	no_size_deficit
+fold	size_only	common	aztreonam	lineage	fold1	359	108	1903	151	1809	-94	20	0.979453	0.964678	0.014774	NA	NA	0.979453	0.979453	0.979453	0	0	0	0.014774	NA	no_size_deficit
+fold	size_and_balance	common	aztreonam	lineage	fold1	359	108	1903	151	1809	-94	20	0.979453	0.964678	0.014774	NA	NA	0.979453	0.979453	0.979453	0	0	0	0.014774	NA	no_size_deficit
+fold	size_only	common	aztreonam	lineage	fold2	467	29	1795	230	1809	14	20	0.981499	0.981735	-0.000236	NA	NA	0.964651	0.942674	0.984876	0.016848	-0.003377	0.038825	-0.017084	NA	complete
+fold	size_and_balance	common	aztreonam	lineage	fold2	467	29	1795	230	1809	14	0	0.981499	0.981735	-0.000236	NA	NA	NA	NA	NA	NA	NA	NA	-0.000236	NA	balance_not_available
+fold	size_only	common	aztreonam	lineage	fold3	490	52	1772	207	1809	37	20	0.990209	0.995346	-0.005137	NA	NA	0.989133	0.984413	0.990723	0.001076	-0.000514	0.005796	-0.006213	NA	complete
+fold	size_and_balance	common	aztreonam	lineage	fold3	490	52	1772	207	1809	37	20	0.990209	0.995346	-0.005137	NA	NA	0.988716	0.985546	0.991715	0.001493	-0.001506	0.004663	-0.00663	NA	complete
+fold	size_only	common	aztreonam	lineage	fold4	477	39	1785	220	1809	24	20	0.99397	0.990224	0.003747	NA	NA	0.993765	0.9932	0.994503	0.000205	-0.000533	0.00077	0.003542	NA	complete
+fold	size_and_balance	common	aztreonam	lineage	fold4	477	39	1785	220	1809	24	0	0.99397	0.990224	0.003747	NA	NA	NA	NA	NA	NA	NA	NA	0.003747	NA	balance_not_available
+fold	size_only	common	aztreonam	lineage	fold5	469	31	1793	228	1809	16	20	0.998122	0.996649	0.001473	NA	NA	0.998048	0.997735	0.998347	0.000074	-0.000225	0.000387	0.001399	NA	complete
+fold	size_and_balance	common	aztreonam	lineage	fold5	469	31	1793	228	1809	16	0	0.998122	0.996649	0.001473	NA	NA	NA	NA	NA	NA	NA	NA	0.001473	NA	balance_not_available
+fold	size_only	common	cefazolin	country	Canada	160	97	2360	773	2016	-344	20	0.959254	0.956145	0.003109	NA	NA	0.959254	0.959254	0.959254	0	0	0	0.003109	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	country	Canada	160	97	2360	773	2016	-344	20	0.959254	0.956145	0.003109	NA	NA	0.959254	0.959254	0.959254	0	0	0	0.003109	NA	no_size_deficit
+fold	size_only	common	cefazolin	country	USA	2359	772	161	98	2016	1855	20	0.957234	0.658756	0.298478	NA	NA	0.892219	0.876373	0.904211	0.065015	0.053023	0.080861	0.233463	NA	complete
+fold	size_and_balance	common	cefazolin	country	USA	2359	772	161	98	2016	1855	20	0.957234	0.658756	0.298478	NA	NA	0.889578	0.877997	0.907115	0.067656	0.050119	0.079237	0.230822	NA	complete
+fold	size_only	common	cefazolin	geography	USA_to_other	161	98	2359	772	2016	-343	20	0.95967	0.953191	0.006479	NA	NA	0.95967	0.95967	0.95967	0	0	0	0.006479	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	geography	USA_to_other	161	98	2359	772	2016	-343	20	0.95967	0.953191	0.006479	NA	NA	0.95967	0.95967	0.95967	0	0	0	0.006479	NA	no_size_deficit
+fold	size_only	common	cefazolin	lineage	fold1	409	313	2111	557	2016	-95	20	0.911641	0.902622	0.009019	NA	NA	0.911641	0.911641	0.911641	0	0	0	0.009019	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	lineage	fold1	409	313	2111	557	2016	-95	20	0.911641	0.902622	0.009019	NA	NA	0.911641	0.911641	0.911641	0	0	0	0.009019	NA	no_size_deficit
+fold	size_only	common	cefazolin	lineage	fold2	482	93	2038	777	2016	-22	20	0.929513	0.903862	0.025652	NA	NA	0.929513	0.929513	0.929513	0	0	0	0.025652	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	lineage	fold2	482	93	2038	777	2016	-22	20	0.929513	0.903862	0.025652	NA	NA	0.929513	0.929513	0.929513	0	0	0	0.025652	NA	no_size_deficit
+fold	size_only	common	cefazolin	lineage	fold3	522	133	1998	737	2016	18	20	0.969074	0.948857	0.020218	NA	NA	0.969239	0.96638	0.97108	-0.000164	-0.002005	0.002694	0.020382	NA	complete
+fold	size_and_balance	common	cefazolin	lineage	fold3	522	133	1998	737	2016	18	0	0.969074	0.948857	0.020218	NA	NA	NA	NA	NA	NA	NA	NA	0.020218	NA	balance_not_available
+fold	size_only	common	cefazolin	lineage	fold4	553	165	1967	705	2016	49	20	0.927632	0.903507	0.024125	NA	NA	0.925789	0.9212	0.929731	0.001843	-0.002099	0.006432	0.022282	NA	complete
+fold	size_and_balance	common	cefazolin	lineage	fold4	553	165	1967	705	2016	49	0	0.927632	0.903507	0.024125	NA	NA	NA	NA	NA	NA	NA	NA	0.024125	NA	balance_not_available
+fold	size_only	common	cefazolin	lineage	fold5	554	166	1966	704	2016	50	20	0.970547	0.935971	0.034576	NA	NA	0.968971	0.967133	0.970336	0.001576	0.000211	0.003415	0.033001	NA	complete
+fold	size_and_balance	common	cefazolin	lineage	fold5	554	166	1966	704	2016	50	0	0.970547	0.935971	0.034576	NA	NA	NA	NA	NA	NA	NA	NA	0.034576	NA	balance_not_available
+fold	size_only	common	cefazolin	project	PRJNA278886	337	322	2183	548	2016	-167	20	0.618219	0.681988	-0.063768	NA	NA	0.618219	0.618219	0.618219	0	0	0	-0.063768	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	project	PRJNA278886	337	322	2183	548	2016	-167	20	0.618219	0.681988	-0.063768	NA	NA	0.618219	0.618219	0.618219	0	0	0	-0.063768	NA	no_size_deficit
+fold	size_only	common	cefazolin	project	PRJNA662792	158	97	2362	773	2016	-346	20	0.957918	0.952256	0.005662	NA	NA	0.957918	0.957918	0.957918	0	0	0	0.005662	NA	no_size_deficit
+fold	size_and_balance	common	cefazolin	project	PRJNA662792	158	97	2362	773	2016	-346	20	0.957918	0.952256	0.005662	NA	NA	0.957918	0.957918	0.957918	0	0	0	0.005662	NA	no_size_deficit
+fold	size_only	common	cefazolin	project	PRJNA809394	1913	346	607	524	2016	1409	20	0.921647	0.753612	0.168035	NA	NA	0.871012	0.85187	0.882916	0.050635	0.038731	0.069777	0.1174	NA	complete
+fold	size_and_balance	common	cefazolin	project	PRJNA809394	1913	346	607	524	2016	1409	20	0.921647	0.753612	0.168035	NA	NA	0.844393	0.827263	0.855433	0.077254	0.066215	0.094384	0.090781	NA	complete
+fold	size_only	common	cefepime	country	Netherlands	338	283	3194	373	2825	-369	20	0.92239	0.846354	0.076036	NA	NA	0.92239	0.92239	0.92239	0	0	0	0.076036	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	country	Netherlands	338	283	3194	373	2825	-369	20	0.92239	0.846354	0.076036	NA	NA	0.92239	0.92239	0.92239	0	0	0	0.076036	NA	no_size_deficit
+fold	size_only	common	cefepime	country	Pakistan	49	28	3483	628	2825	-658	20	0.964286	0.981293	-0.017007	NA	NA	0.964286	0.964286	0.964286	0	0	0	-0.017007	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	country	Pakistan	49	28	3483	628	2825	-658	20	0.964286	0.981293	-0.017007	NA	NA	0.964286	0.964286	0.964286	0	0	0	-0.017007	NA	no_size_deficit
+fold	size_only	common	cefepime	country	USA	2913	259	619	397	2825	2206	20	0.944746	0.857277	0.087468	NA	NA	0.91992	0.913448	0.929104	0.024826	0.015642	0.031298	0.062643	NA	complete
+fold	size_and_balance	common	cefepime	country	USA	2913	259	619	397	2825	2206	20	0.944746	0.857277	0.087468	NA	NA	0.931807	0.927032	0.938666	0.012939	0.00608	0.017714	0.07453	NA	complete
+fold	size_only	common	cefepime	geography	USA_to_other	619	397	2913	259	2825	-88	20	0.95407	0.842359	0.111711	NA	NA	0.95407	0.95407	0.95407	0	0	0	0.111711	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	geography	USA_to_other	619	397	2913	259	2825	-88	20	0.95407	0.842359	0.111711	NA	NA	0.95407	0.95407	0.95407	0	0	0	0.111711	NA	no_size_deficit
+fold	size_only	common	cefepime	lineage	fold1	615	150	2917	506	2825	-92	20	0.907599	0.893147	0.014452	NA	NA	0.907599	0.907599	0.907599	0	0	0	0.014452	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	lineage	fold1	615	150	2917	506	2825	-92	20	0.907599	0.893147	0.014452	NA	NA	0.907599	0.907599	0.907599	0	0	0	0.014452	NA	no_size_deficit
+fold	size_only	common	cefepime	lineage	fold2	715	112	2817	544	2825	8	20	0.977257	0.956053	0.021204	NA	NA	0.981913	0.977381	0.984076	-0.004657	-0.006819	-0.000124	0.02586	NA	complete
+fold	size_and_balance	common	cefepime	lineage	fold2	715	112	2817	544	2825	8	0	0.977257	0.956053	0.021204	NA	NA	NA	NA	NA	NA	NA	NA	0.021204	NA	balance_not_available
+fold	size_only	common	cefepime	lineage	fold3	739	137	2793	519	2825	32	20	0.969227	0.958993	0.010234	NA	NA	0.968505	0.965632	0.974958	0.000721	-0.005732	0.003595	0.009512	NA	complete
+fold	size_and_balance	common	cefepime	lineage	fold3	739	137	2793	519	2825	32	20	0.969227	0.958993	0.010234	NA	NA	0.969463	0.96658	0.972972	-0.000236	-0.003745	0.002647	0.01047	NA	complete
+fold	size_only	common	cefepime	lineage	fold4	738	135	2794	521	2825	31	20	0.968085	0.958387	0.009698	NA	NA	0.969498	0.965072	0.972599	-0.001413	-0.004514	0.003013	0.011111	NA	complete
+fold	size_and_balance	common	cefepime	lineage	fold4	738	135	2794	521	2825	31	20	0.968085	0.958387	0.009698	NA	NA	0.96921	0.966321	0.970887	-0.001124	-0.002801	0.001764	0.010822	NA	complete
+fold	size_only	common	cefepime	lineage	fold5	725	122	2807	534	2825	18	20	0.978591	0.962986	0.015605	NA	NA	0.980188	0.978798	0.981576	-0.001597	-0.002985	-0.000207	0.017202	NA	complete
+fold	size_and_balance	common	cefepime	lineage	fold5	725	122	2807	534	2825	18	0	0.978591	0.962986	0.015605	NA	NA	NA	NA	NA	NA	NA	NA	0.015605	NA	balance_not_available
+fold	size_only	common	cefepime	project	PRJNA1271593	300	65	3232	591	2825	-407	20	0.982455	0.980295	0.00216	NA	NA	0.982455	0.982455	0.982455	0	0	0	0.00216	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	project	PRJNA1271593	300	65	3232	591	2825	-407	20	0.982455	0.980295	0.00216	NA	NA	0.982455	0.982455	0.982455	0	0	0	0.00216	NA	no_size_deficit
+fold	size_only	common	cefepime	project	PRJNA1322038	123	87	3409	569	2825	-584	20	0.956897	0.949553	0.007344	NA	NA	0.956897	0.956897	0.956897	0	0	0	0.007344	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	project	PRJNA1322038	123	87	3409	569	2825	-584	20	0.956897	0.949553	0.007344	NA	NA	0.956897	0.956897	0.956897	0	0	0	0.007344	NA	no_size_deficit
+fold	size_only	common	cefepime	project	PRJNA278886	471	90	3061	566	2825	-236	20	0.737241	0.696661	0.04058	NA	NA	0.737241	0.737241	0.737241	0	0	0	0.04058	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	project	PRJNA278886	471	90	3061	566	2825	-236	20	0.737241	0.696661	0.04058	NA	NA	0.737241	0.737241	0.737241	0	0	0	0.04058	NA	no_size_deficit
+fold	size_only	common	cefepime	project	PRJNA510429	86	19	3446	637	2825	-621	20	0.759623	0.70542	0.054203	NA	NA	0.759623	0.759623	0.759623	0	0	0	0.054203	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	project	PRJNA510429	86	19	3446	637	2825	-621	20	0.759623	0.70542	0.054203	NA	NA	0.759623	0.759623	0.759623	0	0	0	0.054203	NA	no_size_deficit
+fold	size_only	common	cefepime	project	PRJNA809394	2039	82	1493	574	2825	1332	20	0.983611	0.941944	0.041667	NA	NA	0.982193	0.976273	0.989281	0.001418	-0.00567	0.007338	0.04025	NA	complete
+fold	size_and_balance	common	cefepime	project	PRJNA809394	2039	82	1493	574	2825	1332	0	0.983611	0.941944	0.041667	NA	NA	NA	NA	NA	NA	NA	NA	0.041667	NA	balance_not_available
+fold	size_only	common	cefepime	project	PRJNA885502	338	283	3194	373	2825	-369	20	0.92239	0.846354	0.076036	NA	NA	0.92239	0.92239	0.92239	0	0	0	0.076036	NA	no_size_deficit
+fold	size_and_balance	common	cefepime	project	PRJNA885502	338	283	3194	373	2825	-369	20	0.92239	0.846354	0.076036	NA	NA	0.92239	0.92239	0.92239	0	0	0	0.076036	NA	no_size_deficit
+fold	size_only	common	cefepime	temporal	before_2021_to_2021_on	1077	467	2455	189	2825	370	20	0.935371	0.750658	0.184712	NA	NA	0.934114	0.92976	0.93763	0.001257	-0.00226	0.005611	0.183456	NA	complete
+fold	size_and_balance	common	cefepime	temporal	before_2021_to_2021_on	1077	467	2455	189	2825	370	20	0.935371	0.750658	0.184712	NA	NA	0.921158	0.914754	0.926262	0.014213	0.009108	0.020617	0.1705	NA	complete
+fold	size_only	common	cefoxitin	country	Canada	1255	435	3772	440	4021	249	20	0.978391	0.977568	0.000823	NA	NA	0.978929	0.978218	0.981329	-0.000538	-0.002939	0.000173	0.001361	NA	complete
+fold	size_and_balance	common	cefoxitin	country	Canada	1255	435	3772	440	4021	249	0	0.978391	0.977568	0.000823	NA	NA	NA	NA	NA	NA	NA	NA	0.000823	NA	balance_not_available
+fold	size_only	common	cefoxitin	country	Netherlands	440	162	4587	713	4021	-566	20	0.934264	0.8471	0.087164	NA	NA	0.934264	0.934264	0.934264	0	0	0	0.087164	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	country	Netherlands	440	162	4587	713	4021	-566	20	0.934264	0.8471	0.087164	NA	NA	0.934264	0.934264	0.934264	0	0	0	0.087164	NA	no_size_deficit
+fold	size_only	common	cefoxitin	country	USA	3206	243	1821	632	4021	2200	20	0.98284	0.924531	0.058309	NA	NA	0.979705	0.974225	0.983154	0.003136	-0.000313	0.008616	0.055173	NA	complete
+fold	size_and_balance	common	cefoxitin	country	USA	3206	243	1821	632	4021	2200	20	0.98284	0.924531	0.058309	NA	NA	0.98285	0.979363	0.985339	-0.00001	-0.002498	0.003478	0.058319	NA	complete
+fold	size_only	common	cefoxitin	country	Zambia	30	15	4997	860	4021	-976	20	0.817778	0.671111	0.146667	NA	NA	0.817778	0.817778	0.817778	0	0	0	0.146667	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	country	Zambia	30	15	4997	860	4021	-976	20	0.817778	0.671111	0.146667	NA	NA	0.817778	0.817778	0.817778	0	0	0	0.146667	NA	no_size_deficit
+fold	size_only	common	cefoxitin	geography	USA_to_other	1821	632	3206	243	4021	815	20	0.967805	0.953367	0.014439	NA	NA	0.968572	0.965468	0.973265	-0.000766	-0.00546	0.002337	0.015205	NA	complete
+fold	size_and_balance	common	cefoxitin	geography	USA_to_other	1821	632	3206	243	4021	815	20	0.967805	0.953367	0.014439	NA	NA	0.967501	0.960811	0.972062	0.000305	-0.004257	0.006994	0.014134	NA	complete
+fold	size_only	common	cefoxitin	lineage	fold1	1006	175	4021	700	4021	0	20	0.977961	0.982561	-0.0046	NA	NA	0.977961	0.977961	0.977961	0	0	0	-0.0046	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	lineage	fold1	1006	175	4021	700	4021	0	20	0.977961	0.982561	-0.0046	NA	NA	0.977961	0.977961	0.977961	0	0	0	-0.0046	NA	no_size_deficit
+fold	size_only	common	cefoxitin	lineage	fold2	1005	175	4022	700	4021	-1	20	0.970286	0.965046	0.005239	NA	NA	0.970286	0.970286	0.970286	0	0	0	0.005239	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	lineage	fold2	1005	175	4022	700	4021	-1	20	0.970286	0.965046	0.005239	NA	NA	0.970286	0.970286	0.970286	0	0	0	0.005239	NA	no_size_deficit
+fold	size_only	common	cefoxitin	lineage	fold3	1005	175	4022	700	4021	-1	20	0.982912	0.979064	0.003849	NA	NA	0.982912	0.982912	0.982912	0	0	0	0.003849	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	lineage	fold3	1005	175	4022	700	4021	-1	20	0.982912	0.979064	0.003849	NA	NA	0.982912	0.982912	0.982912	0	0	0	0.003849	NA	no_size_deficit
+fold	size_only	common	cefoxitin	lineage	fold4	1006	175	4021	700	4021	0	20	0.986154	0.977958	0.008197	NA	NA	0.986154	0.986154	0.986154	0	0	0	0.008197	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	lineage	fold4	1006	175	4021	700	4021	0	20	0.986154	0.977958	0.008197	NA	NA	0.986154	0.986154	0.986154	0	0	0	0.008197	NA	no_size_deficit
+fold	size_only	common	cefoxitin	lineage	fold5	1005	175	4022	700	4021	-1	20	0.951604	0.967466	-0.015862	NA	NA	0.951604	0.951604	0.951604	0	0	0	-0.015862	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	lineage	fold5	1005	175	4022	700	4021	-1	20	0.951604	0.967466	-0.015862	NA	NA	0.951604	0.951604	0.951604	0	0	0	-0.015862	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA1322038	121	33	4906	842	4021	-885	20	0.929063	0.874311	0.054752	NA	NA	0.929063	0.929063	0.929063	0	0	0	0.054752	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	project	PRJNA1322038	121	33	4906	842	4021	-885	20	0.929063	0.874311	0.054752	NA	NA	0.929063	0.929063	0.929063	0	0	0	0.054752	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA266657	76	24	4951	851	4021	-930	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	project	PRJNA266657	76	24	4951	851	4021	-930	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA278886	413	102	4614	773	4021	-593	20	0.851869	0.746548	0.105321	NA	NA	0.851869	0.851869	0.851869	0	0	0	0.105321	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	project	PRJNA278886	413	102	4614	773	4021	-593	20	0.851869	0.746548	0.105321	NA	NA	0.851869	0.851869	0.851869	0	0	0	0.105321	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA292663	2612	71	2415	804	4021	1606	20	0.991492	0.985383	0.006108	NA	NA	0.992215	0.986605	0.9964	-0.000723	-0.004908	0.004887	0.006832	NA	complete
+fold	size_and_balance	common	cefoxitin	project	PRJNA292663	2612	71	2415	804	4021	1606	0	0.991492	0.985383	0.006108	NA	NA	NA	NA	NA	NA	NA	NA	0.006108	NA	balance_not_available
+fold	size_only	common	cefoxitin	project	PRJNA662792	156	32	4871	843	4021	-850	20	0.999496	0.998236	0.00126	NA	NA	0.999496	0.999496	0.999496	0	0	0	0.00126	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	project	PRJNA662792	156	32	4871	843	4021	-850	20	0.999496	0.998236	0.00126	NA	NA	0.999496	0.999496	0.999496	0	0	0	0.00126	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA885502	338	60	4689	815	4021	-668	20	0.921493	0.877878	0.043615	NA	NA	0.921493	0.921493	0.921493	0	0	0	0.043615	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	project	PRJNA885502	338	60	4689	815	4021	-668	20	0.921493	0.877878	0.043615	NA	NA	0.921493	0.921493	0.921493	0	0	0	0.043615	NA	no_size_deficit
+fold	size_only	common	cefoxitin	project	PRJNA966974	1095	403	3932	472	4021	89	20	0.976301	0.978186	-0.001884	NA	NA	0.976424	0.975618	0.977883	-0.000123	-0.001582	0.000683	-0.001762	NA	complete
+fold	size_and_balance	common	cefoxitin	project	PRJNA966974	1095	403	3932	472	4021	89	0	0.976301	0.978186	-0.001884	NA	NA	NA	NA	NA	NA	NA	NA	-0.001884	NA	balance_not_available
+fold	size_only	common	cefoxitin	temporal	before_2021_to_2021_on	751	156	4276	719	4021	-255	20	0.896795	0.8218	0.074995	NA	NA	0.896795	0.896795	0.896795	0	0	0	0.074995	NA	no_size_deficit
+fold	size_and_balance	common	cefoxitin	temporal	before_2021_to_2021_on	751	156	4276	719	4021	-255	20	0.896795	0.8218	0.074995	NA	NA	0.896795	0.896795	0.896795	0	0	0	0.074995	NA	no_size_deficit
+fold	size_only	common	ceftazidime	country	Canada	160	98	3085	795	2595	-490	20	0.973667	0.891376	0.082291	NA	NA	0.973667	0.973667	0.973667	0	0	0	0.082291	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	country	Canada	160	98	3085	795	2595	-490	20	0.973667	0.891376	0.082291	NA	NA	0.973667	0.973667	0.973667	0	0	0	0.082291	NA	no_size_deficit
+fold	size_only	common	ceftazidime	country	Netherlands	420	395	2825	498	2595	-230	20	0.96962	0.887291	0.082329	NA	NA	0.96962	0.96962	0.96962	0	0	0	0.082329	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	country	Netherlands	420	395	2825	498	2595	-230	20	0.96962	0.887291	0.082329	NA	NA	0.96962	0.96962	0.96962	0	0	0	0.082329	NA	no_size_deficit
+fold	size_only	common	ceftazidime	country	Pakistan	53	30	3192	863	2595	-597	20	0.978261	0.965942	0.012319	NA	NA	0.978261	0.978261	0.978261	0	0	0	0.012319	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	country	Pakistan	53	30	3192	863	2595	-597	20	0.978261	0.965942	0.012319	NA	NA	0.978261	0.978261	0.978261	0	0	0	0.012319	NA	no_size_deficit
+fold	size_only	common	ceftazidime	country	USA	2512	297	733	596	2595	1862	20	0.961484	0.925204	0.03628	NA	NA	0.952043	0.946999	0.9559	0.009441	0.005584	0.014485	0.026839	NA	complete
+fold	size_and_balance	common	ceftazidime	country	USA	2512	297	733	596	2595	1862	20	0.961484	0.925204	0.03628	NA	NA	0.949779	0.945436	0.952384	0.011705	0.0091	0.016048	0.024575	NA	complete
+fold	size_only	common	ceftazidime	geography	USA_to_other	733	596	2512	297	2595	83	20	0.969554	0.803575	0.165979	NA	NA	0.968623	0.961284	0.971127	0.000931	-0.001574	0.00827	0.165048	NA	complete
+fold	size_and_balance	common	ceftazidime	geography	USA_to_other	733	596	2512	297	2595	83	0	0.969554	0.803575	0.165979	NA	NA	NA	NA	NA	NA	NA	NA	0.165979	NA	balance_not_available
+fold	size_only	common	ceftazidime	lineage	fold1	650	179	2595	714	2595	0	20	0.943316	0.938447	0.004869	NA	NA	0.943316	0.943316	0.943316	0	0	0	0.004869	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	lineage	fold1	650	179	2595	714	2595	0	20	0.943316	0.938447	0.004869	NA	NA	0.943316	0.943316	0.943316	0	0	0	0.004869	NA	no_size_deficit
+fold	size_only	common	ceftazidime	lineage	fold2	649	179	2596	714	2595	-1	20	0.993189	0.991584	0.001605	NA	NA	0.993189	0.993189	0.993189	0	0	0	0.001605	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	lineage	fold2	649	179	2596	714	2595	-1	20	0.993189	0.991584	0.001605	NA	NA	0.993189	0.993189	0.993189	0	0	0	0.001605	NA	no_size_deficit
+fold	size_only	common	ceftazidime	lineage	fold3	649	178	2596	715	2595	-1	20	0.985138	0.986438	-0.0013	NA	NA	0.985138	0.985138	0.985138	0	0	0	-0.0013	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	lineage	fold3	649	178	2596	715	2595	-1	20	0.985138	0.986438	-0.0013	NA	NA	0.985138	0.985138	0.985138	0	0	0	-0.0013	NA	no_size_deficit
+fold	size_only	common	ceftazidime	lineage	fold4	649	178	2596	715	2595	-1	20	0.974391	0.961187	0.013204	NA	NA	0.974391	0.974391	0.974391	0	0	0	0.013204	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	lineage	fold4	649	178	2596	715	2595	-1	20	0.974391	0.961187	0.013204	NA	NA	0.974391	0.974391	0.974391	0	0	0	0.013204	NA	no_size_deficit
+fold	size_only	common	ceftazidime	lineage	fold5	648	179	2597	714	2595	-2	20	0.985742	0.981888	0.003853	NA	NA	0.985742	0.985742	0.985742	0	0	0	0.003853	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	lineage	fold5	648	179	2597	714	2595	-2	20	0.985742	0.981888	0.003853	NA	NA	0.985742	0.985742	0.985742	0	0	0	0.003853	NA	no_size_deficit
+fold	size_only	common	ceftazidime	project	PRJNA1322038	128	89	3117	804	2595	-522	20	0.961971	0.952031	0.009939	NA	NA	0.961971	0.961971	0.961971	0	0	0	0.009939	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	project	PRJNA1322038	128	89	3117	804	2595	-522	20	0.961971	0.952031	0.009939	NA	NA	0.961971	0.961971	0.961971	0	0	0	0.009939	NA	no_size_deficit
+fold	size_only	common	ceftazidime	project	PRJNA278886	444	212	2801	681	2595	-206	20	0.792697	0.760329	0.032368	NA	NA	0.792697	0.792697	0.792697	0	0	0	0.032368	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	project	PRJNA278886	444	212	2801	681	2595	-206	20	0.792697	0.760329	0.032368	NA	NA	0.792697	0.792697	0.792697	0	0	0	0.032368	NA	no_size_deficit
+fold	size_only	common	ceftazidime	project	PRJNA592140	82	62	3163	831	2595	-568	20	1	0.998387	0.001613	NA	NA	1	1	1	0	0	0	0.001613	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	project	PRJNA592140	82	62	3163	831	2595	-568	20	1	0.998387	0.001613	NA	NA	1	1	1	0	0	0	0.001613	NA	no_size_deficit
+fold	size_only	common	ceftazidime	project	PRJNA662792	158	98	3087	795	2595	-492	20	0.972789	0.957313	0.015476	NA	NA	0.972789	0.972789	0.972789	0	0	0	0.015476	NA	no_size_deficit
+fold	size_and_balance	common	ceftazidime	project	PRJNA662792	158	98	3087	795	2595	-492	20	0.972789	0.957313	0.015476	NA	NA	0.972789	0.972789	0.972789	0	0	0	0.015476	NA	no_size_deficit
+fold	size_only	common	ceftazidime	project	PRJNA809394	2050	80	1195	813	2595	1400	20	0.982678	0.952989	0.029689	NA	NA	0.97789	0.971173	0.982635	0.004787	0.000042	0.011505	0.024902	NA	complete
+fold	size_and_balance	common	ceftazidime	project	PRJNA809394	2050	80	1195	813	2595	1400	0	0.982678	0.952989	0.029689	NA	NA	NA	NA	NA	NA	NA	NA	0.029689	NA	balance_not_available
+fold	size_only	common	ceftazidime	temporal	before_2021_to_2021_on	783	552	2462	341	2595	133	20	0.900503	0.678042	0.222461	NA	NA	0.895163	0.891855	0.899292	0.005341	0.001211	0.008648	0.217121	NA	complete
+fold	size_and_balance	common	ceftazidime	temporal	before_2021_to_2021_on	783	552	2462	341	2595	133	0	0.900503	0.678042	0.222461	NA	NA	NA	NA	NA	NA	NA	NA	0.222461	NA	balance_not_available
+fold	size_only	common	ceftiofur	lineage	fold1	260	103	1040	412	1040	0	20	0.983365	0.980397	0.002968	NA	NA	0.983365	0.983365	0.983365	0	0	0	0.002968	NA	no_size_deficit
+fold	size_and_balance	common	ceftiofur	lineage	fold1	260	103	1040	412	1040	0	20	0.983365	0.980397	0.002968	NA	NA	0.983365	0.983365	0.983365	0	0	0	0.002968	NA	no_size_deficit
+fold	size_only	common	ceftiofur	lineage	fold2	260	103	1040	412	1040	0	20	0.964443	0.974522	-0.01008	NA	NA	0.964443	0.964443	0.964443	0	0	0	-0.01008	NA	no_size_deficit
+fold	size_and_balance	common	ceftiofur	lineage	fold2	260	103	1040	412	1040	0	20	0.964443	0.974522	-0.01008	NA	NA	0.964443	0.964443	0.964443	0	0	0	-0.01008	NA	no_size_deficit
+fold	size_only	common	ceftiofur	lineage	fold3	260	103	1040	412	1040	0	20	0.993878	0.993445	0.000433	NA	NA	0.993878	0.993878	0.993878	0	0	0	0.000433	NA	no_size_deficit
+fold	size_and_balance	common	ceftiofur	lineage	fold3	260	103	1040	412	1040	0	20	0.993878	0.993445	0.000433	NA	NA	0.993878	0.993878	0.993878	0	0	0	0.000433	NA	no_size_deficit
+fold	size_only	common	ceftiofur	lineage	fold4	260	103	1040	412	1040	0	20	0.983365	0.979964	0.003401	NA	NA	0.983365	0.983365	0.983365	0	0	0	0.003401	NA	no_size_deficit
+fold	size_and_balance	common	ceftiofur	lineage	fold4	260	103	1040	412	1040	0	20	0.983365	0.979964	0.003401	NA	NA	0.983365	0.983365	0.983365	0	0	0	0.003401	NA	no_size_deficit
+fold	size_only	common	ceftiofur	lineage	fold5	260	103	1040	412	1040	0	20	0.962804	0.963206	-0.000402	NA	NA	0.962804	0.962804	0.962804	0	0	0	-0.000402	NA	no_size_deficit
+fold	size_and_balance	common	ceftiofur	lineage	fold5	260	103	1040	412	1040	0	20	0.962804	0.963206	-0.000402	NA	NA	0.962804	0.962804	0.962804	0	0	0	-0.000402	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	country	Canada	1263	508	5654	967	5533	-121	20	0.983239	0.980647	0.002592	NA	NA	0.983239	0.983239	0.983239	0	0	0	0.002592	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	country	Canada	1263	508	5654	967	5533	-121	20	0.983239	0.980647	0.002592	NA	NA	0.983239	0.983239	0.983239	0	0	0	0.002592	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	country	Pakistan	54	34	6863	1441	5533	-1330	20	0.986765	0.991176	-0.004412	NA	NA	0.986765	0.986765	0.986765	0	0	0	-0.004412	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	country	Pakistan	54	34	6863	1441	5533	-1330	20	0.986765	0.991176	-0.004412	NA	NA	0.986765	0.986765	0.986765	0	0	0	-0.004412	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	country	USA	5490	830	1427	645	5533	4106	20	0.987307	0.971713	0.015594	NA	NA	0.986489	0.984735	0.987935	0.000818	-0.000629	0.002572	0.014776	NA	complete
+fold	size_and_balance	common	ceftriaxone	country	USA	5490	830	1427	645	5533	4106	20	0.987307	0.971713	0.015594	NA	NA	0.986706	0.985356	0.988535	0.000601	-0.001229	0.00195	0.014993	NA	complete
+fold	size_only	common	ceftriaxone	geography	USA_to_other	1427	645	5490	830	5533	43	20	0.982788	0.980887	0.001901	NA	NA	0.981828	0.980134	0.983095	0.000961	-0.000307	0.002654	0.000941	NA	complete
+fold	size_and_balance	common	ceftriaxone	geography	USA_to_other	1427	645	5490	830	5533	43	0	0.982788	0.980887	0.001901	NA	NA	NA	NA	NA	NA	NA	NA	0.001901	NA	balance_not_available
+fold	size_only	common	ceftriaxone	lineage	fold1	863	333	6054	1142	5533	-521	20	0.990203	0.988373	0.00183	NA	NA	0.990203	0.990203	0.990203	0	0	0	0.00183	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	lineage	fold1	863	333	6054	1142	5533	-521	20	0.990203	0.988373	0.00183	NA	NA	0.990203	0.990203	0.990203	0	0	0	0.00183	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	lineage	fold2	1509	281	5408	1194	5533	125	20	0.981592	0.983321	-0.001729	NA	NA	0.983947	0.981651	0.985965	-0.002355	-0.004373	-0.000058	0.000627	NA	complete
+fold	size_and_balance	common	ceftriaxone	lineage	fold2	1509	281	5408	1194	5533	125	0	0.981592	0.983321	-0.001729	NA	NA	NA	NA	NA	NA	NA	NA	-0.001729	NA	balance_not_available
+fold	size_only	common	ceftriaxone	lineage	fold3	1508	280	5409	1195	5533	124	20	0.993705	0.988489	0.005216	NA	NA	0.992902	0.989511	0.993972	0.000803	-0.000267	0.004194	0.004413	NA	complete
+fold	size_and_balance	common	ceftriaxone	lineage	fold3	1508	280	5409	1195	5533	124	0	0.993705	0.988489	0.005216	NA	NA	NA	NA	NA	NA	NA	NA	0.005216	NA	balance_not_available
+fold	size_only	common	ceftriaxone	lineage	fold4	1521	293	5396	1182	5533	137	20	0.984197	0.980794	0.003403	NA	NA	0.984111	0.980439	0.986319	0.000086	-0.002122	0.003758	0.003317	NA	complete
+fold	size_and_balance	common	ceftriaxone	lineage	fold4	1521	293	5396	1182	5533	137	0	0.984197	0.980794	0.003403	NA	NA	NA	NA	NA	NA	NA	NA	0.003403	NA	balance_not_available
+fold	size_only	common	ceftriaxone	lineage	fold5	1516	288	5401	1187	5533	132	20	0.984485	0.979475	0.00501	NA	NA	0.986073	0.981976	0.987565	-0.001588	-0.00308	0.00251	0.006598	NA	complete
+fold	size_and_balance	common	ceftriaxone	lineage	fold5	1516	288	5401	1187	5533	132	0	0.984485	0.979475	0.00501	NA	NA	NA	NA	NA	NA	NA	NA	0.00501	NA	balance_not_available
+fold	size_only	common	ceftriaxone	project	PRJNA1322038	134	109	6783	1366	5533	-1250	20	0.954495	0.941651	0.012844	NA	NA	0.954495	0.954495	0.954495	0	0	0	0.012844	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	project	PRJNA1322038	134	109	6783	1366	5533	-1250	20	0.954495	0.941651	0.012844	NA	NA	0.954495	0.954495	0.954495	0	0	0	0.012844	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	project	PRJNA266657	76	24	6841	1451	5533	-1308	20	0.960737	0.980769	-0.020032	NA	NA	0.960737	0.960737	0.960737	0	0	0	-0.020032	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	project	PRJNA266657	76	24	6841	1451	5533	-1308	20	0.960737	0.980769	-0.020032	NA	NA	0.960737	0.960737	0.960737	0	0	0	-0.020032	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	project	PRJNA278886	493	452	6424	1023	5533	-891	20	0.703243	0.728874	-0.025631	NA	NA	0.703243	0.703243	0.703243	0	0	0	-0.025631	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	project	PRJNA278886	493	452	6424	1023	5533	-891	20	0.703243	0.728874	-0.025631	NA	NA	0.703243	0.703243	0.703243	0	0	0	-0.025631	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	project	PRJNA292663	2643	65	4274	1410	5533	1259	20	0.99997	0.999976	-0.000006	NA	NA	0.999973	0.999904	0.999988	-0.000003	-0.000018	0.000067	-0.000003	NA	complete
+fold	size_and_balance	common	ceftriaxone	project	PRJNA292663	2643	65	4274	1410	5533	1259	0	0.99997	0.999976	-0.000006	NA	NA	NA	NA	NA	NA	NA	NA	-0.000006	NA	balance_not_available
+fold	size_only	common	ceftriaxone	project	PRJNA662792	158	100	6759	1375	5533	-1226	20	0.982241	0.97	0.012241	NA	NA	0.982241	0.982241	0.982241	0	0	0	0.012241	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	project	PRJNA662792	158	100	6759	1375	5533	-1226	20	0.982241	0.97	0.012241	NA	NA	0.982241	0.982241	0.982241	0	0	0	0.012241	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	project	PRJNA809394	2074	142	4843	1333	5533	690	20	0.984955	0.98899	-0.004035	NA	NA	0.987867	0.985148	0.991676	-0.002911	-0.006721	-0.000193	-0.001124	NA	complete
+fold	size_and_balance	common	ceftriaxone	project	PRJNA809394	2074	142	4843	1333	5533	690	0	0.984955	0.98899	-0.004035	NA	NA	NA	NA	NA	NA	NA	NA	-0.004035	NA	balance_not_available
+fold	size_only	common	ceftriaxone	project	PRJNA966974	1099	404	5818	1071	5533	-285	20	0.982629	0.980869	0.001759	NA	NA	0.982629	0.982629	0.982629	0	0	0	0.001759	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	project	PRJNA966974	1099	404	5818	1071	5533	-285	20	0.982629	0.980869	0.001759	NA	NA	0.982629	0.982629	0.982629	0	0	0	0.001759	NA	no_size_deficit
+fold	size_only	common	ceftriaxone	temporal	before_2021_to_2021_on	438	384	6479	1091	5533	-946	20	0.814598	0.804808	0.00979	NA	NA	0.814598	0.814598	0.814598	0	0	0	0.00979	NA	no_size_deficit
+fold	size_and_balance	common	ceftriaxone	temporal	before_2021_to_2021_on	438	384	6479	1091	5533	-946	20	0.814598	0.804808	0.00979	NA	NA	0.814598	0.814598	0.814598	0	0	0	0.00979	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	country	Canada	1249	87	3137	266	3505	368	20	0.985528	0.996953	-0.011425	NA	NA	0.987442	0.982162	0.993899	-0.001914	-0.008371	0.003366	-0.009511	NA	complete
+fold	size_and_balance	common	chloramphenicol	country	Canada	1249	87	3137	266	3505	368	20	0.985528	0.996953	-0.011425	NA	NA	0.985894	0.98349	0.989182	-0.000366	-0.003654	0.002038	-0.011059	NA	complete
+fold	size_only	common	chloramphenicol	country	Netherlands	338	92	4048	261	3505	-543	20	0.997172	0.995979	0.001193	NA	NA	0.997172	0.997172	0.997172	0	0	0	0.001193	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	country	Netherlands	338	92	4048	261	3505	-543	20	0.997172	0.995979	0.001193	NA	NA	0.997172	0.997172	0.997172	0	0	0	0.001193	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	country	USA	2774	161	1612	192	3505	1893	20	0.992543	0.993261	-0.000718	NA	NA	0.993356	0.991552	0.993823	-0.000813	-0.00128	0.000991	0.000095	NA	complete
+fold	size_and_balance	common	chloramphenicol	country	USA	2774	161	1612	192	3505	1893	20	0.992543	0.993261	-0.000718	NA	NA	0.992239	0.990183	0.995294	0.000304	-0.002751	0.00236	-0.001022	NA	complete
+fold	size_only	common	chloramphenicol	geography	USA_to_other	1612	192	2774	161	3505	731	20	0.987863	0.992132	-0.004269	NA	NA	0.989734	0.987268	0.992647	-0.001871	-0.004784	0.000595	-0.002399	NA	complete
+fold	size_and_balance	common	chloramphenicol	geography	USA_to_other	1612	192	2774	161	3505	731	20	0.987863	0.992132	-0.004269	NA	NA	0.989902	0.98802	0.99182	-0.002038	-0.003957	-0.000157	-0.002231	NA	complete
+fold	size_only	common	chloramphenicol	lineage	fold1	881	70	3505	283	3505	0	20	0.998802	0.998732	0.00007	NA	NA	0.998802	0.998802	0.998802	0	0	0	0.00007	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	lineage	fold1	881	70	3505	283	3505	0	20	0.998802	0.998732	0.00007	NA	NA	0.998802	0.998802	0.998802	0	0	0	0.00007	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	lineage	fold2	875	71	3511	282	3505	-6	20	0.964351	0.972935	-0.008584	NA	NA	0.964351	0.964351	0.964351	0	0	0	-0.008584	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	lineage	fold2	875	71	3511	282	3505	-6	20	0.964351	0.972935	-0.008584	NA	NA	0.964351	0.964351	0.964351	0	0	0	-0.008584	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	lineage	fold3	875	71	3511	282	3505	-6	20	0.994937	0.987352	0.007585	NA	NA	0.994937	0.994937	0.994937	0	0	0	0.007585	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	lineage	fold3	875	71	3511	282	3505	-6	20	0.994937	0.987352	0.007585	NA	NA	0.994937	0.994937	0.994937	0	0	0	0.007585	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	lineage	fold4	881	70	3505	283	3505	0	20	0.998168	0.999005	-0.000837	NA	NA	0.998168	0.998168	0.998168	0	0	0	-0.000837	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	lineage	fold4	881	70	3505	283	3505	0	20	0.998168	0.999005	-0.000837	NA	NA	0.998168	0.998168	0.998168	0	0	0	-0.000837	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	lineage	fold5	874	71	3512	282	3505	-7	20	0.995913	0.999141	-0.003227	NA	NA	0.995913	0.995913	0.995913	0	0	0	-0.003227	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	lineage	fold5	874	71	3512	282	3505	-7	20	0.995913	0.999141	-0.003227	NA	NA	0.995913	0.995913	0.995913	0	0	0	-0.003227	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	project	PRJNA266657	76	55	4310	298	3505	-805	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	project	PRJNA266657	76	55	4310	298	3505	-805	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	project	PRJNA292663	2601	64	1785	289	3505	1720	20	0.982035	0.982841	-0.000807	NA	NA	0.983266	0.980359	0.987145	-0.001232	-0.00511	0.001675	0.000425	NA	complete
+fold	size_and_balance	common	chloramphenicol	project	PRJNA292663	2601	64	1785	289	3505	1720	0	0.982035	0.982841	-0.000807	NA	NA	NA	NA	NA	NA	NA	NA	-0.000807	NA	balance_not_available
+fold	size_only	common	chloramphenicol	project	PRJNA662792	154	28	4232	325	3505	-727	20	0.951814	0.981859	-0.030045	NA	NA	0.951814	0.951814	0.951814	0	0	0	-0.030045	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	project	PRJNA662792	154	28	4232	325	3505	-727	20	0.951814	0.981859	-0.030045	NA	NA	0.951814	0.951814	0.951814	0	0	0	-0.030045	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	project	PRJNA885502	338	92	4048	261	3505	-543	20	0.997172	0.995979	0.001193	NA	NA	0.997172	0.997172	0.997172	0	0	0	0.001193	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	project	PRJNA885502	338	92	4048	261	3505	-543	20	0.997172	0.995979	0.001193	NA	NA	0.997172	0.997172	0.997172	0	0	0	0.001193	NA	no_size_deficit
+fold	size_only	common	chloramphenicol	project	PRJNA966974	1091	59	3295	294	3505	210	20	1	0.999984	0.000016	NA	NA	1	1	1	0	0	0	0.000016	NA	complete
+fold	size_and_balance	common	chloramphenicol	project	PRJNA966974	1091	59	3295	294	3505	210	0	1	0.999984	0.000016	NA	NA	NA	NA	NA	NA	NA	NA	0.000016	NA	balance_not_available
+fold	size_only	common	chloramphenicol	temporal	before_2021_to_2021_on	353	96	4033	257	3505	-528	20	0.991164	0.992056	-0.000892	NA	NA	0.991164	0.991164	0.991164	0	0	0	-0.000892	NA	no_size_deficit
+fold	size_and_balance	common	chloramphenicol	temporal	before_2021_to_2021_on	353	96	4033	257	3505	-528	20	0.991164	0.992056	-0.000892	NA	NA	0.991164	0.991164	0.991164	0	0	0	-0.000892	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	country	Germany	90	12	7439	1263	6023	-1416	20	0.753205	0.754274	-0.001068	NA	NA	0.753205	0.753205	0.753205	0	0	0	-0.001068	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	country	Germany	90	12	7439	1263	6023	-1416	20	0.753205	0.754274	-0.001068	NA	NA	0.753205	0.753205	0.753205	0	0	0	-0.001068	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	country	Netherlands	338	164	7191	1111	6023	-1168	20	0.912286	0.768293	0.143994	NA	NA	0.912286	0.912286	0.912286	0	0	0	0.143994	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	country	Netherlands	338	164	7191	1111	6023	-1168	20	0.912286	0.768293	0.143994	NA	NA	0.912286	0.912286	0.912286	0	0	0	0.143994	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	country	USA	5745	946	1784	329	6023	4239	20	0.975715	0.94101	0.034704	NA	NA	0.970212	0.967214	0.972913	0.005502	0.002802	0.008501	0.029202	NA	complete
+fold	size_and_balance	common	ciprofloxacin	country	USA	5745	946	1784	329	6023	4239	20	0.975715	0.94101	0.034704	NA	NA	0.97128	0.966579	0.973452	0.004435	0.002263	0.009136	0.03027	NA	complete
+fold	size_only	common	ciprofloxacin	geography	USA_to_other	1784	329	5745	946	6023	278	20	0.970812	0.892196	0.078616	NA	NA	0.9709	0.969504	0.972215	-0.000088	-0.001403	0.001308	0.078704	NA	complete
+fold	size_and_balance	common	ciprofloxacin	geography	USA_to_other	1784	329	5745	946	6023	278	20	0.970812	0.892196	0.078616	NA	NA	0.970741	0.966127	0.972966	0.000071	-0.002154	0.004685	0.078545	NA	complete
+fold	size_only	common	ciprofloxacin	lineage	fold1	684	460	6845	815	6023	-822	20	0.986908	0.989344	-0.002436	NA	NA	0.986908	0.986908	0.986908	0	0	0	-0.002436	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	lineage	fold1	684	460	6845	815	6023	-822	20	0.986908	0.989344	-0.002436	NA	NA	0.986908	0.986908	0.986908	0	0	0	-0.002436	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	lineage	fold2	1710	203	5819	1072	6023	204	20	0.969639	0.958162	0.011477	NA	NA	0.969456	0.965547	0.97286	0.000183	-0.003221	0.004092	0.011294	NA	complete
+fold	size_and_balance	common	ciprofloxacin	lineage	fold2	1710	203	5819	1072	6023	204	0	0.969639	0.958162	0.011477	NA	NA	NA	NA	NA	NA	NA	NA	0.011477	NA	balance_not_available
+fold	size_only	common	ciprofloxacin	lineage	fold3	1760	253	5769	1022	6023	254	20	0.973163	0.974438	-0.001275	NA	NA	0.973628	0.969932	0.976058	-0.000465	-0.002894	0.003232	-0.00081	NA	complete
+fold	size_and_balance	common	ciprofloxacin	lineage	fold3	1760	253	5769	1022	6023	254	0	0.973163	0.974438	-0.001275	NA	NA	NA	NA	NA	NA	NA	NA	-0.001275	NA	balance_not_available
+fold	size_only	common	ciprofloxacin	lineage	fold4	1708	200	5821	1075	6023	202	20	0.956892	0.949125	0.007767	NA	NA	0.95622	0.952291	0.958685	0.000671	-0.001793	0.0046	0.007095	NA	complete
+fold	size_and_balance	common	ciprofloxacin	lineage	fold4	1708	200	5821	1075	6023	202	0	0.956892	0.949125	0.007767	NA	NA	NA	NA	NA	NA	NA	NA	0.007767	NA	balance_not_available
+fold	size_only	common	ciprofloxacin	lineage	fold5	1667	159	5862	1116	6023	161	20	0.945017	0.936671	0.008345	NA	NA	0.946586	0.942806	0.951012	-0.001569	-0.005995	0.002211	0.009915	NA	complete
+fold	size_and_balance	common	ciprofloxacin	lineage	fold5	1667	159	5862	1116	6023	161	0	0.945017	0.936671	0.008345	NA	NA	NA	NA	NA	NA	NA	NA	0.008345	NA	balance_not_available
+fold	size_only	common	ciprofloxacin	project	PRJNA1271593	306	129	7223	1146	6023	-1200	20	0.985679	0.985941	-0.000263	NA	NA	0.985679	0.985679	0.985679	0	0	0	-0.000263	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA1271593	306	129	7223	1146	6023	-1200	20	0.985679	0.985941	-0.000263	NA	NA	0.985679	0.985679	0.985679	0	0	0	-0.000263	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	project	PRJNA1322038	115	104	7414	1171	6023	-1391	20	0.984266	0.972902	0.011364	NA	NA	0.984266	0.984266	0.984266	0	0	0	0.011364	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA1322038	115	104	7414	1171	6023	-1391	20	0.984266	0.972902	0.011364	NA	NA	0.984266	0.984266	0.984266	0	0	0	0.011364	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	project	PRJNA278886	470	337	7059	938	6023	-1036	20	0.915006	0.913712	0.001294	NA	NA	0.915006	0.915006	0.915006	0	0	0	0.001294	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA278886	470	337	7059	938	6023	-1036	20	0.915006	0.913712	0.001294	NA	NA	0.915006	0.915006	0.915006	0	0	0	0.001294	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	project	PRJNA292663	2629	47	4900	1228	6023	1123	20	0.827439	0.734306	0.093132	NA	NA	0.82743	0.797417	0.845158	0.000008	-0.017719	0.030021	0.093124	NA	complete
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA292663	2629	47	4900	1228	6023	1123	0	0.827439	0.734306	0.093132	NA	NA	NA	NA	NA	NA	NA	NA	0.093132	NA	balance_not_available
+fold	size_only	common	ciprofloxacin	project	PRJNA380388	90	12	7439	1263	6023	-1416	20	0.753205	0.754274	-0.001068	NA	NA	0.753205	0.753205	0.753205	0	0	0	-0.001068	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA380388	90	12	7439	1263	6023	-1416	20	0.753205	0.754274	-0.001068	NA	NA	0.753205	0.753205	0.753205	0	0	0	-0.001068	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	project	PRJNA510429	92	65	7437	1210	6023	-1414	20	0.952707	0.960114	-0.007407	NA	NA	0.952707	0.952707	0.952707	0	0	0	-0.007407	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA510429	92	65	7437	1210	6023	-1414	20	0.952707	0.960114	-0.007407	NA	NA	0.952707	0.952707	0.952707	0	0	0	-0.007407	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	project	PRJNA809394	2066	347	5463	928	6023	560	20	0.984375	0.981415	0.002961	NA	NA	0.984123	0.98219	0.985388	0.000253	-0.001012	0.002185	0.002708	NA	complete
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA809394	2066	347	5463	928	6023	560	20	0.984375	0.981415	0.002961	NA	NA	0.983705	0.981639	0.985003	0.00067	-0.000628	0.002736	0.00229	NA	complete
+fold	size_only	common	ciprofloxacin	project	PRJNA885502	338	164	7191	1111	6023	-1168	20	0.912286	0.768293	0.143994	NA	NA	0.912286	0.912286	0.912286	0	0	0	0.143994	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	project	PRJNA885502	338	164	7191	1111	6023	-1168	20	0.912286	0.768293	0.143994	NA	NA	0.912286	0.912286	0.912286	0	0	0	0.143994	NA	no_size_deficit
+fold	size_only	common	ciprofloxacin	temporal	before_2021_to_2021_on	1064	603	6465	672	6023	-442	20	0.954801	0.88641	0.068391	NA	NA	0.954801	0.954801	0.954801	0	0	0	0.068391	NA	no_size_deficit
+fold	size_and_balance	common	ciprofloxacin	temporal	before_2021_to_2021_on	1064	603	6465	672	6023	-442	20	0.954801	0.88641	0.068391	NA	NA	0.954801	0.954801	0.954801	0	0	0	0.068391	NA	no_size_deficit
+fold	size_only	common	ertapenem	lineage	fold1	693	13	2772	52	2772	0	20	0.853281	0.740441	0.112839	NA	NA	0.853281	0.853281	0.853281	0	0	0	0.112839	NA	no_size_deficit
+fold	size_and_balance	common	ertapenem	lineage	fold1	693	13	2772	52	2772	0	20	0.853281	0.740441	0.112839	NA	NA	0.853281	0.853281	0.853281	0	0	0	0.112839	NA	no_size_deficit
+fold	size_only	common	ertapenem	lineage	fold2	693	13	2772	52	2772	0	20	0.822624	0.857014	-0.034389	NA	NA	0.822624	0.822624	0.822624	0	0	0	-0.034389	NA	no_size_deficit
+fold	size_and_balance	common	ertapenem	lineage	fold2	693	13	2772	52	2772	0	20	0.822624	0.857014	-0.034389	NA	NA	0.822624	0.822624	0.822624	0	0	0	-0.034389	NA	no_size_deficit
+fold	size_only	common	ertapenem	lineage	fold3	693	13	2772	52	2772	0	20	0.804525	0.748529	0.055995	NA	NA	0.804525	0.804525	0.804525	0	0	0	0.055995	NA	no_size_deficit
+fold	size_and_balance	common	ertapenem	lineage	fold3	693	13	2772	52	2772	0	20	0.804525	0.748529	0.055995	NA	NA	0.804525	0.804525	0.804525	0	0	0	0.055995	NA	no_size_deficit
+fold	size_only	common	ertapenem	lineage	fold4	693	13	2772	52	2772	0	20	0.652602	0.667421	-0.014819	NA	NA	0.652602	0.652602	0.652602	0	0	0	-0.014819	NA	no_size_deficit
+fold	size_and_balance	common	ertapenem	lineage	fold4	693	13	2772	52	2772	0	20	0.652602	0.667421	-0.014819	NA	NA	0.652602	0.652602	0.652602	0	0	0	-0.014819	NA	no_size_deficit
+fold	size_only	common	ertapenem	lineage	fold5	693	13	2772	52	2772	0	20	0.930826	0.886143	0.044683	NA	NA	0.930826	0.930826	0.930826	0	0	0	0.044683	NA	no_size_deficit
+fold	size_and_balance	common	ertapenem	lineage	fold5	693	13	2772	52	2772	0	20	0.930826	0.886143	0.044683	NA	NA	0.930826	0.930826	0.930826	0	0	0	0.044683	NA	no_size_deficit
+fold	size_only	common	gentamicin	country	Canada	1252	356	5964	820	5772	-192	20	0.97341	0.973396	0.000014	NA	NA	0.97341	0.97341	0.97341	0	0	0	0.000014	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	country	Canada	1252	356	5964	820	5772	-192	20	0.97341	0.973396	0.000014	NA	NA	0.97341	0.97341	0.97341	0	0	0	0.000014	NA	no_size_deficit
+fold	size_only	common	gentamicin	country	Netherlands	338	48	6878	1128	5772	-1106	20	0.980172	0.945187	0.034986	NA	NA	0.980172	0.980172	0.980172	0	0	0	0.034986	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	country	Netherlands	338	48	6878	1128	5772	-1106	20	0.980172	0.945187	0.034986	NA	NA	0.980172	0.980172	0.980172	0	0	0	0.034986	NA	no_size_deficit
+fold	size_only	common	gentamicin	country	Pakistan	54	11	7162	1165	5772	-1390	20	0.987315	0.991543	-0.004228	NA	NA	0.987315	0.987315	0.987315	0	0	0	-0.004228	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	country	Pakistan	54	11	7162	1165	5772	-1390	20	0.987315	0.991543	-0.004228	NA	NA	0.987315	0.987315	0.987315	0	0	0	-0.004228	NA	no_size_deficit
+fold	size_only	common	gentamicin	country	USA	5423	668	1793	508	5772	3979	20	0.989888	0.979167	0.010721	NA	NA	0.990044	0.987437	0.991909	-0.000156	-0.002021	0.002451	0.010877	NA	complete
+fold	size_and_balance	common	gentamicin	country	USA	5423	668	1793	508	5772	3979	20	0.989888	0.979167	0.010721	NA	NA	0.990758	0.989437	0.991568	-0.00087	-0.00168	0.000451	0.011591	NA	complete
+fold	size_only	common	gentamicin	country	Zambia	36	22	7180	1154	5772	-1408	20	0.980519	0.967532	0.012987	NA	NA	0.980519	0.980519	0.980519	0	0	0	0.012987	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	country	Zambia	36	22	7180	1154	5772	-1408	20	0.980519	0.967532	0.012987	NA	NA	0.980519	0.980519	0.980519	0	0	0	0.012987	NA	no_size_deficit
+fold	size_only	common	gentamicin	geography	USA_to_other	1793	508	5423	668	5772	349	20	0.967901	0.958393	0.009509	NA	NA	0.969056	0.966539	0.970656	-0.001155	-0.002755	0.001362	0.010664	NA	complete
+fold	size_and_balance	common	gentamicin	geography	USA_to_other	1793	508	5423	668	5772	349	20	0.967901	0.958393	0.009509	NA	NA	0.967364	0.964856	0.969244	0.000537	-0.001343	0.003045	0.008971	NA	complete
+fold	size_only	common	gentamicin	lineage	fold1	1444	236	5772	940	5772	0	20	0.9889	0.983914	0.004986	NA	NA	0.9889	0.9889	0.9889	0	0	0	0.004986	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	lineage	fold1	1444	236	5772	940	5772	0	20	0.9889	0.983914	0.004986	NA	NA	0.9889	0.9889	0.9889	0	0	0	0.004986	NA	no_size_deficit
+fold	size_only	common	gentamicin	lineage	fold2	1443	235	5773	941	5772	-1	20	0.974332	0.976946	-0.002614	NA	NA	0.974332	0.974332	0.974332	0	0	0	-0.002614	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	lineage	fold2	1443	235	5773	941	5772	-1	20	0.974332	0.976946	-0.002614	NA	NA	0.974332	0.974332	0.974332	0	0	0	-0.002614	NA	no_size_deficit
+fold	size_only	common	gentamicin	lineage	fold3	1443	235	5773	941	5772	-1	20	0.980703	0.984388	-0.003685	NA	NA	0.980703	0.980703	0.980703	0	0	0	-0.003685	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	lineage	fold3	1443	235	5773	941	5772	-1	20	0.980703	0.984388	-0.003685	NA	NA	0.980703	0.980703	0.980703	0	0	0	-0.003685	NA	no_size_deficit
+fold	size_only	common	gentamicin	lineage	fold4	1443	235	5773	941	5772	-1	20	0.984264	0.98667	-0.002406	NA	NA	0.984264	0.984264	0.984264	0	0	0	-0.002406	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	lineage	fold4	1443	235	5773	941	5772	-1	20	0.984264	0.98667	-0.002406	NA	NA	0.984264	0.984264	0.984264	0	0	0	-0.002406	NA	no_size_deficit
+fold	size_only	common	gentamicin	lineage	fold5	1443	235	5773	941	5772	-1	20	0.9943	0.993069	0.001231	NA	NA	0.9943	0.9943	0.9943	0	0	0	0.001231	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	lineage	fold5	1443	235	5773	941	5772	-1	20	0.9943	0.993069	0.001231	NA	NA	0.9943	0.9943	0.9943	0	0	0	0.001231	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA1322038	134	62	7082	1114	5772	-1310	20	0.926971	0.912634	0.014337	NA	NA	0.926971	0.926971	0.926971	0	0	0	0.014337	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA1322038	134	62	7082	1114	5772	-1310	20	0.926971	0.912634	0.014337	NA	NA	0.926971	0.926971	0.926971	0	0	0	0.014337	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA278886	500	126	6716	1050	5772	-944	20	0.96592	0.96453	0.00139	NA	NA	0.96592	0.96592	0.96592	0	0	0	0.00139	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA278886	500	126	6716	1050	5772	-944	20	0.96592	0.96453	0.00139	NA	NA	0.96592	0.96592	0.96592	0	0	0	0.00139	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA292663	2570	319	4646	857	5772	1126	20	0.996537	0.996871	-0.000334	NA	NA	0.996965	0.996475	0.997498	-0.000428	-0.000962	0.000061	0.000094	NA	complete
+fold	size_and_balance	common	gentamicin	project	PRJNA292663	2570	319	4646	857	5772	1126	20	0.996537	0.996871	-0.000334	NA	NA	0.996887	0.996547	0.997338	-0.00035	-0.000801	-0.00001	0.000016	NA	complete
+fold	size_only	common	gentamicin	project	PRJNA510429	91	28	7125	1148	5772	-1353	20	0.940476	0.951247	-0.010771	NA	NA	0.940476	0.940476	0.940476	0	0	0	-0.010771	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA510429	91	28	7125	1148	5772	-1353	20	0.940476	0.951247	-0.010771	NA	NA	0.940476	0.940476	0.940476	0	0	0	-0.010771	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA662792	157	16	7059	1160	5772	-1287	20	0.95523	0.974734	-0.019504	NA	NA	0.95523	0.95523	0.95523	0	0	0	-0.019504	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA662792	157	16	7059	1160	5772	-1287	20	0.95523	0.974734	-0.019504	NA	NA	0.95523	0.95523	0.95523	0	0	0	-0.019504	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA809394	2075	151	5141	1025	5772	631	20	0.983941	0.983309	0.000632	NA	NA	0.985313	0.982439	0.986403	-0.001372	-0.002462	0.001502	0.002003	NA	complete
+fold	size_and_balance	common	gentamicin	project	PRJNA809394	2075	151	5141	1025	5772	631	0	0.983941	0.983309	0.000632	NA	NA	NA	NA	NA	NA	NA	NA	0.000632	NA	balance_not_available
+fold	size_only	common	gentamicin	project	PRJNA885502	338	48	6878	1128	5772	-1106	20	0.980172	0.945187	0.034986	NA	NA	0.980172	0.980172	0.980172	0	0	0	0.034986	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA885502	338	48	6878	1128	5772	-1106	20	0.980172	0.945187	0.034986	NA	NA	0.980172	0.980172	0.980172	0	0	0	0.034986	NA	no_size_deficit
+fold	size_only	common	gentamicin	project	PRJNA966974	1089	339	6127	837	5772	-355	20	0.973729	0.974649	-0.00092	NA	NA	0.973729	0.973729	0.973729	0	0	0	-0.00092	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	project	PRJNA966974	1089	339	6127	837	5772	-355	20	0.973729	0.974649	-0.00092	NA	NA	0.973729	0.973729	0.973729	0	0	0	-0.00092	NA	no_size_deficit
+fold	size_only	common	gentamicin	temporal	before_2021_to_2021_on	813	162	6403	1014	5772	-631	20	0.969458	0.956283	0.013175	NA	NA	0.969458	0.969458	0.969458	0	0	0	0.013175	NA	no_size_deficit
+fold	size_and_balance	common	gentamicin	temporal	before_2021_to_2021_on	813	162	6403	1014	5772	-631	20	0.969458	0.956283	0.013175	NA	NA	0.969458	0.969458	0.969458	0	0	0	0.013175	NA	no_size_deficit
+fold	size_only	common	kanamycin	lineage	fold1	237	33	946	128	946	0	20	0.996732	0.905154	0.091578	NA	NA	0.996732	0.996732	0.996732	0	0	0	0.091578	NA	no_size_deficit
+fold	size_and_balance	common	kanamycin	lineage	fold1	237	33	946	128	946	0	20	0.996732	0.905154	0.091578	NA	NA	0.996732	0.996732	0.996732	0	0	0	0.091578	NA	no_size_deficit
+fold	size_only	common	kanamycin	lineage	fold2	237	32	946	129	946	0	20	0.968902	0.969207	-0.000305	NA	NA	0.968902	0.968902	0.968902	0	0	0	-0.000305	NA	no_size_deficit
+fold	size_and_balance	common	kanamycin	lineage	fold2	237	32	946	129	946	0	20	0.968902	0.969207	-0.000305	NA	NA	0.968902	0.968902	0.968902	0	0	0	-0.000305	NA	no_size_deficit
+fold	size_only	common	kanamycin	lineage	fold3	237	32	946	129	946	0	20	0.971951	0.959832	0.012119	NA	NA	0.971951	0.971951	0.971951	0	0	0	0.012119	NA	no_size_deficit
+fold	size_and_balance	common	kanamycin	lineage	fold3	237	32	946	129	946	0	20	0.971951	0.959832	0.012119	NA	NA	0.971951	0.971951	0.971951	0	0	0	0.012119	NA	no_size_deficit
+fold	size_only	common	kanamycin	lineage	fold4	236	32	947	129	946	-1	20	0.975643	0.959712	0.015931	NA	NA	0.975643	0.975643	0.975643	0	0	0	0.015931	NA	no_size_deficit
+fold	size_and_balance	common	kanamycin	lineage	fold4	236	32	947	129	946	-1	20	0.975643	0.959712	0.015931	NA	NA	0.975643	0.975643	0.975643	0	0	0	0.015931	NA	no_size_deficit
+fold	size_only	common	kanamycin	lineage	fold5	236	32	947	129	946	-1	20	0.952206	0.959023	-0.006817	NA	NA	0.952206	0.952206	0.952206	0	0	0	-0.006817	NA	no_size_deficit
+fold	size_and_balance	common	kanamycin	lineage	fold5	236	32	947	129	946	-1	20	0.952206	0.959023	-0.006817	NA	NA	0.952206	0.952206	0.952206	0	0	0	-0.006817	NA	no_size_deficit
+fold	size_only	common	levofloxacin	country	Germany	86	10	2855	830	2352	-503	20	0.844737	0.877632	-0.032895	NA	NA	0.844737	0.844737	0.844737	0	0	0	-0.032895	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	country	Germany	86	10	2855	830	2352	-503	20	0.844737	0.877632	-0.032895	NA	NA	0.844737	0.844737	0.844737	0	0	0	-0.032895	NA	no_size_deficit
+fold	size_only	common	levofloxacin	lineage	fold1	566	401	2375	439	2352	-23	20	0.974201	0.972705	0.001496	NA	NA	0.974201	0.974201	0.974201	0	0	0	0.001496	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	lineage	fold1	566	401	2375	439	2352	-23	20	0.974201	0.972705	0.001496	NA	NA	0.974201	0.974201	0.974201	0	0	0	0.001496	NA	no_size_deficit
+fold	size_only	common	levofloxacin	lineage	fold2	541	57	2400	783	2352	-48	20	0.972198	0.960907	0.011291	NA	NA	0.972198	0.972198	0.972198	0	0	0	0.011291	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	lineage	fold2	541	57	2400	783	2352	-48	20	0.972198	0.960907	0.011291	NA	NA	0.972198	0.972198	0.972198	0	0	0	0.011291	NA	no_size_deficit
+fold	size_only	common	levofloxacin	lineage	fold3	590	106	2351	734	2352	1	20	0.972731	0.9697	0.003031	NA	NA	0.972668	0.971453	0.974063	0.000063	-0.001332	0.001279	0.002968	NA	complete
+fold	size_and_balance	common	levofloxacin	lineage	fold3	590	106	2351	734	2352	1	0	0.972731	0.9697	0.003031	NA	NA	NA	NA	NA	NA	NA	NA	0.003031	NA	balance_not_available
+fold	size_only	common	levofloxacin	lineage	fold4	669	185	2272	655	2352	80	20	0.995309	0.981237	0.014072	NA	NA	0.995226	0.994818	0.995943	0.000084	-0.000634	0.000491	0.013988	NA	complete
+fold	size_and_balance	common	levofloxacin	lineage	fold4	669	185	2272	655	2352	80	20	0.995309	0.981237	0.014072	NA	NA	0.995254	0.993938	0.995957	0.000056	-0.000648	0.001372	0.014016	NA	complete
+fold	size_only	common	levofloxacin	lineage	fold5	575	91	2366	749	2352	-14	20	0.969655	0.960767	0.008889	NA	NA	0.969655	0.969655	0.969655	0	0	0	0.008889	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	lineage	fold5	575	91	2366	749	2352	-14	20	0.969655	0.960767	0.008889	NA	NA	0.969655	0.969655	0.969655	0	0	0	0.008889	NA	no_size_deficit
+fold	size_only	common	levofloxacin	project	PRJNA1271593	277	124	2664	716	2352	-312	20	0.992146	0.992568	-0.000422	NA	NA	0.992146	0.992146	0.992146	0	0	0	-0.000422	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	project	PRJNA1271593	277	124	2664	716	2352	-312	20	0.992146	0.992568	-0.000422	NA	NA	0.992146	0.992146	0.992146	0	0	0	-0.000422	NA	no_size_deficit
+fold	size_only	common	levofloxacin	project	PRJNA278886	434	317	2507	523	2352	-155	20	0.935574	0.933592	0.001982	NA	NA	0.935574	0.935574	0.935574	0	0	0	0.001982	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	project	PRJNA278886	434	317	2507	523	2352	-155	20	0.935574	0.933592	0.001982	NA	NA	0.935574	0.935574	0.935574	0	0	0	0.001982	NA	no_size_deficit
+fold	size_only	common	levofloxacin	project	PRJNA380388	86	10	2855	830	2352	-503	20	0.844737	0.877632	-0.032895	NA	NA	0.844737	0.844737	0.844737	0	0	0	-0.032895	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	project	PRJNA380388	86	10	2855	830	2352	-503	20	0.844737	0.877632	-0.032895	NA	NA	0.844737	0.844737	0.844737	0	0	0	-0.032895	NA	no_size_deficit
+fold	size_only	common	levofloxacin	project	PRJNA510429	48	33	2893	807	2352	-541	20	0.927273	0.905051	0.022222	NA	NA	0.927273	0.927273	0.927273	0	0	0	0.022222	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	project	PRJNA510429	48	33	2893	807	2352	-541	20	0.927273	0.905051	0.022222	NA	NA	0.927273	0.927273	0.927273	0	0	0	0.022222	NA	no_size_deficit
+fold	size_only	common	levofloxacin	project	PRJNA809394	2075	339	866	501	2352	1486	20	0.988427	0.986904	0.001523	NA	NA	0.987229	0.985462	0.989367	0.001199	-0.00094	0.002965	0.000325	NA	complete
+fold	size_and_balance	common	levofloxacin	project	PRJNA809394	2075	339	866	501	2352	1486	20	0.988427	0.986904	0.001523	NA	NA	0.987653	0.986376	0.989425	0.000774	-0.000997	0.002051	0.000749	NA	complete
+fold	size_only	common	levofloxacin	temporal	before_2021_to_2021_on	546	315	2395	525	2352	-43	20	0.967526	0.963554	0.003972	NA	NA	0.967526	0.967526	0.967526	0	0	0	0.003972	NA	no_size_deficit
+fold	size_and_balance	common	levofloxacin	temporal	before_2021_to_2021_on	546	315	2395	525	2352	-43	20	0.967526	0.963554	0.003972	NA	NA	0.967526	0.967526	0.967526	0	0	0	0.003972	NA	no_size_deficit
+fold	size_only	common	meropenem	lineage	fold1	974	13	5165	44	4910	-255	20	0.870728	0.925838	-0.055111	NA	NA	0.870728	0.870728	0.870728	0	0	0	-0.055111	NA	no_size_deficit
+fold	size_and_balance	common	meropenem	lineage	fold1	974	13	5165	44	4910	-255	20	0.870728	0.925838	-0.055111	NA	NA	0.870728	0.870728	0.870728	0	0	0	-0.055111	NA	no_size_deficit
+fold	size_only	common	meropenem	lineage	fold2	1397	10	4742	47	4910	168	20	0.909012	0.9708	-0.061788	NA	NA	0.979921	0.914023	0.989142	-0.070908	-0.08013	-0.005011	0.00912	NA	complete
+fold	size_and_balance	common	meropenem	lineage	fold2	1397	10	4742	47	4910	168	0	0.909012	0.9708	-0.061788	NA	NA	NA	NA	NA	NA	NA	NA	-0.061788	NA	balance_not_available
+fold	size_only	common	meropenem	lineage	fold3	1397	10	4742	47	4910	168	20	0.999928	0.999207	0.000721	NA	NA	0.999928	0.99974	1	0	-0.000072	0.000187	0.000721	NA	complete
+fold	size_and_balance	common	meropenem	lineage	fold3	1397	10	4742	47	4910	168	0	0.999928	0.999207	0.000721	NA	NA	NA	NA	NA	NA	NA	NA	0.000721	NA	balance_not_available
+fold	size_only	common	meropenem	lineage	fold4	973	13	5166	44	4910	-256	20	0.939824	0.961178	-0.021354	NA	NA	0.939824	0.939824	0.939824	0	0	0	-0.021354	NA	no_size_deficit
+fold	size_and_balance	common	meropenem	lineage	fold4	973	13	5166	44	4910	-256	20	0.939824	0.961178	-0.021354	NA	NA	0.939824	0.939824	0.939824	0	0	0	-0.021354	NA	no_size_deficit
+fold	size_only	common	meropenem	lineage	fold5	1398	11	4741	46	4910	169	20	0.889362	0.854395	0.034968	NA	NA	0.890378	0.842712	0.921216	-0.001016	-0.031854	0.046651	0.035983	NA	complete
+fold	size_and_balance	common	meropenem	lineage	fold5	1398	11	4741	46	4910	169	0	0.889362	0.854395	0.034968	NA	NA	NA	NA	NA	NA	NA	NA	0.034968	NA	balance_not_available
+fold	size_only	common	nalidixic acid	country	Canada	1265	80	3257	209	3615	358	20	0.856487	0.636772	0.219715	NA	NA	0.855137	0.827698	0.879827	0.00135	-0.023339	0.028789	0.218365	NA	complete
+fold	size_and_balance	common	nalidixic acid	country	Canada	1265	80	3257	209	3615	358	20	0.856487	0.636772	0.219715	NA	NA	0.864657	0.84217	0.8711	-0.00817	-0.014613	0.014317	0.227885	NA	complete
+fold	size_only	common	nalidixic acid	country	Germany	89	32	4433	257	3615	-818	20	0.731908	0.677083	0.054825	NA	NA	0.731908	0.731908	0.731908	0	0	0	0.054825	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	country	Germany	89	32	4433	257	3615	-818	20	0.731908	0.677083	0.054825	NA	NA	0.731908	0.731908	0.731908	0	0	0	0.054825	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	country	Netherlands	338	98	4184	191	3615	-569	20	0.845493	0.714945	0.130548	NA	NA	0.845493	0.845493	0.845493	0	0	0	0.130548	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	country	Netherlands	338	98	4184	191	3615	-569	20	0.845493	0.714945	0.130548	NA	NA	0.845493	0.845493	0.845493	0	0	0	0.130548	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	country	USA	2817	67	1705	222	3615	1910	20	0.824697	0.751986	0.072711	NA	NA	0.806875	0.761619	0.848507	0.017822	-0.023809	0.063079	0.054889	NA	complete
+fold	size_and_balance	common	nalidixic acid	country	USA	2817	67	1705	222	3615	1910	20	0.824697	0.751986	0.072711	NA	NA	0.847657	0.830251	0.869037	-0.022959	-0.044339	-0.005553	0.09567	NA	complete
+fold	size_only	common	nalidixic acid	geography	USA_to_other	1705	222	2817	67	3615	798	20	0.868068	0.693059	0.175009	NA	NA	0.86093	0.848647	0.879062	0.007138	-0.010994	0.019421	0.167871	NA	complete
+fold	size_and_balance	common	nalidixic acid	geography	USA_to_other	1705	222	2817	67	3615	798	20	0.868068	0.693059	0.175009	NA	NA	0.808048	0.791585	0.824663	0.06002	0.043405	0.076483	0.114989	NA	complete
+fold	size_only	common	nalidixic acid	lineage	fold1	904	58	3618	231	3615	-3	20	0.900261	0.874674	0.025587	NA	NA	0.900261	0.900261	0.900261	0	0	0	0.025587	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	lineage	fold1	904	58	3618	231	3615	-3	20	0.900261	0.874674	0.025587	NA	NA	0.900261	0.900261	0.900261	0	0	0	0.025587	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	lineage	fold2	904	58	3618	231	3615	-3	20	0.867959	0.813341	0.054618	NA	NA	0.867959	0.867959	0.867959	0	0	0	0.054618	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	lineage	fold2	904	58	3618	231	3615	-3	20	0.867959	0.813341	0.054618	NA	NA	0.867959	0.867959	0.867959	0	0	0	0.054618	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	lineage	fold3	906	57	3616	232	3615	-1	20	0.855888	0.842415	0.013473	NA	NA	0.855888	0.855888	0.855888	0	0	0	0.013473	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	lineage	fold3	906	57	3616	232	3615	-1	20	0.855888	0.842415	0.013473	NA	NA	0.855888	0.855888	0.855888	0	0	0	0.013473	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	lineage	fold4	904	58	3618	231	3615	-3	20	0.868611	0.773814	0.094797	NA	NA	0.868611	0.868611	0.868611	0	0	0	0.094797	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	lineage	fold4	904	58	3618	231	3615	-3	20	0.868611	0.773814	0.094797	NA	NA	0.868611	0.868611	0.868611	0	0	0	0.094797	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	lineage	fold5	904	58	3618	231	3615	-3	20	0.904877	0.717555	0.187322	NA	NA	0.904877	0.904877	0.904877	0	0	0	0.187322	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	lineage	fold5	904	58	3618	231	3615	-3	20	0.904877	0.717555	0.187322	NA	NA	0.904877	0.904877	0.904877	0	0	0	0.187322	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	project	PRJNA266657	76	21	4446	268	3615	-831	20	0.812987	0.763636	0.049351	NA	NA	0.812987	0.812987	0.812987	0	0	0	0.049351	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	project	PRJNA266657	76	21	4446	268	3615	-831	20	0.812987	0.763636	0.049351	NA	NA	0.812987	0.812987	0.812987	0	0	0	0.049351	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	project	PRJNA292663	2646	37	1876	252	3615	1739	20	0.751841	0.68128	0.070561	NA	NA	0.734324	0.688135	0.780838	0.017517	-0.028996	0.063707	0.053044	NA	complete
+fold	size_and_balance	common	nalidixic acid	project	PRJNA292663	2646	37	1876	252	3615	1739	0	0.751841	0.68128	0.070561	NA	NA	NA	NA	NA	NA	NA	NA	0.070561	NA	balance_not_available
+fold	size_only	common	nalidixic acid	project	PRJNA380388	89	32	4433	257	3615	-818	20	0.731908	0.677083	0.054825	NA	NA	0.731908	0.731908	0.731908	0	0	0	0.054825	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	project	PRJNA380388	89	32	4433	257	3615	-818	20	0.731908	0.677083	0.054825	NA	NA	0.731908	0.731908	0.731908	0	0	0	0.054825	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	project	PRJNA885502	338	98	4184	191	3615	-569	20	0.845493	0.714945	0.130548	NA	NA	0.845493	0.845493	0.845493	0	0	0	0.130548	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	project	PRJNA885502	338	98	4184	191	3615	-569	20	0.845493	0.714945	0.130548	NA	NA	0.845493	0.845493	0.845493	0	0	0	0.130548	NA	no_size_deficit
+fold	size_only	common	nalidixic acid	project	PRJNA966974	1103	78	3419	211	3615	196	20	0.847542	0.645391	0.202151	NA	NA	0.85263	0.840325	0.862195	-0.005088	-0.014653	0.007218	0.207239	NA	complete
+fold	size_and_balance	common	nalidixic acid	project	PRJNA966974	1103	78	3419	211	3615	196	20	0.847542	0.645391	0.202151	NA	NA	0.849209	0.833023	0.867597	-0.001667	-0.020054	0.014519	0.203818	NA	complete
+fold	size_only	common	nalidixic acid	temporal	before_2021_to_2021_on	343	99	4179	190	3615	-564	20	0.844925	0.714212	0.130713	NA	NA	0.844925	0.844925	0.844925	0	0	0	0.130713	NA	no_size_deficit
+fold	size_and_balance	common	nalidixic acid	temporal	before_2021_to_2021_on	343	99	4179	190	3615	-564	20	0.844925	0.714212	0.130713	NA	NA	0.844925	0.844925	0.844925	0	0	0	0.130713	NA	no_size_deficit
+fold	size_only	common	piperacillin-tazobactam	lineage	fold1	577	21	2240	86	2253	13	20	0.624529	0.658702	-0.034173	NA	NA	0.659001	0.643251	0.680528	-0.034472	-0.055999	-0.018722	0.0003	NA	complete
+fold	size_and_balance	common	piperacillin-tazobactam	lineage	fold1	577	21	2240	86	2253	13	0	0.624529	0.658702	-0.034173	NA	NA	NA	NA	NA	NA	NA	NA	-0.034173	NA	balance_not_available
+fold	size_only	common	piperacillin-tazobactam	lineage	fold2	532	22	2285	85	2253	-32	20	0.88984	0.844474	0.045365	NA	NA	0.88984	0.88984	0.88984	0	0	0	0.045365	NA	no_size_deficit
+fold	size_and_balance	common	piperacillin-tazobactam	lineage	fold2	532	22	2285	85	2253	-32	20	0.88984	0.844474	0.045365	NA	NA	0.88984	0.88984	0.88984	0	0	0	0.045365	NA	no_size_deficit
+fold	size_only	common	piperacillin-tazobactam	lineage	fold3	554	22	2263	85	2253	-10	20	0.802375	0.805451	-0.003076	NA	NA	0.802375	0.802375	0.802375	0	0	0	-0.003076	NA	no_size_deficit
+fold	size_and_balance	common	piperacillin-tazobactam	lineage	fold3	554	22	2263	85	2253	-10	20	0.802375	0.805451	-0.003076	NA	NA	0.802375	0.802375	0.802375	0	0	0	-0.003076	NA	no_size_deficit
+fold	size_only	common	piperacillin-tazobactam	lineage	fold4	577	21	2240	86	2253	13	20	0.909558	0.88258	0.026978	NA	NA	0.919022	0.906638	0.925664	-0.009464	-0.016106	0.002921	0.036442	NA	complete
+fold	size_and_balance	common	piperacillin-tazobactam	lineage	fold4	577	21	2240	86	2253	13	0	0.909558	0.88258	0.026978	NA	NA	NA	NA	NA	NA	NA	NA	0.026978	NA	balance_not_available
+fold	size_only	common	piperacillin-tazobactam	lineage	fold5	577	21	2240	86	2253	13	20	0.88395	0.85406	0.02989	NA	NA	0.918765	0.907567	0.927903	-0.034815	-0.043953	-0.023617	0.064705	NA	complete
+fold	size_and_balance	common	piperacillin-tazobactam	lineage	fold5	577	21	2240	86	2253	13	0	0.88395	0.85406	0.02989	NA	NA	NA	NA	NA	NA	NA	NA	0.02989	NA	balance_not_available
+fold	size_only	common	streptomycin	country	Canada	1261	649	2835	825	3276	441	20	0.936749	0.920229	0.01652	NA	NA	0.934986	0.932506	0.936263	0.001763	0.000486	0.004243	0.014757	NA	complete
+fold	size_and_balance	common	streptomycin	country	Canada	1261	649	2835	825	3276	441	20	0.936749	0.920229	0.01652	NA	NA	0.934683	0.932624	0.935956	0.002066	0.000793	0.004126	0.014454	NA	complete
+fold	size_only	common	streptomycin	country	USA	2831	822	1265	652	3276	2011	20	0.977262	0.974154	0.003107	NA	NA	0.975467	0.972548	0.978592	0.001795	-0.00133	0.004714	0.001313	NA	complete
+fold	size_and_balance	common	streptomycin	country	USA	2831	822	1265	652	3276	2011	20	0.977262	0.974154	0.003107	NA	NA	0.974034	0.97263	0.976283	0.003228	0.000978	0.004631	-0.000121	NA	complete
+fold	size_only	common	streptomycin	geography	USA_to_other	1265	652	2831	822	3276	445	20	0.935859	0.912121	0.023738	NA	NA	0.932957	0.929185	0.936191	0.002902	-0.000332	0.006674	0.020836	NA	complete
+fold	size_and_balance	common	streptomycin	geography	USA_to_other	1265	652	2831	822	3276	445	20	0.935859	0.912121	0.023738	NA	NA	0.932904	0.928868	0.935922	0.002955	-0.000063	0.006991	0.020783	NA	complete
+fold	size_only	common	streptomycin	lineage	fold1	820	295	3276	1179	3276	0	20	0.973533	0.976849	-0.003316	NA	NA	0.973533	0.973533	0.973533	0	0	0	-0.003316	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	lineage	fold1	820	295	3276	1179	3276	0	20	0.973533	0.976849	-0.003316	NA	NA	0.973533	0.973533	0.973533	0	0	0	-0.003316	NA	no_size_deficit
+fold	size_only	common	streptomycin	lineage	fold2	819	295	3277	1179	3276	-1	20	0.974421	0.973709	0.000712	NA	NA	0.974421	0.974421	0.974421	0	0	0	0.000712	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	lineage	fold2	819	295	3277	1179	3276	-1	20	0.974421	0.973709	0.000712	NA	NA	0.974421	0.974421	0.974421	0	0	0	0.000712	NA	no_size_deficit
+fold	size_only	common	streptomycin	lineage	fold3	819	295	3277	1179	3276	-1	20	0.96322	0.954367	0.008853	NA	NA	0.96322	0.96322	0.96322	0	0	0	0.008853	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	lineage	fold3	819	295	3277	1179	3276	-1	20	0.96322	0.954367	0.008853	NA	NA	0.96322	0.96322	0.96322	0	0	0	0.008853	NA	no_size_deficit
+fold	size_only	common	streptomycin	lineage	fold4	819	295	3277	1179	3276	-1	20	0.961874	0.954024	0.00785	NA	NA	0.961874	0.961874	0.961874	0	0	0	0.00785	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	lineage	fold4	819	295	3277	1179	3276	-1	20	0.961874	0.954024	0.00785	NA	NA	0.961874	0.961874	0.961874	0	0	0	0.00785	NA	no_size_deficit
+fold	size_only	common	streptomycin	lineage	fold5	819	294	3277	1180	3276	-1	20	0.968698	0.968649	0.000049	NA	NA	0.968698	0.968698	0.968698	0	0	0	0.000049	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	lineage	fold5	819	294	3277	1180	3276	-1	20	0.968698	0.968649	0.000049	NA	NA	0.968698	0.968698	0.968698	0	0	0	0.000049	NA	no_size_deficit
+fold	size_only	common	streptomycin	project	PRJNA266657	76	52	4020	1422	3276	-744	20	0.960737	0.929087	0.031651	NA	NA	0.960737	0.960737	0.960737	0	0	0	0.031651	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	project	PRJNA266657	76	52	4020	1422	3276	-744	20	0.960737	0.929087	0.031651	NA	NA	0.960737	0.960737	0.960737	0	0	0	0.031651	NA	no_size_deficit
+fold	size_only	common	streptomycin	project	PRJNA292663	2646	721	1450	753	3276	1826	20	0.977332	0.976144	0.001188	NA	NA	0.976601	0.974259	0.97907	0.000732	-0.001737	0.003074	0.000456	NA	complete
+fold	size_and_balance	common	streptomycin	project	PRJNA292663	2646	721	1450	753	3276	1826	20	0.977332	0.976144	0.001188	NA	NA	0.977192	0.974451	0.978293	0.000141	-0.000961	0.002881	0.001047	NA	complete
+fold	size_only	common	streptomycin	project	PRJNA662792	158	77	3938	1397	3276	-662	20	0.972663	0.970098	0.002565	NA	NA	0.972663	0.972663	0.972663	0	0	0	0.002565	NA	no_size_deficit
+fold	size_and_balance	common	streptomycin	project	PRJNA662792	158	77	3938	1397	3276	-662	20	0.972663	0.970098	0.002565	NA	NA	0.972663	0.972663	0.972663	0	0	0	0.002565	NA	no_size_deficit
+fold	size_only	common	streptomycin	project	PRJNA966974	1103	572	2993	902	3276	283	20	0.929704	0.908637	0.021068	NA	NA	0.928123	0.924696	0.930039	0.001581	-0.000335	0.005009	0.019487	NA	complete
+fold	size_and_balance	common	streptomycin	project	PRJNA966974	1103	572	2993	902	3276	283	20	0.929704	0.908637	0.021068	NA	NA	0.927651	0.921723	0.929037	0.002054	0.000668	0.007981	0.019014	NA	complete
+fold	size_only	common	sulfisoxazole	country	Canada	1261	764	2774	681	3228	454	20	0.981739	0.974055	0.007684	NA	NA	0.981068	0.979185	0.982101	0.000671	-0.000362	0.002554	0.007013	NA	complete
+fold	size_and_balance	common	sulfisoxazole	country	Canada	1261	764	2774	681	3228	454	0	0.981739	0.974055	0.007684	NA	NA	NA	NA	NA	NA	NA	NA	0.007684	NA	balance_not_available
+fold	size_only	common	sulfisoxazole	country	USA	2774	681	1261	764	3228	1967	20	0.997441	0.992748	0.004693	NA	NA	0.996562	0.994934	0.997944	0.000879	-0.000503	0.002507	0.003814	NA	complete
+fold	size_and_balance	common	sulfisoxazole	country	USA	2774	681	1261	764	3228	1967	20	0.997441	0.992748	0.004693	NA	NA	0.997109	0.996271	0.997824	0.000332	-0.000383	0.00117	0.004361	NA	complete
+fold	size_only	common	sulfisoxazole	geography	USA_to_other	1261	764	2774	681	3228	454	20	0.981739	0.974055	0.007684	NA	NA	0.981068	0.979185	0.982101	0.000671	-0.000362	0.002554	0.007013	NA	complete
+fold	size_and_balance	common	sulfisoxazole	geography	USA_to_other	1261	764	2774	681	3228	454	0	0.981739	0.974055	0.007684	NA	NA	NA	NA	NA	NA	NA	NA	0.007684	NA	balance_not_available
+fold	size_only	common	sulfisoxazole	lineage	fold1	807	289	3228	1156	3228	0	20	0.986356	0.980996	0.005361	NA	NA	0.986356	0.986356	0.986356	0	0	0	0.005361	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	lineage	fold1	807	289	3228	1156	3228	0	20	0.986356	0.980996	0.005361	NA	NA	0.986356	0.986356	0.986356	0	0	0	0.005361	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	lineage	fold2	807	289	3228	1156	3228	0	20	0.996393	0.996112	0.000281	NA	NA	0.996393	0.996393	0.996393	0	0	0	0.000281	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	lineage	fold2	807	289	3228	1156	3228	0	20	0.996393	0.996112	0.000281	NA	NA	0.996393	0.996393	0.996393	0	0	0	0.000281	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	lineage	fold3	807	289	3228	1156	3228	0	20	0.995097	0.989058	0.006039	NA	NA	0.995097	0.995097	0.995097	0	0	0	0.006039	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	lineage	fold3	807	289	3228	1156	3228	0	20	0.995097	0.989058	0.006039	NA	NA	0.995097	0.995097	0.995097	0	0	0	0.006039	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	lineage	fold4	807	289	3228	1156	3228	0	20	0.990301	0.987996	0.002305	NA	NA	0.990301	0.990301	0.990301	0	0	0	0.002305	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	lineage	fold4	807	289	3228	1156	3228	0	20	0.990301	0.987996	0.002305	NA	NA	0.990301	0.990301	0.990301	0	0	0	0.002305	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	lineage	fold5	807	289	3228	1156	3228	0	20	0.992392	0.986493	0.005898	NA	NA	0.992392	0.992392	0.992392	0	0	0	0.005898	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	lineage	fold5	807	289	3228	1156	3228	0	20	0.992392	0.986493	0.005898	NA	NA	0.992392	0.992392	0.992392	0	0	0	0.005898	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	project	PRJNA292663	2646	606	1389	839	3228	1839	20	0.997368	0.99448	0.002888	NA	NA	0.996601	0.994358	0.997543	0.000767	-0.000175	0.00301	0.002121	NA	complete
+fold	size_and_balance	common	sulfisoxazole	project	PRJNA292663	2646	606	1389	839	3228	1839	20	0.997368	0.99448	0.002888	NA	NA	0.996606	0.996038	0.998048	0.000763	-0.00068	0.001331	0.002126	NA	complete
+fold	size_only	common	sulfisoxazole	project	PRJNA662792	158	129	3877	1316	3228	-649	20	0.903502	0.879177	0.024325	NA	NA	0.903502	0.903502	0.903502	0	0	0	0.024325	NA	no_size_deficit
+fold	size_and_balance	common	sulfisoxazole	project	PRJNA662792	158	129	3877	1316	3228	-649	20	0.903502	0.879177	0.024325	NA	NA	0.903502	0.903502	0.903502	0	0	0	0.024325	NA	no_size_deficit
+fold	size_only	common	sulfisoxazole	project	PRJNA966974	1103	635	2932	810	3228	296	20	0.988729	0.987605	0.001124	NA	NA	0.98856	0.987466	0.989219	0.000169	-0.00049	0.001263	0.000955	NA	complete
+fold	size_and_balance	common	sulfisoxazole	project	PRJNA966974	1103	635	2932	810	3228	296	0	0.988729	0.987605	0.001124	NA	NA	NA	NA	NA	NA	NA	NA	0.001124	NA	balance_not_available
+fold	size_only	common	tetracycline	country	Canada	1266	608	5674	2301	5552	-122	20	0.985446	0.983364	0.002082	NA	NA	0.985446	0.985446	0.985446	0	0	0	0.002082	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	country	Canada	1266	608	5674	2301	5552	-122	20	0.985446	0.983364	0.002082	NA	NA	0.985446	0.985446	0.985446	0	0	0	0.002082	NA	no_size_deficit
+fold	size_only	common	tetracycline	country	Netherlands	338	200	6602	2709	5552	-1050	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	country	Netherlands	338	200	6602	2709	5552	-1050	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_only	common	tetracycline	country	USA	5320	2089	1620	820	5552	3932	20	0.991415	0.982118	0.009297	NA	NA	0.986338	0.983568	0.989165	0.005077	0.00225	0.007847	0.00422	NA	complete
+fold	size_and_balance	common	tetracycline	country	USA	5320	2089	1620	820	5552	3932	20	0.991415	0.982118	0.009297	NA	NA	0.98708	0.985184	0.989383	0.004335	0.002032	0.006232	0.004962	NA	complete
+fold	size_only	common	tetracycline	geography	USA_to_other	1620	820	5320	2089	5552	232	20	0.9878	0.986388	0.001412	NA	NA	0.987982	0.986701	0.988479	-0.000183	-0.000679	0.001098	0.001595	NA	complete
+fold	size_and_balance	common	tetracycline	geography	USA_to_other	1620	820	5320	2089	5552	232	0	0.9878	0.986388	0.001412	NA	NA	NA	NA	NA	NA	NA	NA	0.001412	NA	balance_not_available
+fold	size_only	common	tetracycline	lineage	fold1	1388	582	5552	2327	5552	0	20	0.99286	0.99107	0.00179	NA	NA	0.99286	0.99286	0.99286	0	0	0	0.00179	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	lineage	fold1	1388	582	5552	2327	5552	0	20	0.99286	0.99107	0.00179	NA	NA	0.99286	0.99286	0.99286	0	0	0	0.00179	NA	no_size_deficit
+fold	size_only	common	tetracycline	lineage	fold2	1388	582	5552	2327	5552	0	20	0.991819	0.99065	0.001169	NA	NA	0.991819	0.991819	0.991819	0	0	0	0.001169	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	lineage	fold2	1388	582	5552	2327	5552	0	20	0.991819	0.99065	0.001169	NA	NA	0.991819	0.991819	0.991819	0	0	0	0.001169	NA	no_size_deficit
+fold	size_only	common	tetracycline	lineage	fold3	1388	582	5552	2327	5552	0	20	0.989512	0.986028	0.003483	NA	NA	0.989512	0.989512	0.989512	0	0	0	0.003483	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	lineage	fold3	1388	582	5552	2327	5552	0	20	0.989512	0.986028	0.003483	NA	NA	0.989512	0.989512	0.989512	0	0	0	0.003483	NA	no_size_deficit
+fold	size_only	common	tetracycline	lineage	fold4	1388	582	5552	2327	5552	0	20	0.987322	0.989437	-0.002115	NA	NA	0.987322	0.987322	0.987322	0	0	0	-0.002115	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	lineage	fold4	1388	582	5552	2327	5552	0	20	0.987322	0.989437	-0.002115	NA	NA	0.987322	0.987322	0.987322	0	0	0	-0.002115	NA	no_size_deficit
+fold	size_only	common	tetracycline	lineage	fold5	1388	581	5552	2328	5552	0	20	0.992277	0.993316	-0.001039	NA	NA	0.992277	0.992277	0.992277	0	0	0	-0.001039	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	lineage	fold5	1388	581	5552	2328	5552	0	20	0.992277	0.993316	-0.001039	NA	NA	0.992277	0.992277	0.992277	0	0	0	-0.001039	NA	no_size_deficit
+fold	size_only	common	tetracycline	project	PRJNA278886	464	271	6476	2638	5552	-924	20	0.975604	0.970614	0.00499	NA	NA	0.975604	0.975604	0.975604	0	0	0	0.00499	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	project	PRJNA278886	464	271	6476	2638	5552	-924	20	0.975604	0.970614	0.00499	NA	NA	0.975604	0.975604	0.975604	0	0	0	0.00499	NA	no_size_deficit
+fold	size_only	common	tetracycline	project	PRJNA292663	2608	1208	4332	1701	5552	1220	20	0.992359	0.986722	0.005637	NA	NA	0.992122	0.991095	0.992844	0.000237	-0.000485	0.001264	0.005399	NA	complete
+fold	size_and_balance	common	tetracycline	project	PRJNA292663	2608	1208	4332	1701	5552	1220	20	0.992359	0.986722	0.005637	NA	NA	0.992206	0.991072	0.993081	0.000153	-0.000722	0.001287	0.005483	NA	complete
+fold	size_only	common	tetracycline	project	PRJNA662792	158	100	6782	2809	5552	-1230	20	0.969828	0.975862	-0.006034	NA	NA	0.969828	0.969828	0.969828	0	0	0	-0.006034	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	project	PRJNA662792	158	100	6782	2809	5552	-1230	20	0.969828	0.975862	-0.006034	NA	NA	0.969828	0.969828	0.969828	0	0	0	-0.006034	NA	no_size_deficit
+fold	size_only	common	tetracycline	project	PRJNA809394	2074	490	4866	2419	5552	686	20	0.991732	0.964643	0.02709	NA	NA	0.991696	0.990783	0.992719	0.000037	-0.000986	0.00095	0.027053	NA	complete
+fold	size_and_balance	common	tetracycline	project	PRJNA809394	2074	490	4866	2419	5552	686	0	0.991732	0.964643	0.02709	NA	NA	NA	NA	NA	NA	NA	NA	0.02709	NA	balance_not_available
+fold	size_only	common	tetracycline	project	PRJNA885502	338	200	6602	2709	5552	-1050	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	project	PRJNA885502	338	200	6602	2709	5552	-1050	20	1	1	0	NA	NA	1	1	1	0	0	0	0	NA	no_size_deficit
+fold	size_only	common	tetracycline	project	PRJNA966974	1102	505	5838	2404	5552	-286	20	0.98798	0.986955	0.001025	NA	NA	0.98798	0.98798	0.98798	0	0	0	0.001025	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	project	PRJNA966974	1102	505	5838	2404	5552	-286	20	0.98798	0.986955	0.001025	NA	NA	0.98798	0.98798	0.98798	0	0	0	0.001025	NA	no_size_deficit
+fold	size_only	common	tetracycline	temporal	before_2021_to_2021_on	676	390	6264	2519	5552	-712	20	0.987081	0.988363	-0.001282	NA	NA	0.987081	0.987081	0.987081	0	0	0	-0.001282	NA	no_size_deficit
+fold	size_and_balance	common	tetracycline	temporal	before_2021_to_2021_on	676	390	6264	2519	5552	-712	20	0.987081	0.988363	-0.001282	NA	NA	0.987081	0.987081	0.987081	0	0	0	-0.001282	NA	no_size_deficit
+fold	size_only	common	tobramycin	lineage	fold1	517	137	2333	124	2279	-54	20	0.975317	0.982376	-0.007059	NA	NA	0.975317	0.975317	0.975317	0	0	0	-0.007059	NA	no_size_deficit
+fold	size_and_balance	common	tobramycin	lineage	fold1	517	137	2333	124	2279	-54	20	0.975317	0.982376	-0.007059	NA	NA	0.975317	0.975317	0.975317	0	0	0	-0.007059	NA	no_size_deficit
+fold	size_only	common	tobramycin	lineage	fold2	560	7	2290	254	2279	-11	20	0.951434	0.991475	-0.040041	NA	NA	0.951434	0.951434	0.951434	0	0	0	-0.040041	NA	no_size_deficit
+fold	size_and_balance	common	tobramycin	lineage	fold2	560	7	2290	254	2279	-11	20	0.951434	0.991475	-0.040041	NA	NA	0.951434	0.951434	0.951434	0	0	0	-0.040041	NA	no_size_deficit
+fold	size_only	common	tobramycin	lineage	fold3	584	32	2266	229	2279	13	20	0.992414	0.973166	0.019248	NA	NA	0.98947	0.979772	0.991389	0.002944	0.001025	0.012642	0.016304	NA	complete
+fold	size_and_balance	common	tobramycin	lineage	fold3	584	32	2266	229	2279	13	0	0.992414	0.973166	0.019248	NA	NA	NA	NA	NA	NA	NA	NA	0.019248	NA	balance_not_available
+fold	size_only	common	tobramycin	lineage	fold4	603	51	2247	210	2279	32	20	0.964443	0.97375	-0.009307	NA	NA	0.965082	0.96123	0.975072	-0.000639	-0.010629	0.003213	-0.008667	NA	complete
+fold	size_and_balance	common	tobramycin	lineage	fold4	603	51	2247	210	2279	32	0	0.964443	0.97375	-0.009307	NA	NA	NA	NA	NA	NA	NA	NA	-0.009307	NA	balance_not_available
+fold	size_only	common	tobramycin	lineage	fold5	586	34	2264	227	2279	15	20	0.965207	0.944587	0.02062	NA	NA	0.963022	0.949534	0.975522	0.002185	-0.010315	0.015673	0.018436	NA	complete
+fold	size_and_balance	common	tobramycin	lineage	fold5	586	34	2264	227	2279	15	0	0.965207	0.944587	0.02062	NA	NA	NA	NA	NA	NA	NA	NA	0.02062	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	country	Canada	1267	286	5879	1080	5716	-163	20	0.974888	0.951644	0.023244	NA	NA	0.974888	0.974888	0.974888	0	0	0	0.023244	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	country	Canada	1267	286	5879	1080	5716	-163	20	0.974888	0.951644	0.023244	NA	NA	0.974888	0.974888	0.974888	0	0	0	0.023244	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	country	Pakistan	54	35	7092	1331	5716	-1376	20	0.990226	0.981955	0.008271	NA	NA	0.990226	0.990226	0.990226	0	0	0	0.008271	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	country	Pakistan	54	35	7092	1331	5716	-1376	20	0.990226	0.981955	0.008271	NA	NA	0.990226	0.990226	0.990226	0	0	0	0.008271	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	country	USA	5716	958	1430	408	5716	4286	20	0.989142	0.982845	0.006297	NA	NA	0.984714	0.98352	0.985499	0.004428	0.003643	0.005622	0.001869	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	country	USA	5716	958	1430	408	5716	4286	20	0.989142	0.982845	0.006297	NA	NA	0.986352	0.984423	0.986731	0.00279	0.002411	0.004719	0.003507	NA	complete
+fold	size_only	common	trimethoprim-sulfamethoxazole	geography	USA_to_other	1430	408	5716	958	5716	0	20	0.973251	0.957992	0.01526	NA	NA	0.973251	0.973251	0.973251	0	0	0	0.01526	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	geography	USA_to_other	1430	408	5716	958	5716	0	20	0.973251	0.957992	0.01526	NA	NA	0.973251	0.973251	0.973251	0	0	0	0.01526	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	lineage	fold1	767	315	6379	1051	5716	-663	20	0.982793	0.978895	0.003898	NA	NA	0.982793	0.982793	0.982793	0	0	0	0.003898	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	lineage	fold1	767	315	6379	1051	5716	-663	20	0.982793	0.978895	0.003898	NA	NA	0.982793	0.982793	0.982793	0	0	0	0.003898	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	lineage	fold2	1598	266	5548	1100	5716	168	20	0.989303	0.981743	0.00756	NA	NA	0.990697	0.988391	0.992171	-0.001394	-0.002867	0.000912	0.008954	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	lineage	fold2	1598	266	5548	1100	5716	168	0	0.989303	0.981743	0.00756	NA	NA	NA	NA	NA	NA	NA	NA	0.00756	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	lineage	fold3	1591	259	5555	1107	5716	161	20	0.987988	0.986447	0.001541	NA	NA	0.986717	0.985619	0.988327	0.001271	-0.000339	0.002369	0.00027	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	lineage	fold3	1591	259	5555	1107	5716	161	0	0.987988	0.986447	0.001541	NA	NA	NA	NA	NA	NA	NA	NA	0.001541	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	lineage	fold4	1590	258	5556	1108	5716	160	20	0.974908	0.971519	0.003389	NA	NA	0.971251	0.969553	0.974594	0.003657	0.000314	0.005355	-0.000268	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	lineage	fold4	1590	258	5556	1108	5716	160	0	0.974908	0.971519	0.003389	NA	NA	NA	NA	NA	NA	NA	NA	0.003389	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	lineage	fold5	1600	268	5546	1098	5716	170	20	0.983661	0.979464	0.004198	NA	NA	0.985984	0.982858	0.987375	-0.002323	-0.003714	0.000803	0.006521	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	lineage	fold5	1600	268	5546	1098	5716	170	0	0.983661	0.979464	0.004198	NA	NA	NA	NA	NA	NA	NA	NA	0.004198	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA1271593	315	103	6831	1263	5716	-1115	20	0.985528	0.983971	0.001557	NA	NA	0.985528	0.985528	0.985528	0	0	0	0.001557	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA1271593	315	103	6831	1263	5716	-1115	20	0.985528	0.983971	0.001557	NA	NA	0.985528	0.985528	0.985528	0	0	0	0.001557	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA1322038	133	101	7013	1265	5716	-1297	20	0.959932	0.963335	-0.003403	NA	NA	0.959932	0.959932	0.959932	0	0	0	-0.003403	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA1322038	133	101	7013	1265	5716	-1297	20	0.959932	0.963335	-0.003403	NA	NA	0.959932	0.959932	0.959932	0	0	0	-0.003403	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA266657	76	13	7070	1353	5716	-1354	20	0.991453	0.990232	0.001221	NA	NA	0.991453	0.991453	0.991453	0	0	0	0.001221	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA266657	76	13	7070	1353	5716	-1354	20	0.991453	0.990232	0.001221	NA	NA	0.991453	0.991453	0.991453	0	0	0	0.001221	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA278886	502	280	6644	1086	5716	-928	20	0.957658	0.950587	0.00707	NA	NA	0.957658	0.957658	0.957658	0	0	0	0.00707	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA278886	502	280	6644	1086	5716	-928	20	0.957658	0.950587	0.00707	NA	NA	0.957658	0.957658	0.957658	0	0	0	0.00707	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA292663	2646	79	4500	1287	5716	1216	20	0.993471	0.994753	-0.001282	NA	NA	0.991013	0.987923	0.994716	0.002458	-0.001245	0.005548	-0.00374	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA292663	2646	79	4500	1287	5716	1216	0	0.993471	0.994753	-0.001282	NA	NA	NA	NA	NA	NA	NA	NA	-0.001282	NA	balance_not_available
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA662792	158	106	6988	1260	5716	-1272	20	0.979046	0.977322	0.001724	NA	NA	0.979046	0.979046	0.979046	0	0	0	0.001724	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA662792	158	106	6988	1260	5716	-1272	20	0.979046	0.977322	0.001724	NA	NA	0.979046	0.979046	0.979046	0	0	0	0.001724	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA809394	2075	432	5071	934	5716	645	20	0.983307	0.979749	0.003559	NA	NA	0.982449	0.980125	0.984053	0.000858	-0.000746	0.003182	0.0027	NA	complete
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA809394	2075	432	5071	934	5716	645	20	0.983307	0.979749	0.003559	NA	NA	0.982211	0.980779	0.984277	0.001096	-0.000969	0.002529	0.002462	NA	complete
+fold	size_only	common	trimethoprim-sulfamethoxazole	project	PRJNA966974	1103	177	6043	1189	5716	-327	20	0.969122	0.930169	0.038953	NA	NA	0.969122	0.969122	0.969122	0	0	0	0.038953	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	project	PRJNA966974	1103	177	6043	1189	5716	-327	20	0.969122	0.930169	0.038953	NA	NA	0.969122	0.969122	0.969122	0	0	0	0.038953	NA	no_size_deficit
+fold	size_only	common	trimethoprim-sulfamethoxazole	temporal	before_2021_to_2021_on	774	367	6372	999	5716	-656	20	0.974576	0.973602	0.000974	NA	NA	0.974576	0.974576	0.974576	0	0	0	0.000974	NA	no_size_deficit
+fold	size_and_balance	common	trimethoprim-sulfamethoxazole	temporal	before_2021_to_2021_on	774	367	6372	999	5716	-656	20	0.974576	0.973602	0.000974	NA	NA	0.974576	0.974576	0.974576	0	0	0	0.000974	NA	no_size_deficit
+pooled	size_only	common	amikacin	lineage	5_tasks	3215	47	NA	NA	NA	NA	20	0.891018	0.881605	0.009413	-0.064183	0.075359	0.883039	0.863386	0.924675	0.007979	-0.033657	0.027632	0.001434	NA	complete
+pooled	size_only	common	amoxicillin-clavulanic acid	country	4_tasks	6283	824	NA	NA	NA	NA	20	0.969684	0.923812	0.045872	0.031802	0.061294	0.957496	0.948294	0.961361	0.012188	0.008324	0.02139	0.033684	0.265689	complete
+pooled	size_only	common	amoxicillin-clavulanic acid	geography	1_tasks	1391	510	NA	NA	NA	NA	20	0.978153	0.976457	0.001696	-0.004231	0.00785	0.976552	0.974674	0.977833	0.001601	0.00032	0.003479	0.000095	NA	complete
+pooled	size_only	common	amoxicillin-clavulanic acid	lineage	5_tasks	6356	870	NA	NA	NA	NA	20	0.969187	0.942105	0.027082	0.017496	0.036561	0.969187	0.969187	0.969187	0	0	0	0.027082	0	complete
+pooled	size_only	common	amoxicillin-clavulanic acid	project	7_tasks	6239	814	NA	NA	NA	NA	20	0.968801	0.929255	0.039546	0.02807	0.052627	0.967606	0.966179	0.969718	0.001195	-0.000917	0.002622	0.038351	0.030225	complete
+pooled	size_only	common	amoxicillin-clavulanic acid	temporal	1_tasks	413	113	NA	NA	NA	NA	20	0.922566	0.88174	0.040826	0.014263	0.071316	0.922566	0.922566	0.922566	0	0	0	0.040826	0	complete
+pooled	size_only	common	ampicillin	country	3_tasks	7119	3130	NA	NA	NA	NA	20	0.985572	0.947909	0.037663	0.031307	0.045213	0.982488	0.981699	0.983166	0.003084	0.002406	0.003873	0.034579	0.081874	complete
+pooled	size_only	common	ampicillin	geography	1_tasks	1768	1164	NA	NA	NA	NA	20	0.981478	0.97084	0.010638	0.005202	0.01674	0.981018	0.980282	0.981968	0.00046	-0.00049	0.001196	0.010178	0.043254	complete
+pooled	size_only	common	ampicillin	lineage	5_tasks	7566	3572	NA	NA	NA	NA	20	0.98627	0.98231	0.00396	0.00164	0.006981	0.98627	0.98627	0.98627	0	0	0	0.00396	0	complete
+pooled	size_only	common	ampicillin	project	8_tasks	6991	3048	NA	NA	NA	NA	20	0.985686	0.964032	0.021654	0.016471	0.026973	0.985221	0.984559	0.985787	0.000464	-0.000101	0.001126	0.02119	0.02144	complete
+pooled	size_only	common	ampicillin	temporal	1_tasks	1105	957	NA	NA	NA	NA	20	0.96198	0.944446	0.017534	0.010137	0.025308	0.96198	0.96198	0.96198	0	0	0	0.017534	0	complete
+pooled	size_only	common	aztreonam	lineage	5_tasks	2262	259	NA	NA	NA	NA	20	0.989553	0.985608	0.003945	0.001164	0.007172	0.988971	0.986937	0.989807	0.000582	-0.000254	0.002616	0.003363	0.147569	complete
+pooled	size_only	common	cefazolin	country	2_tasks	2519	869	NA	NA	NA	NA	20	0.960014	0.700495	0.259519	0.223135	0.29832	0.895798	0.880311	0.907039	0.064216	0.052975	0.079703	0.195303	0.247442	complete
+pooled	size_only	common	cefazolin	geography	1_tasks	161	98	NA	NA	NA	NA	20	0.95967	0.953191	0.006479	-0.022546	0.0355	0.95967	0.95967	0.95967	0	0	0	0.006479	NA	complete
+pooled	size_only	common	cefazolin	lineage	5_tasks	2520	870	NA	NA	NA	NA	20	0.960056	0.938461	0.021595	0.012371	0.031047	0.959068	0.958182	0.959909	0.000988	0.000147	0.001875	0.020607	0.04575	complete
+pooled	size_only	common	cefazolin	project	3_tasks	2408	765	NA	NA	NA	NA	20	0.956663	0.876713	0.079949	0.060226	0.09914	0.930091	0.921272	0.936705	0.026571	0.019958	0.035391	0.053378	0.332351	complete
+pooled	size_only	common	cefepime	country	3_tasks	3300	570	NA	NA	NA	NA	20	0.965758	0.778821	0.186937	0.153707	0.22369	0.946423	0.941058	0.952643	0.019335	0.013115	0.024699	0.167602	0.10343	complete
+pooled	size_only	common	cefepime	geography	1_tasks	619	397	NA	NA	NA	NA	20	0.95407	0.842359	0.111711	0.064863	0.166026	0.95407	0.95407	0.95407	0	0	0	0.111711	0	complete
+pooled	size_only	common	cefepime	lineage	5_tasks	3532	656	NA	NA	NA	NA	20	0.964685	0.94766	0.017025	0.009381	0.024238	0.965357	0.964099	0.966875	-0.000672	-0.002191	0.000586	0.017697	-0.039469	complete
+pooled	size_only	common	cefepime	project	6_tasks	3357	626	NA	NA	NA	NA	20	0.9665	0.851014	0.115486	0.096365	0.135492	0.963082	0.960183	0.965588	0.003418	0.000912	0.006317	0.112068	0.029597	complete
+pooled	size_only	common	cefepime	temporal	1_tasks	1077	467	NA	NA	NA	NA	20	0.935371	0.750658	0.184712	0.152337	0.22043	0.934114	0.92976	0.93763	0.001257	-0.00226	0.005611	0.183456	0.006804	complete
+pooled	size_only	common	cefoxitin	country	4_tasks	4931	855	NA	NA	NA	NA	20	0.976286	0.940744	0.035542	0.025938	0.046832	0.975154	0.971465	0.979348	0.001131	-0.003062	0.00482	0.03441	0.031834	complete
+pooled	size_only	common	cefoxitin	geography	1_tasks	1821	632	NA	NA	NA	NA	20	0.967805	0.953367	0.014439	0.005275	0.024296	0.968572	0.965468	0.973265	-0.000766	-0.00546	0.002337	0.015205	-0.053065	complete
+pooled	size_only	common	cefoxitin	lineage	5_tasks	5027	875	NA	NA	NA	NA	20	0.974616	0.973079	0.001537	-0.005319	0.008504	0.974616	0.974616	0.974616	0	0	0	0.001537	NA	complete
+pooled	size_only	common	cefoxitin	project	7_tasks	4811	725	NA	NA	NA	NA	20	0.976377	0.936481	0.039896	0.026148	0.056414	0.976477	0.975655	0.980418	-0.0001	-0.004041	0.000722	0.039996	-0.002502	complete
+pooled	size_only	common	cefoxitin	temporal	1_tasks	751	156	NA	NA	NA	NA	20	0.896795	0.8218	0.074995	0.040246	0.109415	0.896795	0.896795	0.896795	0	0	0	0.074995	0	complete
+pooled	size_only	common	ceftazidime	country	4_tasks	3145	820	NA	NA	NA	NA	20	0.979405	0.908876	0.070529	0.057301	0.084653	0.973004	0.970438	0.974534	0.006401	0.004871	0.008967	0.064128	0.090753	complete
+pooled	size_only	common	ceftazidime	geography	1_tasks	733	596	NA	NA	NA	NA	20	0.969554	0.803575	0.165979	0.129067	0.202415	0.968623	0.961284	0.971127	0.000931	-0.001574	0.00827	0.165048	0.005608	complete
+pooled	size_only	common	ceftazidime	lineage	5_tasks	3245	893	NA	NA	NA	NA	20	0.978996	0.971827	0.007169	0.004387	0.010039	0.978996	0.978996	0.978996	0	0	0	0.007169	0	complete
+pooled	size_only	common	ceftazidime	project	5_tasks	2862	541	NA	NA	NA	NA	20	0.974792	0.946828	0.027963	0.020579	0.036179	0.970243	0.96694	0.972604	0.004549	0.002188	0.007851	0.023414	0.162684	complete
+pooled	size_only	common	ceftazidime	temporal	1_tasks	783	552	NA	NA	NA	NA	20	0.900503	0.678042	0.222461	0.188293	0.259938	0.895163	0.891855	0.899292	0.005341	0.001211	0.008648	0.217121	0.024007	complete
+pooled	size_only	common	ceftiofur	lineage	5_tasks	1300	515	NA	NA	NA	NA	20	0.978659	0.978396	0.000263	-0.00318	0.003765	0.978659	0.978659	0.978659	0	0	0	0.000263	NA	complete
+pooled	size_only	common	ceftriaxone	country	3_tasks	6807	1372	NA	NA	NA	NA	20	0.987359	0.976493	0.010866	0.006384	0.016288	0.986679	0.985579	0.988748	0.000679	-0.001389	0.00178	0.010187	0.062518	complete
+pooled	size_only	common	ceftriaxone	geography	1_tasks	1427	645	NA	NA	NA	NA	20	0.982788	0.980887	0.001901	-0.001391	0.005458	0.981828	0.980134	0.983095	0.000961	-0.000307	0.002654	0.000941	NA	complete
+pooled	size_only	common	ceftriaxone	lineage	5_tasks	6917	1475	NA	NA	NA	NA	20	0.987323	0.984759	0.002564	-0.000592	0.006318	0.987204	0.986753	0.988098	0.000118	-0.000776	0.00057	0.002446	NA	complete
+pooled	size_only	common	ceftriaxone	project	7_tasks	6677	1296	NA	NA	NA	NA	20	0.988239	0.972667	0.015572	0.010107	0.021499	0.98816	0.986781	0.988872	0.000079	-0.000634	0.001458	0.015493	0.00506	complete
+pooled	size_only	common	ceftriaxone	temporal	1_tasks	438	384	NA	NA	NA	NA	20	0.814598	0.804808	0.00979	-0.034929	0.049484	0.814598	0.814598	0.814598	0	0	0	0.00979	NA	complete
+pooled	size_only	common	chloramphenicol	country	3_tasks	4361	340	NA	NA	NA	NA	20	0.992254	0.994888	-0.002634	-0.00945	0.001768	0.993708	0.992729	0.994945	-0.001454	-0.002691	-0.000475	-0.00118	NA	complete
+pooled	size_only	common	chloramphenicol	geography	1_tasks	1612	192	NA	NA	NA	NA	20	0.987863	0.992132	-0.004269	-0.012478	0.000305	0.989734	0.987268	0.992647	-0.001871	-0.004784	0.000595	-0.002399	NA	complete
+pooled	size_only	common	chloramphenicol	lineage	5_tasks	4386	353	NA	NA	NA	NA	20	0.990312	0.987903	0.002409	-0.001422	0.00694	0.990312	0.990312	0.990312	0	0	0	0.002409	NA	complete
+pooled	size_only	common	chloramphenicol	project	5_tasks	4260	298	NA	NA	NA	NA	20	0.991406	0.993761	-0.002355	-0.008607	0.002203	0.990816	0.989376	0.992311	0.00059	-0.000906	0.002029	-0.002945	NA	complete
+pooled	size_only	common	chloramphenicol	temporal	1_tasks	353	96	NA	NA	NA	NA	20	0.991164	0.992056	-0.000892	-0.00411	0.001487	0.991164	0.991164	0.991164	0	0	0	-0.000892	NA	complete
+pooled	size_only	common	ciprofloxacin	country	3_tasks	6173	1122	NA	NA	NA	NA	20	0.972878	0.906296	0.066581	0.053446	0.081501	0.964451	0.959752	0.966658	0.008426	0.00622	0.013126	0.058155	0.126556	complete
+pooled	size_only	common	ciprofloxacin	geography	1_tasks	1784	329	NA	NA	NA	NA	20	0.970812	0.892196	0.078616	0.05399	0.106297	0.9709	0.969504	0.972215	-0.000088	-0.001403	0.001308	0.078704	-0.001116	complete
+pooled	size_only	common	ciprofloxacin	lineage	5_tasks	7529	1275	NA	NA	NA	NA	20	0.974708	0.969067	0.005642	0.001555	0.009996	0.975238	0.973969	0.975733	-0.00053	-0.001025	0.000739	0.006171	-0.093898	complete
+pooled	size_only	common	ciprofloxacin	project	8_tasks	6106	1205	NA	NA	NA	NA	20	0.974455	0.947498	0.026957	0.018743	0.035716	0.974922	0.973871	0.975991	-0.000467	-0.001535	0.000585	0.027424	-0.017316	complete
+pooled	size_only	common	ciprofloxacin	temporal	1_tasks	1064	603	NA	NA	NA	NA	20	0.954801	0.88641	0.068391	0.047675	0.090981	0.954801	0.954801	0.954801	0	0	0	0.068391	0	complete
+pooled	size_only	common	ertapenem	lineage	5_tasks	3465	65	NA	NA	NA	NA	20	0.81774	0.739285	0.078455	-0.012222	0.194974	0.81774	0.81774	0.81774	0	0	0	0.078455	NA	complete
+pooled	size_only	common	gentamicin	country	5_tasks	7103	1105	NA	NA	NA	NA	20	0.986646	0.976923	0.009722	0.005446	0.014312	0.986053	0.98361	0.987178	0.000593	-0.000532	0.003035	0.009129	0.061004	complete
+pooled	size_only	common	gentamicin	geography	1_tasks	1793	508	NA	NA	NA	NA	20	0.967901	0.958393	0.009509	0.001783	0.01854	0.969056	0.966539	0.970656	-0.001155	-0.002755	0.001362	0.010664	-0.121476	complete
+pooled	size_only	common	gentamicin	lineage	5_tasks	7216	1176	NA	NA	NA	NA	20	0.984772	0.984363	0.000409	-0.002022	0.002984	0.984772	0.984772	0.984772	0	0	0	0.000409	NA	complete
+pooled	size_only	common	gentamicin	project	8_tasks	6954	1089	NA	NA	NA	NA	20	0.985444	0.984291	0.001153	-0.001225	0.003439	0.986322	0.984375	0.987166	-0.000877	-0.001722	0.001069	0.00203	NA	complete
+pooled	size_only	common	gentamicin	temporal	1_tasks	813	162	NA	NA	NA	NA	20	0.969458	0.956283	0.013175	0.00006	0.028772	0.969458	0.969458	0.969458	0	0	0	0.013175	0	complete
+pooled	size_only	common	kanamycin	lineage	5_tasks	1183	161	NA	NA	NA	NA	20	0.97459	0.959959	0.014632	0.000585	0.031651	0.97459	0.97459	0.97459	0	0	0	0.014632	0	complete
+pooled	size_only	common	levofloxacin	country	1_tasks	86	10	NA	NA	NA	NA	20	0.844737	0.877632	-0.032895	-0.097426	0.010424	0.844737	0.844737	0.844737	0	0	0	-0.032895	NA	complete
+pooled	size_only	common	levofloxacin	lineage	5_tasks	2941	840	NA	NA	NA	NA	20	0.986804	0.980299	0.006505	0.003556	0.010002	0.986799	0.986336	0.98718	0.000005	-0.000376	0.000467	0.0065	0.000762	complete
+pooled	size_only	common	levofloxacin	project	5_tasks	2920	823	NA	NA	NA	NA	20	0.986633	0.981243	0.00539	0.001749	0.010735	0.984365	0.981787	0.98658	0.002269	0.000053	0.004847	0.003121	0.420908	complete
+pooled	size_only	common	levofloxacin	temporal	1_tasks	546	315	NA	NA	NA	NA	20	0.967526	0.963554	0.003972	-0.003113	0.011792	0.967526	0.967526	0.967526	0	0	0	0.003972	NA	complete
+pooled	size_only	common	meropenem	lineage	5_tasks	6139	57	NA	NA	NA	NA	20	0.922348	0.954212	-0.031864	-0.069959	-0.000486	0.946772	0.922341	0.958434	-0.024424	-0.036087	0.000007	-0.00744	NA	complete
+pooled	size_only	common	nalidixic acid	country	4_tasks	4509	277	NA	NA	NA	NA	20	0.875284	0.765117	0.110167	0.074931	0.143018	0.853109	0.826317	0.87366	0.022175	0.001624	0.048968	0.087992	0.201286	complete
+pooled	size_only	common	nalidixic acid	geography	1_tasks	1705	222	NA	NA	NA	NA	20	0.868068	0.693059	0.175009	0.114832	0.239877	0.86093	0.848647	0.879062	0.007138	-0.010994	0.019421	0.167871	0.040786	complete
+pooled	size_only	common	nalidixic acid	lineage	5_tasks	4522	289	NA	NA	NA	NA	20	0.880343	0.776436	0.103907	0.066022	0.149011	0.880343	0.880343	0.880343	0	0	0	0.103907	0	complete
+pooled	size_only	common	nalidixic acid	project	5_tasks	4252	266	NA	NA	NA	NA	20	0.874884	0.69793	0.176954	0.133596	0.224261	0.887394	0.872886	0.895163	-0.01251	-0.020278	0.001998	0.189464	-0.070695	complete
+pooled	size_only	common	nalidixic acid	temporal	1_tasks	343	99	NA	NA	NA	NA	20	0.844925	0.714212	0.130713	0.063001	0.200935	0.844925	0.844925	0.844925	0	0	0	0.130713	0	complete
+pooled	size_only	common	piperacillin-tazobactam	lineage	5_tasks	2817	107	NA	NA	NA	NA	20	0.830727	0.718371	0.112356	0.046188	0.184351	0.848171	0.823981	0.86269	-0.017443	-0.031963	0.006747	0.1298	-0.155249	complete
+pooled	size_only	common	streptomycin	country	2_tasks	4092	1471	NA	NA	NA	NA	20	0.969384	0.95433	0.015054	0.011394	0.019273	0.965202	0.962981	0.968052	0.004182	0.001332	0.006402	0.010872	0.277808	complete
+pooled	size_only	common	streptomycin	geography	1_tasks	1265	652	NA	NA	NA	NA	20	0.935859	0.912121	0.023738	0.014072	0.033121	0.932957	0.929185	0.936191	0.002902	-0.000332	0.006674	0.020836	0.122266	complete
+pooled	size_only	common	streptomycin	lineage	5_tasks	4096	1474	NA	NA	NA	NA	20	0.969099	0.965303	0.003796	0.001037	0.007026	0.969099	0.969099	0.969099	0	0	0	0.003796	0	complete
+pooled	size_only	common	streptomycin	project	4_tasks	3983	1422	NA	NA	NA	NA	20	0.969467	0.952802	0.016666	0.011667	0.021652	0.968828	0.967212	0.970192	0.00064	-0.000724	0.002255	0.016026	0.038379	complete
+pooled	size_only	common	sulfisoxazole	country	2_tasks	4035	1445	NA	NA	NA	NA	20	0.992218	0.978598	0.01362	0.008407	0.019981	0.989751	0.987231	0.99087	0.002467	0.001348	0.004987	0.011154	0.181097	complete
+pooled	size_only	common	sulfisoxazole	geography	1_tasks	1261	764	NA	NA	NA	NA	20	0.981739	0.974055	0.007684	0.001369	0.016391	0.981068	0.979185	0.982101	0.000671	-0.000362	0.002554	0.007013	0.087318	complete
+pooled	size_only	common	sulfisoxazole	lineage	5_tasks	4035	1445	NA	NA	NA	NA	20	0.992218	0.988968	0.00325	0.000875	0.006636	0.992218	0.992218	0.992218	0	0	0	0.00325	0	complete
+pooled	size_only	common	sulfisoxazole	project	3_tasks	3907	1370	NA	NA	NA	NA	20	0.99198	0.979459	0.012521	0.007134	0.019042	0.991303	0.990213	0.992597	0.000677	-0.000617	0.001768	0.011844	0.054095	complete
+pooled	size_only	common	tetracycline	country	3_tasks	6924	2897	NA	NA	NA	NA	20	0.990881	0.983825	0.007055	0.004065	0.010073	0.986837	0.984474	0.989213	0.004043	0.001667	0.006407	0.003012	0.573047	complete
+pooled	size_only	common	tetracycline	geography	1_tasks	1620	820	NA	NA	NA	NA	20	0.9878	0.986388	0.001412	-0.001115	0.004072	0.987982	0.986701	0.988479	-0.000183	-0.000679	0.001098	0.001595	NA	complete
+pooled	size_only	common	tetracycline	lineage	5_tasks	6940	2909	NA	NA	NA	NA	20	0.990687	0.989367	0.00132	-0.000905	0.004247	0.990687	0.990687	0.990687	0	0	0	0.00132	NA	complete
+pooled	size_only	common	tetracycline	project	6_tasks	6744	2774	NA	NA	NA	NA	20	0.990732	0.982656	0.008076	0.004815	0.01274	0.990751	0.990365	0.991126	-0.000019	-0.000394	0.000367	0.008095	-0.002355	complete
+pooled	size_only	common	tetracycline	temporal	1_tasks	676	390	NA	NA	NA	NA	20	0.987081	0.988363	-0.001282	-0.005277	0.001325	0.987081	0.987081	0.987081	0	0	0	-0.001282	NA	complete
+pooled	size_only	common	tobramycin	lineage	5_tasks	2850	261	NA	NA	NA	NA	20	0.980109	0.977687	0.002422	-0.003275	0.009115	0.980197	0.978103	0.983497	-0.000088	-0.003388	0.002006	0.00251	NA	complete
+pooled	size_only	common	trimethoprim-sulfamethoxazole	country	3_tasks	7037	1279	NA	NA	NA	NA	20	0.986143	0.974327	0.011815	0.008359	0.015452	0.979812	0.978195	0.980983	0.006331	0.00516	0.007948	0.005485	0.535784	complete
+pooled	size_only	common	trimethoprim-sulfamethoxazole	geography	1_tasks	1430	408	NA	NA	NA	NA	20	0.973251	0.957992	0.01526	0.006601	0.026707	0.973251	0.973251	0.973251	0	0	0	0.01526	0	complete
+pooled	size_only	common	trimethoprim-sulfamethoxazole	lineage	5_tasks	7146	1366	NA	NA	NA	NA	20	0.984934	0.97921	0.005724	0.002923	0.00854	0.984578	0.983896	0.985345	0.000356	-0.000411	0.001038	0.005368	0.062266	complete
+pooled	size_only	common	trimethoprim-sulfamethoxazole	project	8_tasks	7008	1291	NA	NA	NA	NA	20	0.985153	0.974356	0.010797	0.007515	0.014745	0.984601	0.983918	0.985395	0.000551	-0.000242	0.001235	0.010246	0.051076	complete
+pooled	size_only	common	trimethoprim-sulfamethoxazole	temporal	1_tasks	774	367	NA	NA	NA	NA	20	0.974576	0.973602	0.000974	-0.004087	0.005498	0.974576	0.974576	0.974576	0	0	0	0.000974	NA	complete
+pooled_partial	size_and_balance	common	amikacin	lineage	1_tasks	684	10	NA	NA	NA	NA	20	0.767062	0.852671	-0.085608	-0.064183	0.075359	0.820252	0.744874	0.854102	-0.05319	-0.08704	0.022188	-0.032418	NA	complete
+pooled_partial	size_and_balance	common	amoxicillin-clavulanic acid	country	1_tasks	4965	360	NA	NA	NA	NA	20	0.951744	0.852504	0.09924	0.031802	0.061294	0.948893	0.943376	0.95502	0.002851	-0.003276	0.008368	0.096389	0.028728	complete
+pooled_partial	size_and_balance	common	ampicillin	country	1_tasks	5798	2408	NA	NA	NA	NA	20	0.986952	0.938568	0.048384	0.031307	0.045213	0.983591	0.982648	0.98475	0.003361	0.002203	0.004304	0.045023	0.069471	complete
+pooled_partial	size_and_balance	common	ampicillin	project	1_tasks	2071	891	NA	NA	NA	NA	20	0.982188	0.970398	0.01179	0.016471	0.026973	0.982004	0.97941	0.983566	0.000185	-0.001378	0.002778	0.011606	0.01565	complete
+pooled_partial	size_and_balance	common	aztreonam	lineage	1_tasks	490	52	NA	NA	NA	NA	20	0.990209	0.995346	-0.005137	0.001164	0.007172	0.988716	0.985546	0.991715	0.001493	-0.001506	0.004663	-0.00663	-0.290598	complete
+pooled_partial	size_and_balance	common	cefazolin	country	1_tasks	2359	772	NA	NA	NA	NA	20	0.957234	0.658756	0.298478	0.223135	0.29832	0.889578	0.877997	0.907115	0.067656	0.050119	0.079237	0.230822	0.22667	complete
+pooled_partial	size_and_balance	common	cefazolin	project	1_tasks	1913	346	NA	NA	NA	NA	20	0.921647	0.753612	0.168035	0.060226	0.09914	0.844393	0.827263	0.855433	0.077254	0.066215	0.094384	0.090781	0.45975	complete
+pooled_partial	size_and_balance	common	cefepime	country	1_tasks	2913	259	NA	NA	NA	NA	20	0.944746	0.857277	0.087468	0.153707	0.22369	0.931807	0.927032	0.938666	0.012939	0.00608	0.017714	0.07453	0.147922	complete
+pooled_partial	size_and_balance	common	cefepime	lineage	2_tasks	1477	272	NA	NA	NA	NA	20	0.969072	0.955085	0.013987	0.009381	0.024238	0.969818	0.967439	0.973006	-0.000746	-0.003934	0.001633	0.014733	-0.053332	complete
+pooled	size_and_balance	common	cefepime	temporal	1_tasks	1077	467	NA	NA	NA	NA	20	0.935371	0.750658	0.184712	0.152337	0.22043	0.921158	0.914754	0.926262	0.014213	0.009108	0.020617	0.1705	0.076945	complete
+pooled_partial	size_and_balance	common	cefoxitin	country	1_tasks	3206	243	NA	NA	NA	NA	20	0.98284	0.924531	0.058309	0.025938	0.046832	0.98285	0.979363	0.985339	-0.00001	-0.002498	0.003478	0.058319	-0.000167	complete
+pooled	size_and_balance	common	cefoxitin	geography	1_tasks	1821	632	NA	NA	NA	NA	20	0.967805	0.953367	0.014439	0.005275	0.024296	0.967501	0.960811	0.972062	0.000305	-0.004257	0.006994	0.014134	0.021106	complete
+pooled_partial	size_and_balance	common	ceftazidime	country	1_tasks	2512	297	NA	NA	NA	NA	20	0.961484	0.925204	0.03628	0.057301	0.084653	0.949779	0.945436	0.952384	0.011705	0.0091	0.016048	0.024575	0.322621	complete
+pooled_partial	size_and_balance	common	ceftriaxone	country	1_tasks	5490	830	NA	NA	NA	NA	20	0.987307	0.971713	0.015594	0.006384	0.016288	0.986706	0.985356	0.988535	0.000601	-0.001229	0.00195	0.014993	0.038532	complete
+pooled_partial	size_and_balance	common	chloramphenicol	country	2_tasks	4023	248	NA	NA	NA	NA	20	0.989862	0.993776	-0.003914	-0.00945	0.001768	0.991041	0.989067	0.994593	-0.001179	-0.00473	0.000795	-0.002735	NA	complete
+pooled	size_and_balance	common	chloramphenicol	geography	1_tasks	1612	192	NA	NA	NA	NA	20	0.987863	0.992132	-0.004269	-0.012478	0.000305	0.989902	0.98802	0.99182	-0.002038	-0.003957	-0.000157	-0.002231	NA	complete
+pooled_partial	size_and_balance	common	ciprofloxacin	country	1_tasks	5745	946	NA	NA	NA	NA	20	0.975715	0.94101	0.034704	0.053446	0.081501	0.97128	0.966579	0.973452	0.004435	0.002263	0.009136	0.03027	0.127786	complete
+pooled	size_and_balance	common	ciprofloxacin	geography	1_tasks	1784	329	NA	NA	NA	NA	20	0.970812	0.892196	0.078616	0.05399	0.106297	0.970741	0.966127	0.972966	0.000071	-0.002154	0.004685	0.078545	0.000903	complete
+pooled_partial	size_and_balance	common	ciprofloxacin	project	1_tasks	2066	347	NA	NA	NA	NA	20	0.984375	0.981415	0.002961	0.018743	0.035716	0.983705	0.981639	0.985003	0.00067	-0.000628	0.002736	0.00229	0.226359	complete
+pooled_partial	size_and_balance	common	gentamicin	country	1_tasks	5423	668	NA	NA	NA	NA	20	0.989888	0.979167	0.010721	0.005446	0.014312	0.990758	0.989437	0.991568	-0.00087	-0.00168	0.000451	0.011591	-0.081166	complete
+pooled	size_and_balance	common	gentamicin	geography	1_tasks	1793	508	NA	NA	NA	NA	20	0.967901	0.958393	0.009509	0.001783	0.01854	0.967364	0.964856	0.969244	0.000537	-0.001343	0.003045	0.008971	0.056509	complete
+pooled_partial	size_and_balance	common	gentamicin	project	1_tasks	2570	319	NA	NA	NA	NA	20	0.996537	0.996871	-0.000334	-0.001225	0.003439	0.996887	0.996547	0.997338	-0.00035	-0.000801	-0.00001	0.000016	NA	complete
+pooled_partial	size_and_balance	common	levofloxacin	lineage	1_tasks	669	185	NA	NA	NA	NA	20	0.995309	0.981237	0.014072	0.003556	0.010002	0.995254	0.993938	0.995957	0.000056	-0.000648	0.001372	0.014016	0.003968	complete
+pooled_partial	size_and_balance	common	levofloxacin	project	1_tasks	2075	339	NA	NA	NA	NA	20	0.988427	0.986904	0.001523	0.001749	0.010735	0.987653	0.986376	0.989425	0.000774	-0.000997	0.002051	0.000749	0.508087	complete
+pooled_partial	size_and_balance	common	nalidixic acid	country	2_tasks	4082	147	NA	NA	NA	NA	20	0.853042	0.734696	0.118347	0.074931	0.143018	0.861097	0.855716	0.873507	-0.008054	-0.020465	-0.002673	0.126401	-0.068057	complete
+pooled	size_and_balance	common	nalidixic acid	geography	1_tasks	1705	222	NA	NA	NA	NA	20	0.868068	0.693059	0.175009	0.114832	0.239877	0.808048	0.791585	0.824663	0.06002	0.043405	0.076483	0.114989	0.342956	complete
+pooled_partial	size_and_balance	common	nalidixic acid	project	1_tasks	1103	78	NA	NA	NA	NA	20	0.847542	0.645391	0.202151	0.133596	0.224261	0.849209	0.833023	0.867597	-0.001667	-0.020054	0.014519	0.203818	-0.008245	complete
+pooled	size_and_balance	common	streptomycin	country	2_tasks	4092	1471	NA	NA	NA	NA	20	0.969384	0.95433	0.015054	0.011394	0.019273	0.964233	0.961584	0.965577	0.005151	0.003807	0.0078	0.009903	0.342185	complete
+pooled	size_and_balance	common	streptomycin	geography	1_tasks	1265	652	NA	NA	NA	NA	20	0.935859	0.912121	0.023738	0.014072	0.033121	0.932904	0.928868	0.935922	0.002955	-0.000063	0.006991	0.020783	0.12448	complete
+pooled_partial	size_and_balance	common	streptomycin	project	2_tasks	3749	1293	NA	NA	NA	NA	20	0.968944	0.952034	0.01691	0.011667	0.021652	0.968287	0.967065	0.969504	0.000657	-0.00056	0.001879	0.016253	0.038837	complete
+pooled_partial	size_and_balance	common	sulfisoxazole	country	1_tasks	2774	681	NA	NA	NA	NA	20	0.997441	0.992748	0.004693	0.008407	0.019981	0.997109	0.996271	0.997824	0.000332	-0.000383	0.00117	0.004361	0.070718	complete
+pooled_partial	size_and_balance	common	sulfisoxazole	project	1_tasks	2646	606	NA	NA	NA	NA	20	0.997368	0.99448	0.002888	0.007134	0.019042	0.996606	0.996038	0.998048	0.000763	-0.00068	0.001331	0.002126	0.264039	complete
+pooled_partial	size_and_balance	common	tetracycline	country	1_tasks	5320	2089	NA	NA	NA	NA	20	0.991415	0.982118	0.009297	0.004065	0.010073	0.98708	0.985184	0.989383	0.004335	0.002032	0.006232	0.004962	0.466273	complete
+pooled_partial	size_and_balance	common	tetracycline	project	1_tasks	2608	1208	NA	NA	NA	NA	20	0.992359	0.986722	0.005637	0.004815	0.01274	0.992206	0.991072	0.993081	0.000153	-0.000722	0.001287	0.005483	0.027196	complete
+pooled_partial	size_and_balance	common	trimethoprim-sulfamethoxazole	country	1_tasks	5716	958	NA	NA	NA	NA	20	0.989142	0.982845	0.006297	0.008359	0.015452	0.986352	0.984423	0.986731	0.00279	0.002411	0.004719	0.003507	0.443082	complete
+pooled_partial	size_and_balance	common	trimethoprim-sulfamethoxazole	project	1_tasks	2075	432	NA	NA	NA	NA	20	0.983307	0.979749	0.003559	0.007515	0.014745	0.982211	0.980779	0.984277	0.001096	-0.000969	0.002529	0.002462	0.308096	complete

@@ -1,0 +1,22 @@
+{
+  "analysis_version": "gap_correlation_structure_v1",
+  "builder_version": "1.0.0",
+  "config_sha256": "724c1822460c9f4b9d303fdd4d699630653dffee7f7152d7781891ccab783847",
+  "pairs_by_subset": {
+    "all": 84,
+    "design_country": 16,
+    "design_geography": 15,
+    "design_lineage": 24,
+    "design_project": 16,
+    "design_temporal": 13,
+    "lineage_removed": 60,
+    "shrinking_training": 44
+  },
+  "published_values_reproduced": {
+    "lineage_shift": -0.181352,
+    "unseen_mechanism_fraction": 0.656653
+  },
+  "rows": 64,
+  "subsets": 8,
+  "written_at": "2026-12-20T09:50:33Z"
+}

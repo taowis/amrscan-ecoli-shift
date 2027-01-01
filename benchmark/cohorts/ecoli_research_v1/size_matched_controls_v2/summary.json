@@ -1,0 +1,39 @@
+{
+  "analysis_version": "size_matched_controls_v2",
+  "builder_version": "2.0.0",
+  "by_status": {
+    "complete": 100,
+    "no_size_deficit": 192
+  },
+  "correlations": [
+    {
+      "published_n": 84,
+      "published_rho": 0.656653,
+      "residual_n": 84,
+      "residual_rho": 0.627373,
+      "variable": "unseen_mechanism_fraction",
+      "variant": "size_only"
+    },
+    {
+      "published_n": 84,
+      "published_rho": -0.181352,
+      "residual_n": 84,
+      "residual_rho": -0.181797,
+      "variable": "lineage_shift",
+      "variant": "size_only"
+    }
+  ],
+  "explain_pairs": {
+    "pairs": 84,
+    "with_residual": 84
+  },
+  "median_matched_gap_size_only": 0.0,
+  "pooled_rows": {
+    "pooled:size_and_balance": 8,
+    "pooled:size_only": 84,
+    "pooled_partial:size_and_balance": 28
+  },
+  "targets_sha256": "09f6f3c1ea3bece438af5ed5aad72b8ad1129b50addf2e5eb2f1cf6cc36ca9f7",
+  "tasks": 292,
+  "written_at": "2026-12-20T08:47:44Z"
+}

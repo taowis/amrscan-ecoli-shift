@@ -1,0 +1,3 @@
+[submodule "vendor/amrscan"]
+	path = vendor/amrscan
+	url = https://github.com/taowis/amrscan.git

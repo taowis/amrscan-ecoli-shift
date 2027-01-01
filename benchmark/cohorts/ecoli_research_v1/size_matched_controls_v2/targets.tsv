@@ -1,0 +1,136 @@
+variant	antimicrobial	n_train	train_R	folds	draws	fits	tasks
+size_and_balance	amikacin	2531	37	5	20	100	1
+size_and_balance	amoxicillin-clavulanic acid	1391	510	5	20	100	1
+size_and_balance	ampicillin	1768	1164	5	20	100	1
+size_and_balance	ampicillin	5495	2681	5	20	100	1
+size_and_balance	aztreonam	1772	207	5	20	100	1
+size_and_balance	cefazolin	161	98	5	20	100	1
+size_and_balance	cefazolin	607	524	5	20	100	1
+size_and_balance	cefepime	619	397	5	20	100	1
+size_and_balance	cefepime	2455	189	5	20	100	1
+size_and_balance	cefepime	2793	519	5	20	100	1
+size_and_balance	cefepime	2794	521	5	20	100	1
+size_and_balance	cefoxitin	1821	632	5	20	100	1
+size_and_balance	cefoxitin	3206	243	5	20	100	1
+size_and_balance	ceftazidime	733	596	5	20	100	1
+size_and_balance	ceftriaxone	1427	645	5	20	100	1
+size_and_balance	chloramphenicol	1612	192	5	20	100	1
+size_and_balance	chloramphenicol	2774	161	5	20	100	1
+size_and_balance	chloramphenicol	3137	266	5	20	100	1
+size_and_balance	ciprofloxacin	1784	329	5	20	100	1
+size_and_balance	ciprofloxacin	5463	928	5	20	100	1
+size_and_balance	ciprofloxacin	5745	946	5	20	100	1
+size_and_balance	gentamicin	1793	508	5	20	100	1
+size_and_balance	gentamicin	4646	857	5	20	100	1
+size_and_balance	gentamicin	5423	668	5	20	100	1
+size_and_balance	levofloxacin	866	501	5	20	100	1
+size_and_balance	levofloxacin	2272	655	5	20	100	1
+size_and_balance	nalidixic acid	1705	222	5	20	100	1
+size_and_balance	nalidixic acid	2817	67	5	20	100	1
+size_and_balance	nalidixic acid	3257	209	5	20	100	1
+size_and_balance	nalidixic acid	3419	211	5	20	100	1
+size_and_balance	streptomycin	1265	652	5	20	100	1
+size_and_balance	streptomycin	1450	753	5	20	100	1
+size_and_balance	streptomycin	2831	822	5	20	100	1
+size_and_balance	streptomycin	2835	825	5	20	100	1
+size_and_balance	streptomycin	2993	902	5	20	100	1
+size_and_balance	sulfisoxazole	1261	764	5	20	100	1
+size_and_balance	sulfisoxazole	1389	839	5	20	100	1
+size_and_balance	tetracycline	1620	820	5	20	100	1
+size_and_balance	tetracycline	4332	1701	5	20	100	1
+size_and_balance	trimethoprim-sulfamethoxazole	1430	408	5	20	100	1
+size_and_balance	trimethoprim-sulfamethoxazole	5071	934	5	20	100	1
+size_only	amikacin	2531	NA	5	20	100	1
+size_only	amikacin	2532	NA	5	20	100	3
+size_only	amoxicillin-clavulanic acid	1391	NA	5	20	100	1
+size_only	amoxicillin-clavulanic acid	3856	NA	5	20	100	1
+size_only	amoxicillin-clavulanic acid	4473	NA	5	20	100	1
+size_only	amoxicillin-clavulanic acid	4965	NA	5	20	100	1
+size_only	ampicillin	1768	NA	5	20	100	1
+size_only	ampicillin	4924	NA	5	20	100	1
+size_only	ampicillin	5495	NA	5	20	100	1
+size_only	ampicillin	5798	NA	5	20	100	1
+size_only	aztreonam	1772	NA	5	20	100	1
+size_only	aztreonam	1785	NA	5	20	100	1
+size_only	aztreonam	1793	NA	5	20	100	1
+size_only	aztreonam	1795	NA	5	20	100	1
+size_only	cefazolin	161	NA	5	20	100	1
+size_only	cefazolin	607	NA	5	20	100	1
+size_only	cefazolin	1966	NA	5	20	100	1
+size_only	cefazolin	1967	NA	5	20	100	1
+size_only	cefazolin	1998	NA	5	20	100	1
+size_only	cefepime	619	NA	5	20	100	1
+size_only	cefepime	1493	NA	5	20	100	1
+size_only	cefepime	2455	NA	5	20	100	1
+size_only	cefepime	2793	NA	5	20	100	1
+size_only	cefepime	2794	NA	5	20	100	1
+size_only	cefepime	2807	NA	5	20	100	1
+size_only	cefepime	2817	NA	5	20	100	1
+size_only	cefoxitin	1821	NA	5	20	100	1
+size_only	cefoxitin	2415	NA	5	20	100	1
+size_only	cefoxitin	3206	NA	5	20	100	1
+size_only	cefoxitin	3772	NA	5	20	100	1
+size_only	cefoxitin	3932	NA	5	20	100	1
+size_only	ceftazidime	733	NA	5	20	100	1
+size_only	ceftazidime	1195	NA	5	20	100	1
+size_only	ceftazidime	2462	NA	5	20	100	1
+size_only	ceftazidime	2512	NA	5	20	100	1
+size_only	ceftriaxone	1427	NA	5	20	100	1
+size_only	ceftriaxone	4274	NA	5	20	100	1
+size_only	ceftriaxone	4843	NA	5	20	100	1
+size_only	ceftriaxone	5396	NA	5	20	100	1
+size_only	ceftriaxone	5401	NA	5	20	100	1
+size_only	ceftriaxone	5408	NA	5	20	100	1
+size_only	ceftriaxone	5409	NA	5	20	100	1
+size_only	ceftriaxone	5490	NA	5	20	100	1
+size_only	chloramphenicol	1612	NA	5	20	100	1
+size_only	chloramphenicol	1785	NA	5	20	100	1
+size_only	chloramphenicol	2774	NA	5	20	100	1
+size_only	chloramphenicol	3137	NA	5	20	100	1
+size_only	chloramphenicol	3295	NA	5	20	100	1
+size_only	ciprofloxacin	1784	NA	5	20	100	1
+size_only	ciprofloxacin	4900	NA	5	20	100	1
+size_only	ciprofloxacin	5463	NA	5	20	100	1
+size_only	ciprofloxacin	5745	NA	5	20	100	1
+size_only	ciprofloxacin	5769	NA	5	20	100	1
+size_only	ciprofloxacin	5819	NA	5	20	100	1
+size_only	ciprofloxacin	5821	NA	5	20	100	1
+size_only	ciprofloxacin	5862	NA	5	20	100	1
+size_only	gentamicin	1793	NA	5	20	100	1
+size_only	gentamicin	4646	NA	5	20	100	1
+size_only	gentamicin	5141	NA	5	20	100	1
+size_only	gentamicin	5423	NA	5	20	100	1
+size_only	levofloxacin	866	NA	5	20	100	1
+size_only	levofloxacin	2272	NA	5	20	100	1
+size_only	levofloxacin	2351	NA	5	20	100	1
+size_only	meropenem	4741	NA	5	20	100	1
+size_only	meropenem	4742	NA	5	20	100	2
+size_only	nalidixic acid	1705	NA	5	20	100	1
+size_only	nalidixic acid	1876	NA	5	20	100	1
+size_only	nalidixic acid	2817	NA	5	20	100	1
+size_only	nalidixic acid	3257	NA	5	20	100	1
+size_only	nalidixic acid	3419	NA	5	20	100	1
+size_only	piperacillin-tazobactam	2240	NA	5	20	100	3
+size_only	streptomycin	1265	NA	5	20	100	1
+size_only	streptomycin	1450	NA	5	20	100	1
+size_only	streptomycin	2831	NA	5	20	100	1
+size_only	streptomycin	2835	NA	5	20	100	1
+size_only	streptomycin	2993	NA	5	20	100	1
+size_only	sulfisoxazole	1261	NA	5	20	100	1
+size_only	sulfisoxazole	1389	NA	5	20	100	1
+size_only	sulfisoxazole	2774	NA	5	20	100	2
+size_only	sulfisoxazole	2932	NA	5	20	100	1
+size_only	tetracycline	1620	NA	5	20	100	1
+size_only	tetracycline	4332	NA	5	20	100	1
+size_only	tetracycline	4866	NA	5	20	100	1
+size_only	tetracycline	5320	NA	5	20	100	1
+size_only	tobramycin	2247	NA	5	20	100	1
+size_only	tobramycin	2264	NA	5	20	100	1
+size_only	tobramycin	2266	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	1430	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	4500	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	5071	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	5546	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	5548	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	5555	NA	5	20	100	1
+size_only	trimethoprim-sulfamethoxazole	5556	NA	5	20	100	1

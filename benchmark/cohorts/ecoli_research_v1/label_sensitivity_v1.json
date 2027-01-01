@@ -1,0 +1,65 @@
+{
+  "analysis_version": "label_sensitivity_v1",
+  "arms": [
+    {
+      "id": "excluded",
+      "operation": "every endpoint of the project is dropped before the plan and the splits are derived",
+      "project": "PRJNA1322038"
+    },
+    {
+      "correction": "PC0001",
+      "id": "original_labels",
+      "operation": "every endpoint takes back its phenotype_pr5 label, which undoes the correction"
+    }
+  ],
+  "cohort_id": "ecoli_research_v1",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0017-ecoli-label-sensitivity.md",
+  "description": "Refit of the common-cohort analysis with project PRJNA1322038 excluded, and again with correction PC0001 undone, each arm scored against its own labels.",
+  "features": {
+    "hash_seed": 42,
+    "ksize": 31,
+    "note": "the published matrix and the published per-task filter, both unchanged",
+    "scaled": 200
+  },
+  "novelty": {
+    "min_training_carriers": 5,
+    "note": "the error_decomposition_v1 definition, so the recomputed variable is the published one"
+  },
+  "published_correlations": {
+    "lineage_shift": -0.181352,
+    "unseen_mechanism_fraction": 0.656653
+  },
+  "scope": {
+    "cohort": "common",
+    "note": "each arm re-derives the drug plan, the cohort and the splits with the published config, seed and rules; the frozen splits are not reused",
+    "strategies": [
+      "random",
+      "random_cluster",
+      "lineage",
+      "project",
+      "country",
+      "geography",
+      "temporal"
+    ]
+  },
+  "upstream": {
+    "baseline_endpoints_sha256": "edda4cf78df5c320b1829fef557e6e5ab9090590aa0af7b1e11ea46905dca244",
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "error_decomposition_config": "benchmark/cohorts/ecoli_research_v1/error_decomposition_v1.json",
+    "error_decomposition_config_sha256": "e97bd57d05b7920766ab09b470ba18f5b956155d5d910b022da41e2cc18daf75",
+    "explain_generalisation_drop_sha256": "7db429106c2b7b37beffc3c9c63b6a5af53935faa6a8fe4421c3c4a7977c2237",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fit_pilot_sha256": "5600384b099831f4f8316626579f02c28cece60361f598f3f14220343d8856fe",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c",
+    "genome_manifest": "benchmark/cohorts/ecoli_research_v1/genome_manifest.tsv",
+    "genome_manifest_sha256": "e85a45fc1add9f0c6004dd897cd4488baad0eed8d7c1f91c9025b34beaa0f2d6",
+    "genome_verification_sha256": "82a12f2abd7f5953318d2d3020fee9189fb6f6bf7dc89c4a7ddd0b0876deb7a5",
+    "phenotype_corrections": "benchmark/cohorts/ecoli_research_v1/phenotype_corrections_v1.tsv",
+    "phenotype_corrections_sha256": "a8a92d9cb1a603aa50601ae558d7cc9176674fe146cf9f96222d5ccaedd2eb71",
+    "predictions_sha256": "63b1a2c0039f661a9a31002e6c84355c14a4c02c4f31e00b124dc566895c0ce0"
+  }
+}

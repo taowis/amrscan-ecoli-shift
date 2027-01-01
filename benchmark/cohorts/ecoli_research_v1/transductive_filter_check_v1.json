@@ -1,0 +1,51 @@
+{
+  "analysis_version": "transductive_filter_check_v1",
+  "cohort_id": "ecoli_research_v1",
+  "config_version": "1.0.0",
+  "decision_record": "docs/decisions/0016-ecoli-transductive-filter-check.md",
+  "description": "Refit of every common-cohort task on a presence matrix built without the cohort-wide prune and without the merge of identical presence patterns.",
+  "features": {
+    "hash_seed": 42,
+    "ksize": 31,
+    "note": "the same sketches as the published run, read again with different matrix rules",
+    "scaled": 200
+  },
+  "matrix": {
+    "deduplicate_identical_columns": false,
+    "min_absent": 0,
+    "min_present": 0,
+    "note": "both cohort-wide steps are removed together; the per-task filter, which counts training isolates only, is left exactly as published"
+  },
+  "pilot": {
+    "fits": 4,
+    "note": "tasks at the minimum, two inner quantiles and the maximum training size"
+  },
+  "scope": {
+    "cohort": "common",
+    "note": "every frozen fold of the common cohort, so the answer rests on no chosen subset",
+    "strategies": [
+      "random",
+      "random_cluster",
+      "lineage",
+      "project",
+      "country",
+      "geography",
+      "temporal"
+    ]
+  },
+  "upstream": {
+    "benchmark_manifest_sha256": "f0b51c760172065f233602e669d472d3a221a9a12a9eb306d91e77e2ac30f303",
+    "feature_manifest_sha256": "ec85fc5c1916e7894e1732851dccc79b600ea861c4df4531c97c1d6b05b9b15f",
+    "fit_pilot": "datasets/ecoli_research_v1/representation_sensitivity_v1/pilot/fit_pilot_scaled_200.json",
+    "fit_pilot_sha256": "5600384b099831f4f8316626579f02c28cece60361f598f3f14220343d8856fe",
+    "fold_metrics_sha256": "975e648a783136ffd24d8c84ab616e0ed3c52ff4c240c884cc37fe2d7607d171",
+    "generalisation_config": "benchmark/cohorts/ecoli_research_v1/generalisation_v1.json",
+    "generalisation_config_sha256": "00fa371a4ffd28a1dae06e7cb0b89a12adf7e357ab39eee325ce412fdca5c65f",
+    "generalisation_drop_sha256": "3d3b5771ba50ca752d3e51cf675f88bbb6a4a11bef0f54e2787e0884269fc74c",
+    "genome_manifest": "benchmark/cohorts/ecoli_research_v1/genome_manifest.tsv",
+    "genome_manifest_rows": 10521,
+    "genome_manifest_sha256": "e85a45fc1add9f0c6004dd897cd4488baad0eed8d7c1f91c9025b34beaa0f2d6",
+    "genome_verification_sha256": "82a12f2abd7f5953318d2d3020fee9189fb6f6bf7dc89c4a7ddd0b0876deb7a5",
+    "predictions_sha256": "63b1a2c0039f661a9a31002e6c84355c14a4c02c4f31e00b124dc566895c0ce0"
+  }
+}

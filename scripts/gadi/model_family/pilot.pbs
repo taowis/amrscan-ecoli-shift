@@ -1,0 +1,17 @@
+#!/bin/bash
+# Fit the two largest tasks and the median one for each family, one fit per
+# process, to measure the time and the peak memory the full run has to be sized
+# against. Submit from the repository root.
+#   qsub -P qn73 -l storage=scratch/qn73 scripts/gadi/model_family/pilot.pbs
+#PBS -P qn73
+#PBS -l storage=scratch/qn73
+#PBS -q normalbw
+#PBS -l ncpus=7,mem=64GB,walltime=4:00:00,wd
+#PBS -N mf-pilot
+#PBS -j oe
+set -euo pipefail
+D=datasets/ecoli_research_v1
+.venv-model-family/bin/python bin/model_family.py pilot \
+  --benchmark $D/generalisation_v1 --decomposition $D/error_decomposition_v1 \
+  --representation $D/representation_sensitivity_v1 --outdir $D/model_family_v1 \
+  --population $D/population_20261015 --baseline $D/genotype_baseline_20261024

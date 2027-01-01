@@ -1,0 +1,36 @@
+{
+  "analysis_version": "transductive_filter_check_v1",
+  "builder_version": "1.0.1",
+  "by_status": {
+    "success": 532
+  },
+  "config_sha256": "6f9ba37204cdefa0ee362099c08a1f851ae51d028ddfe7ac74cd93f7b39201d7",
+  "feature_ratio": {
+    "max_abs": 1.5067,
+    "median": 1.39895,
+    "n": 532,
+    "p05": 1.204585,
+    "p95": 1.491035
+  },
+  "fold_auroc_delta": {
+    "max_abs": 0.178579,
+    "median": 0.0,
+    "n": 532,
+    "p05": -0.00289,
+    "p95": 0.002587
+  },
+  "gap_delta": {
+    "max_abs": 0.024559,
+    "median": 7.3e-05,
+    "n": 84,
+    "p05": -0.005518,
+    "p95": 0.002884
+  },
+  "gap_rows": 84,
+  "pooled_rows": 132,
+  "same_C": 488,
+  "same_C_of": 532,
+  "task_scope_sha256": "6802a252daee6e513a1b142f20d7d08e22b1e10e9d5a0daeb044196d6ea32acb",
+  "tasks": 532,
+  "written_at": "2026-12-21T02:51:54Z"
+}

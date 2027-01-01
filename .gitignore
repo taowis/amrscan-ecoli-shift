@@ -1,0 +1,28 @@
+.DS_Store
+
+# Local private notes and editor/assistant settings
+/private_notes/
+.claude/
+CLAUDE.md
+
+# Local data and runtime output (see data/README.md)
+/datasets/
+/results/
+/db/
+work/
+.nextflow/
+.nextflow.*
+
+# Local environments, caches, and test reports
+.venv/
+/.venv
+/.conda/
+.venv-gadi/
+__pycache__/
+*.py[cod]
+.coverage*
+htmlcov/
+coverage.xml
+.test-results/
+
+.venv-model-family/
