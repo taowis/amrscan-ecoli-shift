@@ -3,25 +3,32 @@
 
     python3 scripts/make_readme_hero.py docs/images/amrscan-ecoli-shift-hero.svg [teal|blue|gram]
 
-Four scenes on one loop. The first shows the AMRScan determinant calls: a scan line passes along
+Five scenes on one loop. The first shows the AMRScan determinant calls: a scan line passes along
 the chromosome of an E. coli cell, three determinants found in the study cohort
 light up (blaCTX-M-15 in 889 genomes, gyrA S83L in 2,298, tet(A) in 2,509), each
 adds a row to a report with the drug the study maps it to, and the run's
-provenance is recorded. The other three follow the E. coli domain-shift study,
+provenance is recorded. The other four follow the E. coli domain-shift study,
 with numbers from docs/ecoli-domain-shift-error-decomposition.md and
 docs/ecoli-representation-sensitivity.md:
   - random split versus holdout of a whole population;
   - sampled k-mers (1 in 200) cover gyrA S83L in 0 of 2,298 calls, 2,295 at 1 in 50;
   - nalidixic acid holdout AUROC with k-mers only and with known mutations added,
-    against the random-split AUROC on the same test isolates.
+    against the random-split AUROC on the same test isolates;
+  - what the loss tracks: the gap over the 84 drug and holdout pairs against the
+    share of resistant test isolates whose mechanism was absent from training
+    (Spearman 0.66) and against lineage turnover (-0.18), read from
+    benchmark/cohorts/ecoli_research_v1/error_decomposition_v1/
+    explain_generalisation_drop.tsv and the subset correlations beside it.
 """
+import csv
 import math
 import random
 import re
 import sys
+from pathlib import Path
 
 W, H = 1280, 480
-SCENES = [10.0, 7.0, 7.0, 7.0]           # seconds per scene
+SCENES = [10.0, 7.0, 7.0, 7.0, 8.0]      # seconds per scene
 STARTS = [sum(SCENES[:i]) for i in range(len(SCENES))]
 T = sum(SCENES)
 
@@ -253,6 +260,110 @@ s3 = f"""<g class="s3">
   <line x1="1022" y1="410" x2="1022" y2="426" stroke="{TXT}" stroke-width="2" stroke-dasharray="3 3"/><text x="1032" y="423" class="sans" font-size="14" fill="{MUTED}">random split, k-mers only</text>
 </g>"""
 
+# ---- scene 5: what the loss tracks -----------------------------------------
+window("s4", 4, 0, SCENES[4], fade=0.4)
+DROP = Path(__file__).resolve().parents[1] / ("benchmark/cohorts/ecoli_research_v1/"
+                                              "error_decomposition_v1/explain_generalisation_drop.tsv")
+SUBSET = Path(__file__).resolve().parents[1] / ("benchmark/cohorts/ecoli_research_v1/"
+                                                "gap_correlation_structure_v1/gap_correlations_by_subset.tsv")
+pairs = list(csv.DictReader(DROP.open(), delimiter="\t"))
+subset = {(r["subset"], r["predictor"]): r for r in csv.DictReader(SUBSET.open(), delimiter="\t")}
+
+
+def rho(sub, pred):
+    return float(subset[(sub, pred)]["rho"])
+
+
+def spear(a, b):
+    def rk(v):
+        s = sorted(range(len(v)), key=lambda i: v[i])
+        r, i = [0.0] * len(v), 0
+        while i < len(s):
+            j = i
+            while j + 1 < len(s) and v[s[j + 1]] == v[s[i]]:
+                j += 1
+            for k in range(i, j + 1):
+                r[s[k]] = (i + j) / 2 + 1
+            i = j + 1
+        return r
+    ra, rb = rk(a), rk(b)
+    ma, mb = sum(ra) / len(ra), sum(rb) / len(rb)
+    num = sum((x - ma) * (y - mb) for x, y in zip(ra, rb))
+    den = (sum((x - ma) ** 2 for x in ra) * sum((y - mb) ** 2 for y in rb)) ** 0.5
+    return num / den
+
+
+GAP = [float(r["delta_AUROC"]) for r in pairs]
+UNS = [float(r["unseen_mechanism_fraction"]) for r in pairs]
+LIN = [float(r["lineage_shift"]) for r in pairs]
+IS_LIN = [r["holdout_strategy"] == "lineage" for r in pairs]
+# the generator asserts the committed table still gives the published values
+assert abs(spear(GAP, UNS) - rho("all", "unseen_mechanism_fraction")) < 5e-4
+assert abs(spear(GAP, LIN) - rho("all", "lineage_shift")) < 5e-4
+
+PY_T, PY_B = 142, 330               # gap axis, shared by both panels
+G_LO, G_HI = -0.05, 0.28
+
+
+def gy(g):
+    return PY_B - (g - G_LO) / (G_HI - G_LO) * (PY_B - PY_T)
+
+
+def panel(px0, px1, xs, lo, hi, ticks, xlab, r_all):
+    """one scatter of the 84 pairs: x is the predictor, y is the gap"""
+    def sx(v):
+        return px0 + (v - lo) / (hi - lo) * (px1 - px0)
+    out = [f'<line x1="{px0}" y1="{PY_B}" x2="{px1}" y2="{PY_B}" stroke="{LINE}" stroke-width="1"/>',
+           f'<line x1="{px0}" y1="{PY_T}" x2="{px0}" y2="{PY_B}" stroke="{LINE}" stroke-width="1"/>']
+    for g in (0.0, 0.1, 0.2):
+        out.append(f'<line x1="{px0}" y1="{gy(g):.1f}" x2="{px1}" y2="{gy(g):.1f}" '
+                   f'stroke="{LINE}" stroke-width="1" stroke-dasharray="2 5"/>')
+    for v, lab in ticks:
+        out.append(f'<text x="{sx(v):.1f}" y="{PY_B + 20}" text-anchor="middle" class="mono" '
+                   f'font-size="11.5" fill="{FAINT}">{lab}</text>')
+    out.append(f'<text x="{(px0 + px1) / 2:.0f}" y="{PY_B + 42}" text-anchor="middle" class="sans" '
+               f'font-size="13.5" fill="{MUTED}">{xlab}</text>')
+    for i, (xv, g, lin) in enumerate(zip(xs, GAP, IS_LIN)):
+        nm = f"q{px0}_{i}"
+        d = 0.9 + 0.022 * i
+        css.append(f".{nm}{{opacity:0;animation:{nm} {T}s cubic-bezier(.2,.8,.2,1) infinite;"
+                   f"transform-box:fill-box;transform-origin:center}}"
+                   f"@keyframes {nm}{{0%,{P(4, d):.2f}%{{opacity:0;transform:scale(.3)}}"
+                   f"{P(4, d + .22):.2f}%{{opacity:1;transform:scale(1.5)}}"
+                   f"{P(4, d + .45):.2f}%,{P(4, SCENES[4] - .4):.2f}%{{opacity:1;transform:scale(1)}}"
+                   f"{P(4, SCENES[4]):.2f}%,100%{{opacity:0;transform:scale(1)}}}}")
+        fill, op, r = (FAINT, ".75", 4.0) if lin else (ACC, ".95", 4.6)
+        out.append(f'<circle class="{nm}" cx="{sx(xv):.1f}" cy="{gy(g):.1f}" r="{r}" '
+                   f'fill="{fill}" fill-opacity="{op}"/>')
+    nm = f"rho{px0}"
+    window(nm, 4, 3.4, SCENES[4], fade=.3)
+    col = HOT if abs(r_all) > 0.5 else MUTED
+    out.append(f'<g class="{nm}"><text x="{px0}" y="{PY_T - 10}" class="sans" font-size="23" '
+               f'font-weight="700" fill="{col}">\u03c1 = {r_all:+.2f}</text></g>')
+    return "".join(out)
+
+
+AX_L0, AX_L1 = 768, 960
+AX_R0, AX_R1 = 1046, 1238
+left = panel(AX_L0, AX_L1, UNS, 0.0, 0.70, [(0.0, "0"), (0.35, "35%"), (0.70, "70%")],
+             "mechanism absent from training", rho("all", "unseen_mechanism_fraction"))
+right = panel(AX_R0, AX_R1, LIN, 0.40, 1.0, [(0.4, "0.4"), (0.7, "0.7"), (1.0, "1.0")],
+              "lineage turnover in the test set", rho("all", "lineage_shift"))
+window("s4cap", 4, 5.0, SCENES[4], fade=.3)
+R_NOLIN = rho("lineage_removed", "unseen_mechanism_fraction")
+L_NOLIN = rho("lineage_removed", "lineage_shift")
+s4 = f"""<g class="s4">
+  {caption("5 \u00b7 WHAT THE LOSS TRACKS", "Each of the 84 drug and holdout pairs")}
+  <text x="{AX_L0}" y="106" class="sans" font-size="13" fill="{MUTED}">AUROC gap, against</text>
+  <circle cx="1078" cy="101" r="4.6" fill="{ACC}" fill-opacity=".95"/><text x="1090" y="106" class="sans" font-size="13" fill="{MUTED}">60 pairs</text>
+  <circle cx="1152" cy="101" r="4" fill="{FAINT}" fill-opacity=".75"/><text x="1164" y="106" class="sans" font-size="13" fill="{MUTED}">24 lineage pairs</text>
+  {left}
+  {right}
+  <g class="s4cap"><text x="724" y="400" class="sans" font-size="14" fill="{MUTED}">Without the 24 lineage pairs: {R_NOLIN:+.2f} and {L_NOLIN:+.2f}.</text>
+    <text x="724" y="424" class="sans" font-size="15" fill="{TXT}">The loss follows the resistance mechanism the model has not seen,</text>
+    <text x="724" y="444" class="sans" font-size="15" fill="{TXT}">not how much the lineages turn over.</text></g>
+</g>"""
+
 # ---- left side, frame, terminal ------------------------------------------
 COMMANDS = ["python3 bin/genotype_baseline.py call",
             "python3 bin/generalisation_benchmark.py freeze",
@@ -280,12 +391,12 @@ css.append(f"""
 .rise{{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}}.d1{{animation-delay:.15s}}.d2{{animation-delay:.3s}}
 @keyframes rise{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}
 .prog{{animation:prog {T}s linear infinite;transform-box:fill-box;transform-origin:0% 50%}}@keyframes prog{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
-@media (prefers-reduced-motion: reduce){{*{{animation:none!important}}.s1,.s2,.s3,.scan,.prog{{opacity:0}}
+@media (prefers-reduced-motion: reduce){{*{{animation:none!important}}.s1,.s2,.s3,.s4,.scan,.prog{{opacity:0}}
   .s0,.hit0,.hit1,.hit2,.row0,.row1,.row2,.stamp,.c0{{opacity:1}}.v0{{transform:translateX({len(COMMANDS[0]) * CW:.1f}px)}}}}""")
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
   <title id="t">AMRScan E. coli domain-shift study</title>
-  <desc id="d">Four scenes. 1: a scan line passes along the chromosome of an E. coli cell; blaCTX-M-15, gyrA S83L and tet(A) light up and are added to a report as resistant calls for ceftriaxone, nalidixic acid and tetracycline, with the tool, database and input hashes recorded. 2: a random split draws test isolates from every population, a holdout keeps a whole lineage, country, project or period out; for most of the 24 drugs a random split overstated AUROC only slightly. 3: k-mers sampled at 1 in 200 cover gyrA S83L in 0 of 2,298 calls, and 2,295 of 2,298 at 1 in 50. 4: adding known mutations raises nalidixic acid holdout AUROC by 0.155 to 0.232.</desc>
+  <desc id="d">Four scenes. 1: a scan line passes along the chromosome of an E. coli cell; blaCTX-M-15, gyrA S83L and tet(A) light up and are added to a report as resistant calls for ceftriaxone, nalidixic acid and tetracycline, with the tool, database and input hashes recorded. 2: a random split draws test isolates from every population, a holdout keeps a whole lineage, country, project or period out; for most of the 24 drugs a random split overstated AUROC only slightly. 3: k-mers sampled at 1 in 200 cover gyrA S83L in 0 of 2,298 calls, and 2,295 of 2,298 at 1 in 50. 4: adding known mutations raises nalidixic acid holdout AUROC by 0.155 to 0.232. 5: two scatters of the 84 drug and holdout pairs; the AUROC gap tracks the share of resistant test isolates whose resistance mechanism was absent from training (Spearman 0.66, and 0.77 without the 24 lineage pairs) and not lineage turnover (-0.18).</desc>
   <style>
 .sans{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}}
 .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}}
@@ -324,6 +435,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
   {s1}
   {s2}
   {s3}
+  {s4}
 </svg>
 """
 theme = sys.argv[2] if len(sys.argv) > 2 else "teal"

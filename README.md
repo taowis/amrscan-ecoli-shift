@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/amrscan-ecoli-shift-hero.svg" alt="AMRScan E. coli domain-shift study. Four scenes: a scan of an E. coli chromosome calls blaCTX-M-15, gyrA S83L and tet(A) as resistant to ceftriaxone, nalidixic acid and tetracycline and records the tool, database and input hashes; a holdout keeps a whole population out of training; sampled k-mers cover gyrA S83L in 0 of 2,298 calls; adding known mutations raises nalidixic acid holdout AUROC by 0.155 to 0.232." width="100%">
+  <img src="docs/images/amrscan-ecoli-shift-hero.svg" alt="AMRScan E. coli domain-shift study. Five scenes: a scan of an E. coli chromosome calls blaCTX-M-15, gyrA S83L and tet(A) as resistant to ceftriaxone, nalidixic acid and tetracycline and records the tool, database and input hashes; a holdout keeps a whole population out of training; sampled k-mers cover gyrA S83L in 0 of 2,298 calls; adding known mutations raises nalidixic acid holdout AUROC by 0.155 to 0.232; and the gap over the 84 drug and holdout pairs tracks the share of resistant test isolates whose mechanism was absent from training (Spearman 0.66) and not lineage turnover (-0.18)." width="100%">
 </p>
 
 # AMRScan E. coli domain-shift study
@@ -33,9 +33,24 @@ the version cited in the submitted manuscript and holds the same files.
 | Error decomposition | Each error placed against its determinant, whether the features encode it and whether training contained it; a mutation-aware refit on the frozen splits | [decomposition](docs/ecoli-domain-shift-error-decomposition.md) |
 | Representation sensitivity | The frozen tasks refitted with k-mers four times denser, alone and with the known-mutation indicators | [representation](docs/ecoli-representation-sensitivity.md) |
 
-Design decisions are in [`docs/decisions/`](docs/decisions/). They keep the
-numbers they had in the AMRScan repository (0001–0004, 0007, 0008, 0011);
-the missing numbers are AMRScan software decisions and stay there.
+Eight further analyses were added for the first revision round. Each has its
+own decision record, runbook stage, analysis log entry and frozen result tables:
+
+| Analysis | What it settles | Runbook |
+| --- | --- | --- |
+| Size-matched training controls | How much of each gap is the smaller training set rather than the shift: 192 of 292 holdout tasks have no size deficit at all, and over the 100 that do the median matched gap is 0.000 | [10](docs/runbook/10_size_matched_controls.md) |
+| Correlation structure by design | Whether pooling five designs creates the mechanism-novelty association: without the 24 lineage pairs it rises from 0.66 to 0.77, and to 0.80 over the four designs that shrink training | [11](docs/runbook/11_gap_correlation_structure.md) |
+| Coefficient audit | What the fitted weights track: a median 0.64 of positive weight on determinant-tracking columns for the acquired-gene drugs, 0.18 for the fluoroquinolones, and 0.007 to 0.014 on lineage-tracking columns throughout | [12](docs/runbook/12_coefficient_audit.md) |
+| Transductive filter check | Whether the cohort-wide feature steps, which read presence patterns but never a label, produced the results: refitting without them gives 1.40 times the features and a median AUROC change of 0.000 | [13](docs/runbook/13_transductive_filter_check.md) |
+| Label sensitivity | The relabelled project, excluded and with the correction undone: the 84 gaps move by a median of 0.000 when it is dropped | [14](docs/runbook/14_label_sensitivity.md) |
+| Allele capture | Whether the features separate one beta-lactamase allele from another: a median separable fraction of 0.513 for blaTEM at scaled 200, 0.983 at scaled 20 | [15](docs/runbook/15_allele_capture.md) |
+| Second and third model family | Gradient-boosted trees and an L2 penalty on the same frozen tasks: the trees match the published gaps (median difference −0.0012), the L2 penalty widens them (+0.0263 in 74 of 84 pairs) | [16](docs/runbook/16_model_family.md) |
+| Harmonised breakpoints | Every label re-derived from the MIC values under one standard: the gaps move by a median of −0.0007, and the three drugs with a label effect above 0.02 are cefepime, ceftazidime and ciprofloxacin | [17](docs/runbook/17_harmonised_breakpoints.md) |
+
+Design decisions are in [`docs/decisions/`](docs/decisions/). The first of them
+keep the numbers they had in the AMRScan repository (0001–0004, 0007, 0008,
+0011); the missing numbers are AMRScan software decisions and stay there. The
+revision round added 0012 to 0020.
 
 ## Findings
 
@@ -53,6 +68,18 @@ Refitting with k-mers four times denser (scaled 50) captures gyrA S83L in
 as the explicit mutations; for ciprofloxacin the explicit mutations do better.
 Mechanism novelty stays the stronger correlate of the drop (ρ = 0.48 against
 −0.14 for lineage shift).
+
+Three findings were added in the first revision round. The gaps are not a
+property of the sparse linear model: gradient-boosted trees fitted on the same
+frozen tasks lose no more under shift (median difference −0.0012, signed-rank
+p = 0.56), while a dense L2 penalty loses more (+0.0263 in 74 of 84 pairs).
+Where the causal mutation cannot be represented the model does not fall back on
+the lineages that carry it: 0.997 of the positive weight for nalidixic acid
+sits on columns tracking neither a determinant nor a sequence type. And most of
+the cefepime gap was the labels rather than the model: re-deriving every label
+from the MIC values under one standard lifts its country holdout AUROC from
+0.779 to 0.874, while the quinolone gaps are untouched by the choice of
+standard.
 
 What this means for anyone evaluating genomic resistance prediction:
 
@@ -73,7 +100,8 @@ any model was fitted ([details](docs/ecoli-genotype-phenotype-baseline.md#phenot
 ## Layout
 
 ```
-bin/                      study code (cohort, population, baseline, benchmark, decomposition, representation)
+bin/                      study code, one module per stage (cohort, population, baseline, benchmark,
+                          decomposition, representation, and the eight revision-round analyses)
 benchmark/cohorts/        configs, frozen manifests, run records and result tables
 benchmark/mappings/       determinant-to-antimicrobial mapping v1 and v2
 docs/                     one guide per stage, decision records
@@ -119,8 +147,12 @@ number it reports comes from the result tables under `benchmark/`, which are.
 
 ## Citation
 
-The manuscript is under review. Until it is published, please cite the code
-archive used for it, AMRScan v2.1.0
+The manuscript is under review. Until it is published, please cite this
+repository, release v1.0.0
+([doi.org/10.5281/zenodo.25888108](https://doi.org/10.5281/zenodo.25888108);
+[doi.org/10.5281/zenodo.25888107](https://doi.org/10.5281/zenodo.25888107)
+resolves to the latest version), together with the caller it uses, AMRScan
+v2.1.0
 ([doi.org/10.5281/zenodo.23825954](https://doi.org/10.5281/zenodo.23825954)),
 and the AMRScan preprint:
 
