@@ -1,0 +1,39 @@
+{
+  "title": "Domain shift and genomic prediction of antimicrobial resistance in Escherichia coli: study code and frozen result tables",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Lai, Kaitao",
+      "orcid": "0000-0002-9420-9352",
+      "affiliation": "Faculty of Medicine and Health, The University of Sydney, and ANZAC Research Institute, Australia"
+    }
+  ],
+  "description": "<p>Code, frozen manifests and result tables for a study of domain shift in genomic prediction of antimicrobial resistance in <em>Escherichia coli</em>. The study measures how much a random train and test split overstates what a sequence-based resistance model does in a new population, using 10,521 public assemblies from NCBI Pathogen Detection across 26 countries and 24 antimicrobials, with five group holdout designs (lineage, country, submitting project, geography and time) scored against a fixed AMRFinderPlus, ResFinder and PointFinder rule baseline on the same test isolates.</p><p>Every stage had its design fixed in a decision record before its results were computed, pins the hashes of the stage before it and stops on any difference, so the analysis can be rebuilt from public accessions. The repository holds the study code (<code>bin/</code>), the frozen cohort manifests, run records and result tables (<code>benchmark/</code>), the job scripts (<code>scripts/</code>), the tests (<code>tests/</code>), the pinned environments (<code>environment/</code>), and a runbook and analysis log that record every command and every finding in order (<code>docs/</code>).</p><p>The determinant calls were made with AMRScan v2.1.0, which this repository carries as the Git submodule <code>vendor/amrscan</code>. Source archives generated from a Git tag, this one included, do not carry submodule contents, so that directory is empty in the archive; AMRScan v2.1.0 is archived separately and is listed below as a related identifier.</p><p>Raw sequence data are not included. <code>data/README.md</code> lists every accession and download that each stage needs.</p>",
+  "keywords": [
+    "antimicrobial resistance",
+    "Escherichia coli",
+    "domain shift",
+    "generalisation",
+    "genomic prediction",
+    "machine learning",
+    "reproducibility",
+    "NCBI Pathogen Detection"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23825954",
+      "relation": "requires",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2507.08062",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    }
+  ]
+}

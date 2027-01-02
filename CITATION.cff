@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this study's code or result tables, please cite it as below."
+title: "Domain shift and genomic prediction of antimicrobial resistance in Escherichia coli: study code and frozen result tables"
+abstract: >-
+  Code, frozen manifests and result tables for a study of domain shift in
+  genomic prediction of antimicrobial resistance in Escherichia coli. The
+  study measures how much a random train and test split overstates what a
+  sequence-based resistance model does in a new population, using 10,521
+  public assemblies from NCBI Pathogen Detection across 26 countries and
+  24 antimicrobials, with five group holdout designs and a fixed rule
+  baseline. Every stage pins the hashes of the stage before it and can be
+  rebuilt from public accessions.
+type: software
+authors:
+  - family-names: Lai
+    given-names: Kaitao
+    orcid: "https://orcid.org/0000-0002-9420-9352"
+    affiliation: "Faculty of Medicine and Health, The University of Sydney, and ANZAC Research Institute"
+license: MIT
+repository-code: "https://github.com/taowis/amrscan-ecoli-shift"
+keywords:
+  - antimicrobial resistance
+  - Escherichia coli
+  - domain shift
+  - genomic prediction
+  - machine learning
+  - reproducibility
+references:
+  - type: software
+    title: "AMRScan: provenance-recorded detection of antimicrobial resistance determinants in bacterial assemblies"
+    authors:
+      - family-names: Lai
+        given-names: Kaitao
+        orcid: "https://orcid.org/0000-0002-9420-9352"
+    version: v2.1.0
+    doi: 10.5281/zenodo.23825954
+    repository-code: "https://github.com/taowis/amrscan"
+    notes: "Included here as the submodule vendor/amrscan. Source archives of this repository do not carry submodule contents."
