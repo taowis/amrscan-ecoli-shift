@@ -96,6 +96,13 @@ python3.12 -m venv .venv
 .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
 ```
 
+Clone with `--recurse-submodules`. A source archive of a tagged release, on
+GitHub or on Zenodo, does not carry submodule contents, so `vendor/amrscan` is
+an empty directory in a downloaded archive. Take AMRScan v2.1.0 from its own
+archive at [doi.org/10.5281/zenodo.23825954](https://doi.org/10.5281/zenodo.23825954)
+or from [github.com/taowis/amrscan](https://github.com/taowis/amrscan) at tag
+v2.1.0, and put it at `vendor/amrscan`.
+
 AMRFinderPlus 4.2.7 and its database 2026-08-07.1 are set up with the AMRScan
 files under `vendor/amrscan` (`environment/amrfinderplus.yml` and
 `scripts/fetch_amrfinder_db.sh`). The commands for each stage are in its guide.
