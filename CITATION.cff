@@ -16,6 +16,8 @@ authors:
     given-names: Kaitao
     orcid: "https://orcid.org/0000-0002-9420-9352"
     affiliation: "Faculty of Medicine and Health, The University of Sydney, and ANZAC Research Institute"
+version: v1.0.0
+date-released: "2027-01-02"
 license: MIT
 repository-code: "https://github.com/taowis/amrscan-ecoli-shift"
 keywords:
